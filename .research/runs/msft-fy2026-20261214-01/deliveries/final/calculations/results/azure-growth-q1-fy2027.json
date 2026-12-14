@@ -1,0 +1,64 @@
+{
+  "calculation": {
+    "calculation_id": "azure-growth-q1-fy2027",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e",
+    "currency": "USD",
+    "formula_id": "growth",
+    "formula_version": "v1",
+    "inputs": {
+      "current": "33165",
+      "prior": "22384"
+    },
+    "name": "Q1 FY2027 Azure revenue growth",
+    "period": {
+      "current": "Q1 FY2027 ended 2026-09-30",
+      "prior": "Q1 FY2026 ended 2025-09-30"
+    },
+    "result": "0.4816386704789135096497498213",
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "schema_version": "zxy.calculation/v1",
+    "source_figures": [
+      {
+        "accounting_definition": "current_value",
+        "currency": "USD",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "figure_id": "azure-growth-q1-fy2027-cur",
+        "input_key": "current",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Azure",
+        "locator": "Part I, Item 1, Note 16\u2014Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Three Months Ended September 30, columns 2026 and 2025; row=Azure",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "unit": "USD millions",
+        "value": "33165"
+      },
+      {
+        "accounting_definition": "prior_value",
+        "currency": "USD",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "figure_id": "azure-growth-q1-fy2027-prev",
+        "input_key": "prior",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Azure",
+        "locator": "Part I, Item 1, Note 16\u2014Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Three Months Ended September 30, columns 2026 and 2025; row=Azure",
+        "period": "Q1 FY2026 ended 2025-09-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "unit": "USD millions",
+        "value": "22384"
+      }
+    ],
+    "unit": "USD millions"
+  },
+  "evidence_label": "deterministic",
+  "operation": "calculate",
+  "status": "calculated"
+}

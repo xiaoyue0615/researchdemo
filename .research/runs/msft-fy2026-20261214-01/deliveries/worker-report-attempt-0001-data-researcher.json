@@ -1,0 +1,69 @@
+{
+  "schema_version": "zxy.worker-report/v1",
+  "run_id": "msft-fy2026-20261214-01",
+  "task_id": "data-researcher",
+  "request_id": "request-0001-data-researcher",
+  "attempt_id": "attempt-0001-data-researcher",
+  "role": "data-researcher",
+  "round": 0,
+  "state_revision": 0,
+  "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "dependencies": [],
+  "parent_agent_id": "research-lead-msft-fy2026-20261214-01",
+  "child_agent_id": "agent-1",
+  "status": "completed",
+  "artifact_path": "C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-20261214-01/attempts/attempt-0001-data-researcher/artifact.json",
+  "artifact_sha256": "38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b",
+  "started_at": "2026-12-14T03:12:17.450946+00:00",
+  "completed_at": "2026-12-14T03:28:36.593030+00:00",
+  "payload": {
+    "work_request": {
+      "attempt_id": "attempt-0001-data-researcher",
+      "dependencies": [],
+      "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+      "frozen_candidate_sha256": null,
+      "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+      "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+      "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+      "repair_allowance": 0,
+      "request_id": "request-0001-data-researcher",
+      "role": "data-researcher",
+      "round": 0,
+      "run_id": "msft-fy2026-20261214-01",
+      "schema_version": "zxy.work-request/v1",
+      "state_revision": 0,
+      "task_id": "data-researcher"
+    },
+    "completed_tasks": [
+      "Inspected all six frozen sources and verified all six SHA-256 hashes and byte lengths against the manifest; no duplicate document identities or hashes were found.",
+      "Normalized essential FY2024-FY2026 annual and Q1 FY2027 figures, business and segment evidence, Azure and AI evidence, risks, and market/Treasury inputs with exact locators.",
+      "Preserved accounting definitions, signs, units, scales, GAAP/non-GAAP distinctions, recast presentations, conflicts, gaps, and limitations; raw inputs and manifest were not modified.",
+      "Performed no analyst or valuation calculations. The returned artifact contains a top-level calculations list with value []."
+    ],
+    "key_findings": [
+      "Revenue for FY2024/FY2025/FY2026 was USD 245,122m/281,724m/331,839m; operating income was USD 109,433m/128,528m/155,237m; net income was USD 88,136m/101,832m/133,749m.",
+      "Cash from operations was USD 118,548m/136,162m/182,935m and cash-flow-statement additions to property and equipment were USD -44,477m/-64,551m/-115,948m for FY2024/FY2025/FY2026.",
+      "Q1 FY2027 revenue was USD 92,279m, operating income USD 45,915m, net income USD 36,629m, diluted EPS USD 4.92, CFO USD 58,000m, and property/equipment additions USD -39,367m.",
+      "Azure and other cloud services revenue grew 41% in FY2026 and 48% in Q1 FY2027. Q1 FY2027 disclosed Azure revenue was USD 33,165m versus USD 22,384m in the comparative quarter.",
+      "FY2026 annual three-segment and Q1 FY2027 recast two-segment presentations were preserved separately. OpenAI commercial-arrangement revenue was USD 24.1bn in FY2026 and USD 10.0bn in Q1 FY2027, but is not AI-specific ROI evidence.",
+      "The 2026-12-11 unadjusted NASDAQ close was USD 439.91 with volume 26,952,550. The hash-verified Treasury CSV contains a later actual row than the manifest metadata: 2026-12-11 10 Yr = 4.88%."
+    ],
+    "supporting_evidence": [
+      "msft-fy2026-10k-sec-html / 0001193125-26-323660-msft-20260630 / sha256 e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9: Part II Item 8 statements, Item 7 MD&A, Note 18 segment/product tables.",
+      "msft-q1-fy2027-10q-sec-html / 0001193125-26-436133-msft-20260930 / sha256 39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179: Part I Item 1 statements, Note 1 recast/OpenAI disclosures, Note 16 segment/product tables, Item 2 cloud and Azure disclosures.",
+      "msft-q1-fy2027-earnings-release / 0001193125-26-436122-ex99-1 / sha256 ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0: GAAP/non-GAAP reconciliation, Business Highlights, constant-currency and statement tables.",
+      "msft-sec-companyfacts-20261214 / CIK0000789019-companyfacts-20261214 / sha256 8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea: accession-filtered facts.us-gaap concepts and facts.dei.EntityCommonStockSharesOutstanding.",
+      "msft-nasdaq-close-20261211 / nasdaq-msft-historical-20261210-20261211 / sha256 481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85: data.tradesTable.rows where date=12/11/2026.",
+      "us-treasury-par-yield-20261203 / treasury-daily-par-yield-curve-2026-20261214 / sha256 0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf: actual CSV rows Date=12/11/2026 and Date=12/03/2026.",
+      "Artifact validation: absolute path exists, JSON parsed successfully, all request identities matched, calculations is a list and is empty, exact byte length 67906, and independently computed SHA-256 is 38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b."
+    ],
+    "unresolved_issues": [
+      "C-001: manifest metadata describes 2026-12-03 as latest Treasury observation, but the hash-verified CSV contains observations through 2026-12-11. The artifact uses the actual 2026-12-11 row and preserves 2026-12-03 separately.",
+      "Annual and Q1 segment presentations and Microsoft Cloud definitions are not directly spliceable.",
+      "No AI-only revenue, profit, invested capital, cash flow, utilization, or ROI evidence; no annual absolute Azure revenue.",
+      "No analyst consensus, peer valuation dataset, or preserved earnings-call guidance. No exact share count dated 2026-12-11; latest exact cover count is 7,426,194,552 at 2026-10-22. No market capitalization was calculated.",
+      "The native worker returned after the effective dispatch deadline; completion and source validation are recorded without claiming timely or verified final delivery."
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "zxy.research-config/v1",
+  "case_id": "microsoft-msft-fy2026-q1fy2027-20261214",
+  "target_company": "Microsoft Corporation (NASDAQ: MSFT)",
+  "input_version": "msft-public-snapshot-20261214-v1",
+  "is_synthetic": false,
+  "budgets": {
+    "review_rounds": 3,
+    "repair_allowance_per_task": 1,
+    "task_wait_minutes": 10,
+    "total_elapsed_minutes": 30
+  },
+  "review_policy": {
+    "required_critics": ["critic-lead"],
+    "minimum_independent_ratio_recalculations": 3,
+    "consecutive_clean_full_reviews": 2,
+    "blocking_severities": ["critical", "major"]
+  },
+  "required_checks": [
+    "source-locators-and-hashes",
+    "reported-assumption-derived-separation",
+    "three-independent-ratio-recalculations",
+    "period-currency-unit-definition-consistency",
+    "valuation-method-selection-and-assumptions",
+    "final-package-validation",
+    "human-approval"
+  ],
+  "report": {
+    "format": "markdown",
+    "formats": ["markdown", "pdf"],
+    "as_of": "2026-12-14",
+    "primary_fiscal_period": "FY2026 ended 2026-06-30",
+    "latest_quarter": "Q1 FY2027 ended 2026-09-30",
+    "market_data_date": "2026-12-11",
+    "currency": "USD",
+    "default_scale": "millions except per-share amounts and ratios",
+    "sections": [
+      "Executive conclusion and evidence scope",
+      "Business model, segments, competition, and growth drivers",
+      "Historical financial performance, profitability, liquidity, leverage, and returns",
+      "Cash flow, capital expenditure, free cash flow, and capital allocation",
+      "Azure, AI commercialization, and AI infrastructure returns",
+      "Growth prospects and material risks",
+      "Valuation, assumptions, and limitations",
+      "Robustness checks, unresolved issues, and evidence appendix"
+    ]
+  }
+}

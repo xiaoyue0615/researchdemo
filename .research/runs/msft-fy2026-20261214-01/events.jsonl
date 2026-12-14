@@ -1,0 +1,4 @@
+{"checkpoint_sha256": "ff88706597c8f64d6ffa099753c411babb7b6f3dc31afce0685ef74180d6584b", "payload": {"input_snapshot_id": "msft-public-snapshot-20261214-v1", "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9"}, "revision": 0, "type": "initialized"}
+{"checkpoint_sha256": "71efcaf839561d3b5e01341f4e9da243c6d7e13908cddbe5b343c20b694b01d0", "payload": {}, "revision": 1, "type": "dispatch"}
+{"checkpoint_sha256": "dd95219bbbb62423e1b0b8bc614ba9d85d3ba8c91ff57a278dfb2d90962843db", "payload": {"attempt_id": "attempt-0001-data-researcher", "request_id": "request-0001-data-researcher"}, "revision": 2, "type": "submit"}
+{"checkpoint_sha256": "1843b0ed564417ee96f0d638e03da05ae4a59fd03bf1b1ba2232e028e5a31b11", "payload": {}, "revision": 3, "type": "deadline-enforced"}

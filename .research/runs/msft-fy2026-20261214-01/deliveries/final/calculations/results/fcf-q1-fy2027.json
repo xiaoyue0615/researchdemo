@@ -1,0 +1,63 @@
+{
+  "calculation": {
+    "calculation_id": "fcf-q1-fy2027",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e",
+    "currency": "USD",
+    "formula_id": "free_cash_flow",
+    "formula_version": "v1",
+    "inputs": {
+      "capital_expenditure": "-39367",
+      "operating_cash_flow": "58000"
+    },
+    "name": "Q1 FY2027 free cash flow",
+    "period": {
+      "current": "Q1 FY2027 ended 2026-09-30"
+    },
+    "result": "18633",
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "schema_version": "zxy.calculation/v1",
+    "source_figures": [
+      {
+        "accounting_definition": "operating_cash_flow",
+        "currency": "USD",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "figure_id": "fcf-q1-fy2027-cfo",
+        "input_key": "operating_cash_flow",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Net cash from operations",
+        "locator": "Part I, Item 1, Cash Flows Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Net cash from operations",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "unit": "USD millions",
+        "value": "58000"
+      },
+      {
+        "accounting_definition": "capital_expenditure_cash_outflow",
+        "currency": "USD",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "figure_id": "fcf-q1-fy2027-capex",
+        "input_key": "capital_expenditure",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Additions to property and equipment",
+        "locator": "Part I, Item 1, Cash Flows Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Additions to property and equipment",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "unit": "USD millions",
+        "value": "-39367"
+      }
+    ],
+    "unit": "USD millions"
+  },
+  "evidence_label": "deterministic",
+  "operation": "calculate",
+  "status": "calculated"
+}

@@ -1,0 +1,381 @@
+{
+  "active_release_path": "C:\\Users\\Lenovo\\.kimi-code\\zxy-evolution\\active-release.json",
+  "active_request_id": null,
+  "artifact_index": {
+    "attempt-0001-data-researcher-artifact": {
+      "attempt_id": "attempt-0001-data-researcher",
+      "kind": "worker",
+      "path": "attempts/attempt-0001-data-researcher/artifact.json",
+      "request_id": "request-0001-data-researcher",
+      "role": "data-researcher",
+      "sha256": "38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b",
+      "task_id": "data-researcher"
+    }
+  },
+  "budgets": {
+    "repair_allowance_per_task": 1,
+    "review_rounds": 3,
+    "task_wait_minutes": 10,
+    "total_elapsed_minutes": 30
+  },
+  "candidate": null,
+  "candidate_history": [],
+  "clean_review_streak": 0,
+  "committed_tasks": {
+    "data-researcher": {
+      "artifact_id": "attempt-0001-data-researcher-artifact",
+      "artifact_sha256": "38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b",
+      "attempt_id": "attempt-0001-data-researcher",
+      "kind": "worker",
+      "request_id": "request-0001-data-researcher",
+      "round": 0
+    }
+  },
+  "completed_review_rounds": 0,
+  "config_id": "microsoft-msft-fy2026-q1fy2027-20261214",
+  "config_sha256": "4f24f13d3eaa3a1a5617e4e529b6f680b95b90ebfb4d5f3c254ad1eaeadddc84",
+  "created_at": "2026-12-14T03:12:05.195126+00:00",
+  "current_review_round": 0,
+  "final_manifest": null,
+  "finalization_reason": "Task wait budget exceeded at collection boundary: data-researcher",
+  "finding_critic_roles": {},
+  "finding_tasks": {},
+  "findings": {},
+  "human_approval": null,
+  "input_sha256": "b451c289b5c42f9454c27900fddb605c3b1aed5cf8d1397ba449fea8c634e908",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "last_clean_pair": null,
+  "mandate_sha256": "4e5b148d3cc1e6abf7205078d9ef676473ae962528380f1a5d11bc74775eab53",
+  "migrations": [],
+  "native_child_ids": [
+    "agent-1"
+  ],
+  "outcome": {
+    "reason": "Total elapsed budget reached before a final report was committed",
+    "status": "EXHAUSTED"
+  },
+  "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+  "package_release": {
+    "content_digest": "f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+    "files": [
+      {
+        "byte_length": 1433,
+        "path": "agents/analytical-critic.md",
+        "sha256": "765c4b3027f683ff386ac4671d643e16dc4c525fe6ad4cc566c2e091fec42b32"
+      },
+      {
+        "byte_length": 1522,
+        "path": "agents/business-analyst.md",
+        "sha256": "850364d889a59f8e4b59ffd22c38d41bd9d088426bbc4fd73d7def08b11d4f16"
+      },
+      {
+        "byte_length": 1536,
+        "path": "agents/calculation-critic.md",
+        "sha256": "5909d7f9d9e70f2302fc7b21356d447405d3f78f1d4f8dbec02a67546d009734"
+      },
+      {
+        "byte_length": 2494,
+        "path": "agents/critic-lead.md",
+        "sha256": "6aefdd5f4a5e89abe70060d1caf939ea6e84f6493bb8fc75c4981153b5d5592e"
+      },
+      {
+        "byte_length": 2295,
+        "path": "agents/data-researcher.md",
+        "sha256": "598afd23652e862e27c54fa11aa2823aefee46839d4115bad47e1a2a078a79c8"
+      },
+      {
+        "byte_length": 1056,
+        "path": "agents/evo-reviewer.md",
+        "sha256": "ab3e923157a77cc95d44742eec85abde16bbe8bca0aed09635e4ee88790d2d25"
+      },
+      {
+        "byte_length": 1889,
+        "path": "agents/financial-analyst.md",
+        "sha256": "0e939f45eed09eb7f138471c2bf8f389e870976e1979b5f8387ba5eab7275bf9"
+      },
+      {
+        "byte_length": 3130,
+        "path": "agents/research-lead.md",
+        "sha256": "0047a22ebb6ac3b634aade9b5c3a20ab22ac0473f467e4de69963b346d8fb326"
+      },
+      {
+        "byte_length": 1472,
+        "path": "agents/source-critic.md",
+        "sha256": "86b90f333c036b3adc3fced5b33a6ee77e2de7aa24b2a83ecb0c2b8b23fb7d07"
+      },
+      {
+        "byte_length": 1873,
+        "path": "agents/valuation-analyst.md",
+        "sha256": "1bb935f39915374e6a5da2f64a6acb690843b2ae2fc51f626840392b48aa2789"
+      },
+      {
+        "byte_length": 1436,
+        "path": "agents/valuation-critic.md",
+        "sha256": "97b9c0602f35038f65669c2e6425a376577be3712e82c8297252e15ac8371b70"
+      },
+      {
+        "byte_length": 264,
+        "path": "commands/evo.md",
+        "sha256": "4747c24e2f255ca45cd8db36e960bfc1a0b453c2467d04f52f618553c01dd29e"
+      },
+      {
+        "byte_length": 254,
+        "path": "commands/start.md",
+        "sha256": "71b4635f55dbcf99f84b292bc9cbba11f7c773720dac3c3f50bf6d4fcd780db4"
+      },
+      {
+        "byte_length": 589,
+        "path": "kimi.plugin.json",
+        "sha256": "c500cca1dc6f0404dcca1544e15287614a1087943f31254ae8f34c706e73bd18"
+      },
+      {
+        "byte_length": 0,
+        "path": "runtime/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "byte_length": 17109,
+        "path": "runtime/calculations.py",
+        "sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+      },
+      {
+        "byte_length": 17836,
+        "path": "runtime/cli.py",
+        "sha256": "48dffab2e7513fa39615a64ddbaa6b2f0f3a173d2b26a1f09026e40e0895e923"
+      },
+      {
+        "byte_length": 3868,
+        "path": "runtime/contracts.py",
+        "sha256": "16c6b9bd52bdb329998c6af7053329556731d77d10e0cd4619cfc63619a96b31"
+      },
+      {
+        "byte_length": 74204,
+        "path": "runtime/controller.py",
+        "sha256": "4798ecabeb31079e3fdd75471a698fb6f75598c314126cc0cb65390942d0fa3a"
+      },
+      {
+        "byte_length": 18354,
+        "path": "runtime/dependencies.py",
+        "sha256": "71a8b47ecedf68d6ed4e7a90711a036240ee5133987d7bf159b232b85a74b561"
+      },
+      {
+        "byte_length": 40893,
+        "path": "runtime/evo.py",
+        "sha256": "fe768d5d43b9acf73e0d78249de24947be98b51d289e046bf37286b2efc63fef"
+      },
+      {
+        "byte_length": 7228,
+        "path": "runtime/inputs.py",
+        "sha256": "ce58195e834811b5e952098335f4de1b8291b342a25a6fd251478b8eec542a79"
+      },
+      {
+        "byte_length": 4335,
+        "path": "runtime/packaging.py",
+        "sha256": "1fe779411bc00f51413356b9c94cd1f8f5ffaa9a5bcf3585fc301cf67af12255"
+      },
+      {
+        "byte_length": 3947,
+        "path": "runtime/releases.py",
+        "sha256": "5203282cbd29b6f9bb57108396ae384752f6ce927125a3d20259029d9d8d62cc"
+      },
+      {
+        "byte_length": 15022,
+        "path": "runtime/storage.py",
+        "sha256": "4682ee43538bd3396a1c4c26feb1466f2dc0bd23d337b2fe66e395c8e3b58401"
+      },
+      {
+        "byte_length": 18157,
+        "path": "runtime/validation.py",
+        "sha256": "9c1ea8b4dafa96cf54a2f0d96b64405db3e60d3f8eb3809d7107bdb1e88db157"
+      },
+      {
+        "byte_length": 2319,
+        "path": "skills/evidence-rules/SKILL.md",
+        "sha256": "d6f8aafa7edad8fa4c3e34b87bcbd1bb34af751dc390c0058510fac63740c2b9"
+      },
+      {
+        "byte_length": 9002,
+        "path": "skills/evo/SKILL.md",
+        "sha256": "d013e6ee45d2d073ca8cfed7e7039f9326b468c0c4a338d30001dbc14a19b184"
+      },
+      {
+        "byte_length": 3583,
+        "path": "skills/research-methods/SKILL.md",
+        "sha256": "4ec1d99923a7b17a1b1dcf480604d76be053b422fe500b5b37074b03d2a07787"
+      },
+      {
+        "byte_length": 2960,
+        "path": "skills/review-policy/SKILL.md",
+        "sha256": "48bcd63eca50addf27f7d67aa54a0eb8a19a07c99a5df5edf94b96539cab0088"
+      },
+      {
+        "byte_length": 11245,
+        "path": "skills/start/SKILL.md",
+        "sha256": "1583afbb6ac3e1be5bc5be47a0c9a48dc9b0fd86b3c70d97f59fc3152c96dd51"
+      }
+    ],
+    "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+    "schema_version": "zxy.package-release/v1",
+    "version": "0.1.2"
+  },
+  "package_root": "C:\\Users\\Lenovo\\.kimi-code\\zxy-evolution\\releases\\0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+  "package_sha256": "f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+  "phase": "INTEGRATION",
+  "repair_queue": [],
+  "repair_usage": {
+    "business-analyst": 0,
+    "data-researcher": 0,
+    "financial-analyst": 0,
+    "valuation-analyst": 0
+  },
+  "report_contract": {
+    "as_of": "2026-12-14",
+    "currency": "USD",
+    "default_scale": "millions except per-share amounts and ratios",
+    "format": "markdown",
+    "formats": [
+      "markdown",
+      "pdf"
+    ],
+    "latest_quarter": "Q1 FY2027 ended 2026-09-30",
+    "market_data_date": "2026-12-11",
+    "primary_fiscal_period": "FY2026 ended 2026-06-30",
+    "sections": [
+      "Executive conclusion and evidence scope",
+      "Business model, segments, competition, and growth drivers",
+      "Historical financial performance, profitability, liquidity, leverage, and returns",
+      "Cash flow, capital expenditure, free cash flow, and capital allocation",
+      "Azure, AI commercialization, and AI infrastructure returns",
+      "Growth prospects and material risks",
+      "Valuation, assumptions, and limitations",
+      "Robustness checks, unresolved issues, and evidence appendix"
+    ]
+  },
+  "requests": {
+    "request-0001-data-researcher": {
+      "dispatched_at": "2026-12-14T03:12:17.450946+00:00",
+      "effective_deadline_at": "2026-12-14T03:22:17.450946+00:00",
+      "kind": "worker",
+      "parent_agent_id": "research-lead-msft-fy2026-20261214-01",
+      "request": {
+        "attempt_id": "attempt-0001-data-researcher",
+        "dependencies": [],
+        "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "frozen_candidate_sha256": null,
+        "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+        "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+        "repair_allowance": 0,
+        "request_id": "request-0001-data-researcher",
+        "role": "data-researcher",
+        "round": 0,
+        "run_id": "msft-fy2026-20261214-01",
+        "schema_version": "zxy.work-request/v1",
+        "state_revision": 0,
+        "task_id": "data-researcher"
+      },
+      "scope": "full",
+      "submissions": [
+        {
+          "artifact_path": "attempts/attempt-0001-data-researcher/artifact.json",
+          "artifact_sha256": "38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b",
+          "attempt_id": "attempt-0001-data-researcher",
+          "child_agent_id": "agent-1",
+          "completed_at": "2026-12-14T03:28:36.593030+00:00",
+          "dependencies": [],
+          "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+          "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+          "parent_agent_id": "research-lead-msft-fy2026-20261214-01",
+          "payload": {
+            "completed_tasks": [
+              "Inspected all six frozen sources and verified all six SHA-256 hashes and byte lengths against the manifest; no duplicate document identities or hashes were found.",
+              "Normalized essential FY2024-FY2026 annual and Q1 FY2027 figures, business and segment evidence, Azure and AI evidence, risks, and market/Treasury inputs with exact locators.",
+              "Preserved accounting definitions, signs, units, scales, GAAP/non-GAAP distinctions, recast presentations, conflicts, gaps, and limitations; raw inputs and manifest were not modified.",
+              "Performed no analyst or valuation calculations. The returned artifact contains a top-level calculations list with value []."
+            ],
+            "key_findings": [
+              "Revenue for FY2024/FY2025/FY2026 was USD 245,122m/281,724m/331,839m; operating income was USD 109,433m/128,528m/155,237m; net income was USD 88,136m/101,832m/133,749m.",
+              "Cash from operations was USD 118,548m/136,162m/182,935m and cash-flow-statement additions to property and equipment were USD -44,477m/-64,551m/-115,948m for FY2024/FY2025/FY2026.",
+              "Q1 FY2027 revenue was USD 92,279m, operating income USD 45,915m, net income USD 36,629m, diluted EPS USD 4.92, CFO USD 58,000m, and property/equipment additions USD -39,367m.",
+              "Azure and other cloud services revenue grew 41% in FY2026 and 48% in Q1 FY2027. Q1 FY2027 disclosed Azure revenue was USD 33,165m versus USD 22,384m in the comparative quarter.",
+              "FY2026 annual three-segment and Q1 FY2027 recast two-segment presentations were preserved separately. OpenAI commercial-arrangement revenue was USD 24.1bn in FY2026 and USD 10.0bn in Q1 FY2027, but is not AI-specific ROI evidence.",
+              "The 2026-12-11 unadjusted NASDAQ close was USD 439.91 with volume 26,952,550. The hash-verified Treasury CSV contains a later actual row than the manifest metadata: 2026-12-11 10 Yr = 4.88%."
+            ],
+            "supporting_evidence": [
+              "msft-fy2026-10k-sec-html / 0001193125-26-323660-msft-20260630 / sha256 e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9: Part II Item 8 statements, Item 7 MD&A, Note 18 segment/product tables.",
+              "msft-q1-fy2027-10q-sec-html / 0001193125-26-436133-msft-20260930 / sha256 39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179: Part I Item 1 statements, Note 1 recast/OpenAI disclosures, Note 16 segment/product tables, Item 2 cloud and Azure disclosures.",
+              "msft-q1-fy2027-earnings-release / 0001193125-26-436122-ex99-1 / sha256 ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0: GAAP/non-GAAP reconciliation, Business Highlights, constant-currency and statement tables.",
+              "msft-sec-companyfacts-20261214 / CIK0000789019-companyfacts-20261214 / sha256 8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea: accession-filtered facts.us-gaap concepts and facts.dei.EntityCommonStockSharesOutstanding.",
+              "msft-nasdaq-close-20261211 / nasdaq-msft-historical-20261210-20261211 / sha256 481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85: data.tradesTable.rows where date=12/11/2026.",
+              "us-treasury-par-yield-20261203 / treasury-daily-par-yield-curve-2026-20261214 / sha256 0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf: actual CSV rows Date=12/11/2026 and Date=12/03/2026.",
+              "Artifact validation: absolute path exists, JSON parsed successfully, all request identities matched, calculations is a list and is empty, exact byte length 67906, and independently computed SHA-256 is 38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b."
+            ],
+            "unresolved_issues": [
+              "C-001: manifest metadata describes 2026-12-03 as latest Treasury observation, but the hash-verified CSV contains observations through 2026-12-11. The artifact uses the actual 2026-12-11 row and preserves 2026-12-03 separately.",
+              "Annual and Q1 segment presentations and Microsoft Cloud definitions are not directly spliceable.",
+              "No AI-only revenue, profit, invested capital, cash flow, utilization, or ROI evidence; no annual absolute Azure revenue.",
+              "No analyst consensus, peer valuation dataset, or preserved earnings-call guidance. No exact share count dated 2026-12-11; latest exact cover count is 7,426,194,552 at 2026-10-22. No market capitalization was calculated.",
+              "The native worker returned after the effective dispatch deadline; completion and source validation are recorded without claiming timely or verified final delivery."
+            ],
+            "work_request": {
+              "attempt_id": "attempt-0001-data-researcher",
+              "dependencies": [],
+              "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "frozen_candidate_sha256": null,
+              "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+              "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+              "repair_allowance": 0,
+              "request_id": "request-0001-data-researcher",
+              "role": "data-researcher",
+              "round": 0,
+              "run_id": "msft-fy2026-20261214-01",
+              "schema_version": "zxy.work-request/v1",
+              "state_revision": 0,
+              "task_id": "data-researcher"
+            }
+          },
+          "request_id": "request-0001-data-researcher",
+          "role": "data-researcher",
+          "round": 0,
+          "run_id": "msft-fy2026-20261214-01",
+          "schema_version": "zxy.worker-report/v1",
+          "started_at": "2026-12-14T03:12:17.450946+00:00",
+          "state_revision": 0,
+          "status": "completed",
+          "task_id": "data-researcher"
+        }
+      ]
+    }
+  },
+  "required_checks": [
+    "source-locators-and-hashes",
+    "reported-assumption-derived-separation",
+    "three-independent-ratio-recalculations",
+    "period-currency-unit-definition-consistency",
+    "valuation-method-selection-and-assumptions",
+    "final-package-validation",
+    "human-approval"
+  ],
+  "resolutions": [],
+  "review_in_progress": null,
+  "review_parent_agent_id": null,
+  "review_policy": {
+    "blocking_severities": [
+      "critical",
+      "major"
+    ],
+    "consecutive_clean_full_reviews": 2,
+    "minimum_independent_ratio_recalculations": 3,
+    "required_critics": [
+      "critic-lead"
+    ]
+  },
+  "reviews": [],
+  "revision": 3,
+  "run_id": "msft-fy2026-20261214-01",
+  "schema_version": "zxy.run-checkpoint/v1",
+  "status": "EXHAUSTED",
+  "target_company": "Microsoft Corporation (NASDAQ: MSFT)",
+  "updated_at": "2026-12-14T03:43:01.051641+00:00"
+}

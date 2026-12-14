@@ -1,0 +1,63 @@
+{
+  "calculation": {
+    "calculation_id": "cash-conversion-fy2026",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e",
+    "currency": "USD",
+    "formula_id": "cash_flow_conversion",
+    "formula_version": "v1",
+    "inputs": {
+      "net_income": "133749",
+      "operating_cash_flow": "182935"
+    },
+    "name": "FY2026 cash flow conversion",
+    "period": {
+      "current": "FY2026 ended 2026-06-30"
+    },
+    "result": "1.367748543914347023155313311",
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "schema_version": "zxy.calculation/v1",
+    "source_figures": [
+      {
+        "accounting_definition": "operating_cash_flow",
+        "currency": "USD",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "figure_id": "cash-conversion-fy2026-cfo",
+        "input_key": "operating_cash_flow",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Net cash from operations",
+        "locator": "Part II, Item 8, Cash Flows Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; named rows; values reordered FY2024, FY2025, FY2026; row=Net cash from operations",
+        "period": "FY2026 ended 2026-06-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "unit": "USD millions",
+        "value": "182935"
+      },
+      {
+        "accounting_definition": "net_income",
+        "currency": "USD",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "figure_id": "cash-conversion-fy2026-ni",
+        "input_key": "net_income",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Net income",
+        "locator": "Part II, Item 8, Income Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; values reordered here as FY2024, FY2025, FY2026; row=Net income",
+        "period": "FY2026 ended 2026-06-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "unit": "USD millions",
+        "value": "133749"
+      }
+    ],
+    "unit": "USD millions"
+  },
+  "evidence_label": "deterministic",
+  "operation": "calculate",
+  "status": "calculated"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": "zxy.calculation-request/v1",
+  "calculation": {
+    "schema_version": "zxy.calculation/v1",
+    "calculation_id": "azure-growth-q1-fy2027",
+    "name": "Q1 FY2027 Azure revenue growth",
+    "formula_id": "growth",
+    "formula_version": "v1",
+    "source_figures": [
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "azure-growth-q1-fy2027-cur",
+        "input_key": "current",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "line_item": "Azure",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "current_value",
+        "value": "33165",
+        "locator": "Part I, Item 1, Note 16\u2014Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Three Months Ended September 30, columns 2026 and 2025; row=Azure",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      },
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "azure-growth-q1-fy2027-prev",
+        "input_key": "prior",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "line_item": "Azure",
+        "period": "Q1 FY2026 ended 2025-09-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "prior_value",
+        "value": "22384",
+        "locator": "Part I, Item 1, Note 16\u2014Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Three Months Ended September 30, columns 2026 and 2025; row=Azure",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      }
+    ],
+    "period": {
+      "current": "Q1 FY2027 ended 2026-09-30",
+      "prior": "Q1 FY2026 ended 2025-09-30"
+    },
+    "unit": "USD millions",
+    "currency": "USD",
+    "inputs": {
+      "current": "33165",
+      "prior": "22384"
+    },
+    "result": null,
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+  }
+}

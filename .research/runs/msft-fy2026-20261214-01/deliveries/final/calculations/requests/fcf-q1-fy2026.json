@@ -1,0 +1,61 @@
+{
+  "schema_version": "zxy.calculation-request/v1",
+  "calculation": {
+    "schema_version": "zxy.calculation/v1",
+    "calculation_id": "fcf-q1-fy2026",
+    "name": "Q1 FY2026 free cash flow",
+    "formula_id": "free_cash_flow",
+    "formula_version": "v1",
+    "source_figures": [
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "fcf-q1-fy2026-cfo",
+        "input_key": "operating_cash_flow",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "line_item": "Net cash from operations",
+        "period": "Q1 FY2026 ended 2025-09-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "operating_cash_flow",
+        "value": "45057",
+        "locator": "Part I, Item 1, Cash Flows Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Net cash from operations",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      },
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "fcf-q1-fy2026-capex",
+        "input_key": "capital_expenditure",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "line_item": "Additions to property and equipment",
+        "period": "Q1 FY2026 ended 2025-09-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "capital_expenditure_cash_outflow",
+        "value": "-19394",
+        "locator": "Part I, Item 1, Cash Flows Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Additions to property and equipment",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      }
+    ],
+    "period": {
+      "current": "Q1 FY2026 ended 2025-09-30"
+    },
+    "unit": "USD millions",
+    "currency": "USD",
+    "inputs": {
+      "operating_cash_flow": "45057",
+      "capital_expenditure": "-19394"
+    },
+    "result": null,
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+  }
+}

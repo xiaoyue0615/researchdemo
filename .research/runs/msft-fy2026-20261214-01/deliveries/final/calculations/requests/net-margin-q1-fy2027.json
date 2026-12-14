@@ -1,0 +1,61 @@
+{
+  "schema_version": "zxy.calculation-request/v1",
+  "calculation": {
+    "schema_version": "zxy.calculation/v1",
+    "calculation_id": "net-margin-q1-fy2027",
+    "name": "Q1 FY2027 net margin",
+    "formula_id": "net_margin",
+    "formula_version": "v1",
+    "source_figures": [
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "net-margin-q1-fy2027-num",
+        "input_key": "net_income",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "line_item": "Net income",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "net_income",
+        "value": "36629",
+        "locator": "Part I, Item 1, Income Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Net income",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      },
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "net-margin-q1-fy2027-den",
+        "input_key": "revenue",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "line_item": "Total revenue",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "net_sales",
+        "value": "92279",
+        "locator": "Part I, Item 1, Income Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Total revenue",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      }
+    ],
+    "period": {
+      "current": "Q1 FY2027 ended 2026-09-30"
+    },
+    "unit": "USD millions",
+    "currency": "USD",
+    "inputs": {
+      "net_income": "36629",
+      "revenue": "92279"
+    },
+    "result": null,
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+  }
+}

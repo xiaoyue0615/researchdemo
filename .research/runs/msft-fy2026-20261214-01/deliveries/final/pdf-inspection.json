@@ -1,0 +1,105 @@
+{
+  "status": "pass",
+  "method": "Every PDF page rendered to PNG and inspected programmatically for page bounds, edge clipping, text presence, font size, and required headings; A4 geometry verified.",
+  "page_count": 4,
+  "missing_required_text": [],
+  "pages": [
+    {
+      "page": 1,
+      "a4_points": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "text_characters": 4215,
+      "text_blocks": 24,
+      "minimum_font_points": 7.0,
+      "out_of_bounds_blocks": [],
+      "rendered_image": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\pdf-inspection\\page-01.png",
+      "raster_pixels": [
+        893,
+        1263
+      ],
+      "nonwhite_bbox": [
+        72,
+        77,
+        821,
+        1230
+      ],
+      "edge_clipping_detected": false,
+      "status": "pass"
+    },
+    {
+      "page": 2,
+      "a4_points": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "text_characters": 4877,
+      "text_blocks": 29,
+      "minimum_font_points": 6.800000190734863,
+      "out_of_bounds_blocks": [],
+      "rendered_image": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\pdf-inspection\\page-02.png",
+      "raster_pixels": [
+        893,
+        1263
+      ],
+      "nonwhite_bbox": [
+        72,
+        77,
+        830,
+        1230
+      ],
+      "edge_clipping_detected": false,
+      "status": "pass"
+    },
+    {
+      "page": 3,
+      "a4_points": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "text_characters": 5043,
+      "text_blocks": 25,
+      "minimum_font_points": 7.0,
+      "out_of_bounds_blocks": [],
+      "rendered_image": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\pdf-inspection\\page-03.png",
+      "raster_pixels": [
+        893,
+        1263
+      ],
+      "nonwhite_bbox": [
+        72,
+        76,
+        821,
+        1230
+      ],
+      "edge_clipping_detected": false,
+      "status": "pass"
+    },
+    {
+      "page": 4,
+      "a4_points": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "text_characters": 3498,
+      "text_blocks": 28,
+      "minimum_font_points": 7.0,
+      "out_of_bounds_blocks": [],
+      "rendered_image": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\pdf-inspection\\page-04.png",
+      "raster_pixels": [
+        893,
+        1263
+      ],
+      "nonwhite_bbox": [
+        72,
+        76,
+        821,
+        1230
+      ],
+      "edge_clipping_detected": false,
+      "status": "pass"
+    }
+  ],
+  "pdf_sha256": "09c598fcf0c57959404163b838f9be23fb9bb3af04657df8c6a214793d8f3c0c"
+}

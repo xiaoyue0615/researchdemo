@@ -1,0 +1,169 @@
+{
+  "status": "calculated",
+  "evidence_label": "deterministic",
+  "count": 18,
+  "calculations": [
+    {
+      "calculation_id": "revenue-growth-fy2025",
+      "formula_id": "growth",
+      "result": "0.1493215623240671991906071262",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\revenue-growth-fy2025.json",
+      "request_sha256": "0e561534fb071b93875774521c44a7cbb949a53c066b4b665e724c6127aee0b6",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\revenue-growth-fy2025.json",
+      "result_sha256": "6da47c5238a26c06f40afcd1235fd6abf63f0554bc265a3b9bad4d52f371ef73"
+    },
+    {
+      "calculation_id": "revenue-growth-fy2026",
+      "formula_id": "growth",
+      "result": "0.1778868679984665843165651489",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\revenue-growth-fy2026.json",
+      "request_sha256": "65722e8d370e63ec491f193c72973dce4859c3b732d9032c08c43fc9aeecbe2c",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\revenue-growth-fy2026.json",
+      "result_sha256": "99b01c7ef1b6a913647f4544de7a890cef2ca1908ef2e7c21874429026ecedcd"
+    },
+    {
+      "calculation_id": "revenue-growth-q1-fy2027",
+      "formula_id": "growth",
+      "result": "0.1880447517155253434269308511",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\revenue-growth-q1-fy2027.json",
+      "request_sha256": "f75e3add574f798a62590cb1b6e44a321b9bba28366769e9b3bf16b972d24141",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\revenue-growth-q1-fy2027.json",
+      "result_sha256": "44b718de1b93de7e8d03b7da35f9696e4e635cbc733955fa77738ad5a221a047"
+    },
+    {
+      "calculation_id": "azure-growth-q1-fy2027",
+      "formula_id": "growth",
+      "result": "0.4816386704789135096497498213",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\azure-growth-q1-fy2027.json",
+      "request_sha256": "41f33640a1444b41ccd75dc04c02f437e04d08a6575f0575ebd0f0500399b054",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\azure-growth-q1-fy2027.json",
+      "result_sha256": "b62d8df9fdc8e6d6290baa4053096781c1d8639d444995e932b56b606f8cee02"
+    },
+    {
+      "calculation_id": "operating-margin-fy2024",
+      "formula_id": "operating_margin",
+      "result": "0.4464429957327371676144940071",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\operating-margin-fy2024.json",
+      "request_sha256": "996f04a9b0d657e4fecff75dd500f5ad150f17156e952e7af19899c6090edcde",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\operating-margin-fy2024.json",
+      "result_sha256": "23e0fb43c82cac74994d06e2f251181dc8086f47063dd6c38f5155f04e26b852"
+    },
+    {
+      "calculation_id": "operating-margin-fy2025",
+      "formula_id": "operating_margin",
+      "result": "0.4562195624085984864619272763",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\operating-margin-fy2025.json",
+      "request_sha256": "b102efa7e8b04b866ead319cc65f3c1791d04f1c66bd1acbfa937d15c29ef3b9",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\operating-margin-fy2025.json",
+      "result_sha256": "ecfb8d76d7e831c86532f51e7e2c7d742751dc06a5325f753cb5da5da564cc56"
+    },
+    {
+      "calculation_id": "operating-margin-fy2026",
+      "formula_id": "operating_margin",
+      "result": "0.4678081840892722073053498835",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\operating-margin-fy2026.json",
+      "request_sha256": "352de58e74688cd7305eba7fd4ad21c3fe6bf823610199d9838729da0a1a9e11",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\operating-margin-fy2026.json",
+      "result_sha256": "9369d94a3030affe2e2f4d71a0d3ce56cabaeff9643074391dbaacc9c5df9cf5"
+    },
+    {
+      "calculation_id": "fcf-fy2024",
+      "formula_id": "free_cash_flow",
+      "result": "74071",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\fcf-fy2024.json",
+      "request_sha256": "00e01849ac8ff912e3c9f73ebe6f157901276285b16733d63f02a8ec4cdafa93",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\fcf-fy2024.json",
+      "result_sha256": "26bcd1698dee2199d7924df4a67adf2794a940ed6c515b935b5541993b672199"
+    },
+    {
+      "calculation_id": "fcf-fy2025",
+      "formula_id": "free_cash_flow",
+      "result": "71611",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\fcf-fy2025.json",
+      "request_sha256": "4d2863ad8a369be668efe345c444983d41c64c3da2d7ff3c578ea76beb9edbe2",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\fcf-fy2025.json",
+      "result_sha256": "818e3488999a3da7f3e91ccd67aa67e280a7f5f2e38dd77e472456db714b8438"
+    },
+    {
+      "calculation_id": "fcf-fy2026",
+      "formula_id": "free_cash_flow",
+      "result": "66987",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\fcf-fy2026.json",
+      "request_sha256": "fad9feed15e2c3c4fac3018c3a0e60a0eadf3f941c908cb6c1bb24f68722a0e4",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\fcf-fy2026.json",
+      "result_sha256": "352bad2f24fb3fa2ce18c3e9b6a7329362c5fcc6ad54640f6259ebe6c4aefbef"
+    },
+    {
+      "calculation_id": "operating-margin-q1-fy2027",
+      "formula_id": "operating_margin",
+      "result": "0.4975671604590426857681596029",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\operating-margin-q1-fy2027.json",
+      "request_sha256": "e44e2bbbde7317368466dd738abcd5e5dece6e3743bc0d1160c8b9dc043a1e70",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\operating-margin-q1-fy2027.json",
+      "result_sha256": "233c843e21fa615d4a1ac7bdee3b680f66777eda8dc19843616e213e31b9107f"
+    },
+    {
+      "calculation_id": "net-margin-fy2026",
+      "formula_id": "net_margin",
+      "result": "0.403053890591521792194407529",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\net-margin-fy2026.json",
+      "request_sha256": "58e005164247b8c2cc6b73ca803a0e84450f74a32ec6cb5d1c11118f2c1db12d",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\net-margin-fy2026.json",
+      "result_sha256": "409bd8fc0ee45c0a0f8abd6ba07dbc33c3e219cd953e73c9f5d7a811597843aa"
+    },
+    {
+      "calculation_id": "net-margin-q1-fy2027",
+      "formula_id": "net_margin",
+      "result": "0.3969375480878639777197412196",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\net-margin-q1-fy2027.json",
+      "request_sha256": "bdbe94cebbfc0e8c0307403feaed0b323a477a99ed4bc6b4521e1be66947f53a",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\net-margin-q1-fy2027.json",
+      "result_sha256": "07e68e11040eaeadbb7cb20939f5b8a3dd507c663d9f8bc8cc54f9afea069150"
+    },
+    {
+      "calculation_id": "fcf-q1-fy2027",
+      "formula_id": "free_cash_flow",
+      "result": "18633",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\fcf-q1-fy2027.json",
+      "request_sha256": "bde3690ba9ea89784e7f4b68242c8feb7d0f0fe9cfe07fc3af9e0765b60ca648",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\fcf-q1-fy2027.json",
+      "result_sha256": "546622e9132d99dc88877230aa786dc09bc926fe80e0a2d97798f04831180861"
+    },
+    {
+      "calculation_id": "fcf-q1-fy2026",
+      "formula_id": "free_cash_flow",
+      "result": "25663",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\fcf-q1-fy2026.json",
+      "request_sha256": "858333b4d58cf5a2e3c446ecde6df5f0da8cc9af98fe3d7ea5e0e0c5e575bab5",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\fcf-q1-fy2026.json",
+      "result_sha256": "2a2ca31d39dd5a7a967ab6694f36ae591618e7829612577ba265cdc799592dbb"
+    },
+    {
+      "calculation_id": "current-ratio-fy2026",
+      "formula_id": "current_ratio",
+      "result": "1.230327261957648452539612024",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\current-ratio-fy2026.json",
+      "request_sha256": "d7c0d2619af8d7bd81d62a84c859a5d8f4f923378d83710ab4018ad5a00d2b9f",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\current-ratio-fy2026.json",
+      "result_sha256": "4ea7d515c11e0c16b03f25461a43415d06d853aea2d9c2b952ed24c920fdf7a7"
+    },
+    {
+      "calculation_id": "cash-conversion-fy2026",
+      "formula_id": "cash_flow_conversion",
+      "result": "1.367748543914347023155313311",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\cash-conversion-fy2026.json",
+      "request_sha256": "ce756944170d0648640bf25740f06283bdd7c2d7904def4fc0eadeb6edf179ca",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\cash-conversion-fy2026.json",
+      "result_sha256": "03c9d2e9dd16f0fd4a5886b76f9ebf23cb8678de6825559e0486d0c89e2ed098"
+    },
+    {
+      "calculation_id": "roe-average-fy2026",
+      "formula_id": "return_on_average_capital",
+      "result": "0.3403862745048137977721392706",
+      "request_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\requests\\roe-average-fy2026.json",
+      "request_sha256": "b1347ac6053dda9f375785e5b589c713c67eca5af0f1df2eca5d902048b231f5",
+      "result_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\deliveries\\final\\calculations\\results\\roe-average-fy2026.json",
+      "result_sha256": "c7be5f35d25b88d92ed1462a9eb8f391b1c39a8a978062542918d3f42f0e6742"
+    }
+  ]
+}

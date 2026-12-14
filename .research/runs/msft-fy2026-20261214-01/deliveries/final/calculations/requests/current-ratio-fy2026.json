@@ -1,0 +1,61 @@
+{
+  "schema_version": "zxy.calculation-request/v1",
+  "calculation": {
+    "schema_version": "zxy.calculation/v1",
+    "calculation_id": "current-ratio-fy2026",
+    "name": "FY2026 current ratio",
+    "formula_id": "current_ratio",
+    "formula_version": "v1",
+    "source_figures": [
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "current-ratio-fy2026-ca",
+        "input_key": "current_assets",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "line_item": "Total current assets",
+        "period": "FY2026 ended 2026-06-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "current_assets",
+        "value": "207710",
+        "locator": "Part II, Item 8, Balance Sheets, June 30 columns 2026 and 2025; named rows; values reordered here as FY2025, FY2026; row=Total current assets",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      },
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "current-ratio-fy2026-cl",
+        "input_key": "current_liabilities",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "line_item": "Total current liabilities",
+        "period": "FY2026 ended 2026-06-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "current_liabilities",
+        "value": "168825",
+        "locator": "Part II, Item 8, Balance Sheets, June 30 columns 2026 and 2025; named rows; values reordered here as FY2025, FY2026; row=Total current liabilities",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      }
+    ],
+    "period": {
+      "current": "FY2026 ended 2026-06-30"
+    },
+    "unit": "USD millions",
+    "currency": "USD",
+    "inputs": {
+      "current_assets": "207710",
+      "current_liabilities": "168825"
+    },
+    "result": null,
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+  }
+}

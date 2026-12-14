@@ -1,0 +1,61 @@
+{
+  "schema_version": "zxy.calculation-request/v1",
+  "calculation": {
+    "schema_version": "zxy.calculation/v1",
+    "calculation_id": "fcf-fy2024",
+    "name": "FY2024 free cash flow",
+    "formula_id": "free_cash_flow",
+    "formula_version": "v1",
+    "source_figures": [
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "fcf-fy2024-cfo",
+        "input_key": "operating_cash_flow",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "line_item": "Net cash from operations",
+        "period": "FY2024 ended 2024-06-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "operating_cash_flow",
+        "value": "118548",
+        "locator": "Part II, Item 8, Cash Flows Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; named rows; values reordered FY2024, FY2025, FY2026; row=Net cash from operations",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      },
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "fcf-fy2024-capex",
+        "input_key": "capital_expenditure",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "line_item": "Additions to property and equipment",
+        "period": "FY2024 ended 2024-06-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "capital_expenditure_cash_outflow",
+        "value": "-44477",
+        "locator": "Part II, Item 8, Cash Flows Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; named rows; values reordered FY2024, FY2025, FY2026; row=Additions to property and equipment",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      }
+    ],
+    "period": {
+      "current": "FY2024 ended 2024-06-30"
+    },
+    "unit": "USD millions",
+    "currency": "USD",
+    "inputs": {
+      "operating_cash_flow": "118548",
+      "capital_expenditure": "-44477"
+    },
+    "result": null,
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+  }
+}

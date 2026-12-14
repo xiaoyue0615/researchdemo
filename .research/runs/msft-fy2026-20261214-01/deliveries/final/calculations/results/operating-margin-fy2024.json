@@ -1,0 +1,63 @@
+{
+  "calculation": {
+    "calculation_id": "operating-margin-fy2024",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e",
+    "currency": "USD",
+    "formula_id": "operating_margin",
+    "formula_version": "v1",
+    "inputs": {
+      "operating_income": "109433",
+      "revenue": "245122"
+    },
+    "name": "FY2024 operating margin",
+    "period": {
+      "current": "FY2024 ended 2024-06-30"
+    },
+    "result": "0.4464429957327371676144940071",
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "schema_version": "zxy.calculation/v1",
+    "source_figures": [
+      {
+        "accounting_definition": "operating_income",
+        "currency": "USD",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "figure_id": "operating-margin-fy2024-num",
+        "input_key": "operating_income",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Operating income",
+        "locator": "Part II, Item 8, Income Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; values reordered here as FY2024, FY2025, FY2026; row=Operating income",
+        "period": "FY2024 ended 2024-06-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "unit": "USD millions",
+        "value": "109433"
+      },
+      {
+        "accounting_definition": "net_sales",
+        "currency": "USD",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "figure_id": "operating-margin-fy2024-den",
+        "input_key": "revenue",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Total revenue",
+        "locator": "Part II, Item 8, Income Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; values reordered here as FY2024, FY2025, FY2026; row=Total revenue",
+        "period": "FY2024 ended 2024-06-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "unit": "USD millions",
+        "value": "245122"
+      }
+    ],
+    "unit": "USD millions"
+  },
+  "evidence_label": "deterministic",
+  "operation": "calculate",
+  "status": "calculated"
+}

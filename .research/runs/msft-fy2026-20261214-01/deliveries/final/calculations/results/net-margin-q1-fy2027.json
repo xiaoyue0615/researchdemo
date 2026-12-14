@@ -1,0 +1,63 @@
+{
+  "calculation": {
+    "calculation_id": "net-margin-q1-fy2027",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e",
+    "currency": "USD",
+    "formula_id": "net_margin",
+    "formula_version": "v1",
+    "inputs": {
+      "net_income": "36629",
+      "revenue": "92279"
+    },
+    "name": "Q1 FY2027 net margin",
+    "period": {
+      "current": "Q1 FY2027 ended 2026-09-30"
+    },
+    "result": "0.3969375480878639777197412196",
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "schema_version": "zxy.calculation/v1",
+    "source_figures": [
+      {
+        "accounting_definition": "net_income",
+        "currency": "USD",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "figure_id": "net-margin-q1-fy2027-num",
+        "input_key": "net_income",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Net income",
+        "locator": "Part I, Item 1, Income Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Net income",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "unit": "USD millions",
+        "value": "36629"
+      },
+      {
+        "accounting_definition": "net_sales",
+        "currency": "USD",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "figure_id": "net-margin-q1-fy2027-den",
+        "input_key": "revenue",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact.",
+        "line_item": "Total revenue",
+        "locator": "Part I, Item 1, Income Statements, Three Months Ended September 30, columns 2026 and 2025; named rows; row=Total revenue",
+        "period": "Q1 FY2027 ended 2026-09-30",
+        "scale": "millions",
+        "schema_version": "zxy.source-figure/v1",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "unit": "USD millions",
+        "value": "92279"
+      }
+    ],
+    "unit": "USD millions"
+  },
+  "evidence_label": "deterministic",
+  "operation": "calculate",
+  "status": "calculated"
+}

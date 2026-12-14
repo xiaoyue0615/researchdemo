@@ -1,0 +1,61 @@
+{
+  "schema_version": "zxy.calculation-request/v1",
+  "calculation": {
+    "schema_version": "zxy.calculation/v1",
+    "calculation_id": "operating-margin-fy2024",
+    "name": "FY2024 operating margin",
+    "formula_id": "operating_margin",
+    "formula_version": "v1",
+    "source_figures": [
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "operating-margin-fy2024-num",
+        "input_key": "operating_income",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "line_item": "Operating income",
+        "period": "FY2024 ended 2024-06-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "operating_income",
+        "value": "109433",
+        "locator": "Part II, Item 8, Income Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; values reordered here as FY2024, FY2025, FY2026; row=Operating income",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      },
+      {
+        "schema_version": "zxy.source-figure/v1",
+        "figure_id": "operating-margin-fy2024-den",
+        "input_key": "revenue",
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "line_item": "Total revenue",
+        "period": "FY2024 ended 2024-06-30",
+        "unit": "USD millions",
+        "currency": "USD",
+        "scale": "millions",
+        "accounting_definition": "net_sales",
+        "value": "245122",
+        "locator": "Part II, Item 8, Income Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; values reordered here as FY2024, FY2025, FY2026; row=Total revenue",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "is_synthetic": false,
+        "limitations": "Committed Data artifact normalization; reported GAAP/source-native fact."
+      }
+    ],
+    "period": {
+      "current": "FY2024 ended 2024-06-30"
+    },
+    "unit": "USD millions",
+    "currency": "USD",
+    "inputs": {
+      "operating_income": "109433",
+      "revenue": "245122"
+    },
+    "result": null,
+    "rounding": "50-digit Decimal calculation; 28-significant-digit final presentation",
+    "code_artifact": "calculations.py",
+    "code_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+  }
+}
