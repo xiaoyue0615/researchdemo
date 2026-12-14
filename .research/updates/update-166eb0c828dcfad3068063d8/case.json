@@ -1,0 +1,40 @@
+{
+  "changed_source_ids": [],
+  "created_at": "2026-12-14T05:33:52.675983+00:00",
+  "current": false,
+  "dedup_key": "166eb0c828dcfad3068063d887bfc88195f85a4cfe0e1a919283daf3821555c2",
+  "dependency_graph": [
+    {
+      "artifact_id": "attempt-0001-data-researcher-artifact",
+      "dependencies": [
+        "msft-public-snapshot-20261214-v1",
+        "microsoft-msft-fy2026-q1fy2027-20261214"
+      ],
+      "role": "data-researcher",
+      "status": "committed"
+    }
+  ],
+  "invalidated_artifact_ids": [],
+  "new_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "new_snapshot_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\manifest.json",
+  "new_snapshot_sha256": "b451c289b5c42f9454c27900fddb605c3b1aed5cf8d1397ba449fea8c634e908",
+  "original_case_id": "microsoft-msft-fy2026-q1fy2027-20261214",
+  "original_run_id": "msft-fy2026-20261214-01",
+  "original_snapshot_sha256": "b451c289b5c42f9454c27900fddb605c3b1aed5cf8d1397ba449fea8c634e908",
+  "previous_outputs_sha256": "0914b7444bcab79f11824ed823a66d0bdde9465f1787c92cb45ebd243c0e72d7",
+  "project_root": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo",
+  "required_clean_full_reviews": 2,
+  "reusable_artifact_ids": [
+    "attempt-0001-data-researcher-artifact"
+  ],
+  "revision": 0,
+  "schema_version": "zxy.update-case/v1",
+  "status": "PENDING_REEXECUTION",
+  "trigger_id": "msft-continuation-unlimited-20261214-01",
+  "trigger_kind": "continuation",
+  "trigger_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\msft-continuation-trigger.json",
+  "trigger_sha256": "ac86c9b818942a52bc92988f118cb7ee58e5a56611edddab0ffa32fa2b4e60d2",
+  "update_case_id": "update-166eb0c828dcfad3068063d8",
+  "updated_at": "2026-12-14T05:33:52.675983+00:00",
+  "updated_run_id": null
+}

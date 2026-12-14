@@ -1,0 +1,19 @@
+{
+  "attempt_id": "attempt-0013-critic-lead-round-1",
+  "dependencies": [
+    "microsoft-fy2026-v1"
+  ],
+  "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+  "frozen_candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "output_path": "attempts/attempt-0013-critic-lead-round-1/artifact.json",
+  "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "repair_allowance": 0,
+  "request_id": "request-0013-critic-lead-round-1",
+  "role": "critic-lead",
+  "round": 1,
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "schema_version": "zxy.work-request/v1",
+  "state_revision": 12,
+  "task_id": "critic-lead-round-1"
+}

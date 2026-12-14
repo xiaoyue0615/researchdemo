@@ -1,0 +1,17 @@
+{
+  "attempt_id": "attempt-0001-data-researcher",
+  "dependencies": [],
+  "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "frozen_candidate_sha256": null,
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+  "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+  "repair_allowance": 0,
+  "request_id": "request-0001-data-researcher",
+  "role": "data-researcher",
+  "round": 0,
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "schema_version": "zxy.work-request/v1",
+  "state_revision": 0,
+  "task_id": "data-researcher"
+}

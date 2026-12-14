@@ -7,8 +7,8 @@
   "budgets": {
     "review_rounds": 3,
     "repair_allowance_per_task": 1,
-    "task_wait_minutes": 10,
-    "total_elapsed_minutes": 30
+    "task_wait_minutes": null,
+    "total_elapsed_minutes": null
   },
   "review_policy": {
     "required_critics": ["critic-lead"],

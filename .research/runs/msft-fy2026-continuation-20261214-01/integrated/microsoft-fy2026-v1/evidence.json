@@ -1,0 +1,71 @@
+{
+  "artifacts": {
+    "attempt-0001-data-researcher-artifact": {
+      "attempt_id": "attempt-0001-data-researcher",
+      "kind": "worker",
+      "path": "attempts/attempt-0001-data-researcher/artifact.json",
+      "request_id": "request-0001-data-researcher",
+      "role": "data-researcher",
+      "sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+      "task_id": "data-researcher"
+    },
+    "attempt-0003-business-analyst-artifact": {
+      "attempt_id": "attempt-0003-business-analyst",
+      "kind": "worker",
+      "path": "attempts/attempt-0003-business-analyst/artifact.json",
+      "request_id": "request-0003-business-analyst",
+      "role": "business-analyst",
+      "sha256": "fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1",
+      "task_id": "business-analyst"
+    },
+    "attempt-0007-financial-analyst-artifact": {
+      "attempt_id": "attempt-0007-financial-analyst",
+      "kind": "worker",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "request_id": "request-0007-financial-analyst",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+      "task_id": "financial-analyst"
+    }
+  },
+  "calculation_ids": [
+    "FIN-CALC-001",
+    "FIN-CALC-002",
+    "FIN-CALC-013",
+    "FIN-CALC-004",
+    "FIN-CALC-005",
+    "FIN-CALC-006",
+    "FIN-CALC-014",
+    "FIN-CALC-015",
+    "FIN-CALC-007",
+    "FIN-CALC-008",
+    "FIN-CALC-009",
+    "FIN-CALC-016",
+    "FIN-CALC-017",
+    "FIN-CALC-010",
+    "FIN-CALC-011",
+    "FIN-CALC-012",
+    "FIN-CALC-018",
+    "FIN-CALC-019",
+    "FIN-CALC-020",
+    "FIN-CALC-021",
+    "FIN-CALC-022",
+    "FIN-CALC-023",
+    "FIN-CALC-024",
+    "FIN-CALC-025",
+    "FIN-CALC-026",
+    "FIN-CALC-027",
+    "FIN-CALC-028",
+    "FIN-CALC-029",
+    "FIN-CALC-030",
+    "FIN-CALC-031",
+    "FIN-CALC-032",
+    "FIN-CALC-033",
+    "FIN-CALC-034",
+    "FIN-CALC-035",
+    "FIN-CALC-036",
+    "FIN-CALC-037"
+  ],
+  "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+  "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126"
+}

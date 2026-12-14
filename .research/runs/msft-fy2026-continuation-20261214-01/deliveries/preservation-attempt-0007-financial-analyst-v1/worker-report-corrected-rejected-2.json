@@ -1,0 +1,70 @@
+{
+  "schema_version": "zxy.worker-report/v1",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "task_id": "financial-analyst",
+  "request_id": "request-0007-financial-analyst",
+  "attempt_id": "attempt-0007-financial-analyst",
+  "role": "financial-analyst",
+  "round": 0,
+  "state_revision": 6,
+  "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+  "child_agent_id": "agent-1",
+  "status": "completed",
+  "artifact_path": "C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0007-financial-analyst/artifact.json",
+  "artifact_sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+  "dependencies": [
+    "attempt-0001-data-researcher-artifact"
+  ],
+  "started_at": "2026-12-14T08:50:07.977021+00:00",
+  "completed_at": "2026-12-14T09:11:01.179056+00:00",
+  "payload": {
+    "work_request": {
+      "attempt_id": "attempt-0007-financial-analyst",
+      "dependencies": [
+        "attempt-0001-data-researcher-artifact"
+      ],
+      "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+      "frozen_candidate_sha256": null,
+      "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+      "output_path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+      "repair_allowance": 0,
+      "request_id": "request-0007-financial-analyst",
+      "role": "financial-analyst",
+      "round": 0,
+      "run_id": "msft-fy2026-continuation-20261214-01",
+      "schema_version": "zxy.work-request/v1",
+      "state_revision": 6,
+      "task_id": "financial-analyst"
+    },
+    "completed_tasks": [
+      "Completed full-scope Microsoft financial analysis for FY2024-FY2026 and Q1 FY2027 versus Q1 FY2026 using only committed Data dependency attempt-0001-data-researcher-artifact and the frozen brief/config/input boundary.",
+      "Covered growth, profitability, cash flow and free cash flow, capital allocation, liquidity, reported leverage components, returns, Azure and AI commercialization, infrastructure, financial and execution risks, limitations, conflicts, and gaps; no valuation, forecast, or AI ROI was inferred.",
+      "Produced zxy.worker-artifact/v1 at the authorized output path with exact request identities and nested WorkRequest, 36 unique source-bound runtime calculations across eight versioned formulas, and no new sources or modifications to earlier work.",
+      "Lead independently parsed the returned artifact, verified every top-level request identity and dependency, reverified the dependency hash, and independently executed the runtime calculation engine for all 36 calculation specifications; every complete calculation record and result matched with no validation errors."
+    ],
+    "key_findings": [
+      "Derived total-revenue growth ratios were 0.1493215623240671991906071262 for FY2025, 0.1778868679984665843165651489 for FY2026, and 0.1880447517155253434269308511 for Q1 FY2027; annual and three-month comparisons remain distinct.",
+      "Operating margins expanded while gross margins compressed: FY2026 operating margin was 0.4678081840892722073053498835 and Q1 FY2027 was 0.4975671604590426857681596029.",
+      "CFO exceeded net income throughout, but FCF declined from 74071 USD million in FY2024 to 71611 in FY2025 and 66987 in FY2026. Q1 FY2027 FCF was 18633 versus 25663 in Q1 FY2026 as cash capex increased substantially.",
+      "FY2026 return on average equity was 0.3403862745048137977721392706. The current ratio moderated to 1.230327261957648452539612024 at June 30, 2026 and 1.224843388081701410823331228 at September 30, 2026.",
+      "Q1 Azure revenue growth was 0.4816386704789135096497498213 and adjusted non-GAAP net-income growth was 0.1812668245062108779554373561. Commercialization is evident, but the snapshot does not support AI-specific ROI."
+    ],
+    "supporting_evidence": [
+      "Committed Data artifact C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0001-data-researcher/artifact.json was independently hashed as 18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf.",
+      "All 36 calculations used zxy.calculation-request/v1, runtime calculate, decimal strings, raw SourceFigure provenance, and versioned formulas; lead validation checked 74 source figures against committed source identities and found no mismatches. Calculation IDs are FIN-CALC-001, FIN-CALC-002, FIN-CALC-004 through FIN-CALC-037 inclusive; FIN-CALC-003 is unused.",
+      "Runtime calculations.py SHA-256 is 64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e. Independent runtime execution reproduced all 36 complete calculation records exactly, and calculation_runtime_evidence agrees with the calculation list.",
+      "Material reported claims use exact source_id, document_id, locator, and sha256 citations. Derived claims reference calculation_id values; judgments and limitations are labeled.",
+      "Native host correlation is available: functions.Agent returned agent_id=agent-1, actual_subagent_type=financial-analyst, status=completed, and stop_reason=completed. The parent_agent_id is the exact Controller-supplied logical correlation, not a native host ID.",
+      "The artifact is 125248 bytes; SHA-256 computed independently from its exact returned bytes is 57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a."
+    ],
+    "unresolved_issues": [
+      "C-001 remains preserved: stale Treasury manifest metadata conflicts with the actual 2026-12-11 observation; no Treasury-dependent valuation was performed.",
+      "G-001 through G-006 remain: no AI-specific financial returns, annual absolute Azure revenue, analyst consensus, peer valuation inputs, forward guidance, or exact market-date share count are available.",
+      "FA-G-007 remains: FY2024 ROAE is unavailable without FY2023 opening equity; Q1 returns were not annualized; debt ratios were omitted rather than inventing a raw total-debt subtotal.",
+      "Annual former-segment and Q1 recast-segment presentations, annual and Q1 cloud definitions, GAAP and non-GAAP measures, cash capex and noncash leases, and annual and quarterly periods remain distinct and not directly interchangeable."
+    ]
+  }
+}

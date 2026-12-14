@@ -1,0 +1,218 @@
+{
+  "schema_version": "zxy.worker-artifact/v1",
+  "artifact_id": "attempt-0013-critic-lead-round-1-artifact",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "task_id": "critic-lead-round-1",
+  "request_id": "request-0013-critic-lead-round-1",
+  "attempt_id": "attempt-0013-critic-lead-round-1",
+  "role": "critic-lead",
+  "critic_role": "critic-lead",
+  "round": 1,
+  "review_round": 1,
+  "state_revision": 12,
+  "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+  "frozen_candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+  "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+  "dependencies": ["microsoft-fy2026-v1"],
+  "repair_allowance": 0,
+  "output_path": "attempts/attempt-0013-critic-lead-round-1/artifact.json",
+  "request_context_schema_version": "zxy.work-request/v1",
+  "dispatch_scope": "full",
+  "effective_deadline": null,
+  "effective_task_seconds": null,
+  "parent_correlation": {
+    "value": "critic-lead-r1-ef3f9c040976-12",
+    "type": "controller-supplied-logical-correlation",
+    "is_native_host_id": false
+  },
+  "native_identity_exposed_by_host": null,
+  "host_exposed_native_identities": [],
+  "is_synthetic": false,
+  "status": "completed",
+  "review_status": "clean",
+  "review_scope": "Consolidated full-scope source, calculation, valuation, and analytical review of the identical frozen candidate, narrative, evidence snapshot, committed analyst artifacts, brief/config, and shared policies.",
+  "identity_verification": {
+    "candidate_id": "microsoft-fy2026-v1",
+    "candidate_canonical_sha256_verified": true,
+    "candidate_file_byte_sha256": "d433941d23486be82ea286db89ff721329edeb5ff948c484f480a4e1b87959d4",
+    "report_artifact_id": "microsoft-fy2026-v1-report",
+    "report_sha256": "7b77f76d00c292c3af28a75e3f1f7e785262e99ac300194cdd1600fc62e71178",
+    "report_delivery_and_integrated_copies_byte_identical": true,
+    "candidate_delivery_and_integrated_copies_byte_identical": true,
+    "evidence_file_sha256": "ff49c49039cb5b9afe59bd1bd36d2c11bed62f7e9c07294acc0099ba429bcf92",
+    "evidence_snapshot_identity_recomputed_and_verified": true,
+    "candidate_schema_valid": true,
+    "candidate_calculation_ids_match_committed_financial_artifact_exactly": true,
+    "committed_artifact_hashes_verified": {
+      "attempt-0001-data-researcher-artifact": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+      "attempt-0003-business-analyst-artifact": "fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1",
+      "attempt-0007-financial-analyst-artifact": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+      "attempt-0010-valuation-analyst-artifact": "3bbee3ca901d290bf48fb750ad0e744e596984dba1312c113fdfa7eb299fb781"
+    }
+  },
+  "domain_reviews": [
+    {
+      "domain": "source",
+      "status": "passed",
+      "issue_count": 0,
+      "summary": "All six frozen non-synthetic source hashes and byte lengths agree with the committed Data register. Source/document/hash identities checked across committed artifacts showed no mismatches. Material narrative figures have source keys and document-specific locators resolved by exact source_id, document_id, and sha256 values. Raw official HTML, Companyfacts, NASDAQ, and Treasury evidence supports the sampled material figures and qualitative claims. Retrieval cutoff, annual versus quarterly periods, units, scales, GAAP/non-GAAP distinctions, and changed segment/cloud definitions are preserved. C-001 is disclosed without silently reconciling the Treasury metadata conflict.",
+      "evidence_refs": [
+        "integrated/microsoft-fy2026-v1/report.md lines 10, 16, 24-57, 103-120, 138-168, 176-201, 209-231, and 258-267",
+        "attempts/attempt-0001-data-researcher/artifact.json source_register, normalized_figures, material_claims, market_valuation_inputs, crosscheck_records, conflicts, gaps, and limitations",
+        "sources/microsoft-fy2026-10k.html sha256=e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "sources/microsoft-q1-fy2027-10q.html sha256=39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "sources/microsoft-q1-fy2027-earnings-release.html sha256=ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+        "sources/microsoft-sec-companyfacts.json sha256=8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+        "sources/msft-nasdaq-historical-2026-12-11.json sha256=481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+        "sources/treasury-2026-daily-yield-curve.csv sha256=0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf"
+      ],
+      "checks": {
+        "source_count": 6,
+        "source_hash_and_byte_length_mismatch_count": 0,
+        "source_document_hash_records_checked": 220,
+        "source_document_hash_mismatch_count": 0,
+        "material_reported_claim_citation_defect_count": 0,
+        "derived_claim_calculation_link_defect_count": 0,
+        "unresolved_conflict_ids": ["C-001"]
+      }
+    },
+    {
+      "domain": "calculation",
+      "status": "passed",
+      "issue_count": 0,
+      "summary": "All 36 committed calculations validate against zxy.calculation/v1 and were independently re-executed through the bound runtime calculation engine from their raw SourceFigure records with no record or result mismatches. Formula/version, input definitions, periods, signs, units, currencies, scales, code hash, and analyst results are consistent. FCF retains capex as a negative cash outflow; annual and quarterly measures are not annualized or spliced. Seven fresh runtime recalculate specifications covering six distinct relevant ratio formulas produced zero mismatches, exceeding the three-distinct-ratio minimum without triggering a material calculation concern.",
+      "evidence_refs": [
+        "attempts/attempt-0007-financial-analyst/artifact.json calculations FIN-CALC-001 through FIN-CALC-037 as committed, calculation_method, and calculation_runtime_evidence",
+        "integrated/microsoft-fy2026-v1/report.md lines 85-134, 148-150, 191-201, and 243-256",
+        "runtime/calculations.py sha256=64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+      ],
+      "independent_lead_recalculation": {
+        "schema_version": "zxy.recalculation-request/v1",
+        "runtime_operation": "recalculate",
+        "status": "clean",
+        "evidence_label": "deterministic",
+        "recalculation_count": 7,
+        "distinct_ratio_count": 6,
+        "mismatch_count": 0,
+        "all_36_analyst_calculations_independently_reexecuted": true,
+        "all_36_record_or_result_mismatch_count": 0,
+        "results": [
+          {"calculation_id": "FIN-CALC-002", "formula_id": "growth", "independent_result": "0.1778868679984665843165651489", "analyst_result": "0.1778868679984665843165651489", "matches": true},
+          {"calculation_id": "FIN-CALC-009", "formula_id": "operating_margin", "independent_result": "0.4678081840892722073053498835", "analyst_result": "0.4678081840892722073053498835", "matches": true},
+          {"calculation_id": "FIN-CALC-019", "formula_id": "net_margin", "independent_result": "0.3969375480878639777197412196", "analyst_result": "0.3969375480878639777197412196", "matches": true},
+          {"calculation_id": "FIN-CALC-027", "formula_id": "cash_flow_conversion", "independent_result": "1.367748543914347023155313311", "analyst_result": "1.367748543914347023155313311", "matches": true},
+          {"calculation_id": "FIN-CALC-032", "formula_id": "current_ratio", "independent_result": "1.230327261957648452539612024", "analyst_result": "1.230327261957648452539612024", "matches": true},
+          {"calculation_id": "FIN-CALC-035", "formula_id": "return_on_average_capital", "independent_result": "0.3403862745048137977721392706", "analyst_result": "0.3403862745048137977721392706", "matches": true},
+          {"calculation_id": "FIN-CALC-036", "formula_id": "growth", "independent_result": "0.4816386704789135096497498213", "analyst_result": "0.4816386704789135096497498213", "matches": true}
+        ]
+      }
+    },
+    {
+      "domain": "valuation",
+      "status": "passed",
+      "issue_count": 0,
+      "summary": "Comparable-company valuation was considered first and DCF second. Both are documented as inapplicable under committed evidence, with method-specific reasons and missing inputs. The subject close and Treasury par yield remain context only; no peer set, consensus, forecast, WACC, terminal growth, exact market-date share count, or enterprise-to-equity bridge was invented. No unsupported target, fair value, multiple, market capitalization, enterprise value, expected return, or sensitivity is asserted. Omitting WACC/terminal-growth tests and numerical sensitivity is appropriate because no supported DCF base case exists. The candidate validly references the committed Valuation artifact, and the historical positive financial conclusion is not presented as an investment recommendation.",
+      "evidence_refs": [
+        "attempts/attempt-0010-valuation-analyst/artifact.json method_selection, valuation_inapplicability, assumptions, sourced_inputs, analysis, sensitivity_evidence, claims VA-R-001 through VA-R-003 and VA-J-001, conflicts, gaps, and limitations",
+        "integrated/microsoft-fy2026-v1/report.md lines 187-203 and 222-231",
+        "integrated/microsoft-fy2026-v1/candidate.json valuation_artifact_id=attempt-0010-valuation-analyst-artifact and valuation_inapplicability_reason=null"
+      ],
+      "checks": {
+        "selected_method": null,
+        "numerical_valuation_produced": false,
+        "unsupported_assumption_count": 0,
+        "sensitivity_omission_supported": true,
+        "gap_ids": ["G-003", "G-004", "G-005", "G-006", "VA-G-007"]
+      }
+    },
+    {
+      "domain": "analytical",
+      "status": "passed",
+      "issue_count": 0,
+      "summary": "Every required brief section is present at the configured top-level section heading. The narrative integrates all four committed worker artifacts and all 36 calculations. The positive historical financial conclusion follows from accelerating reported revenue growth, expanding operating margins, CFO above net income, and continued cloud commercialization, while directly weighing declining FCF, gross-margin compression, moderating liquidity, capex and lease intensity, large commitments, product weakness, OpenAI effects, and execution risks. Issuer statements, derived values, analyst-defined FCF, and judgments are distinguished. Competitive advantages are not promoted to independently proven moat facts, AI-specific ROI is not inferred, forecasts are not fabricated, and financial conclusion is explicitly separated from workflow verification.",
+      "evidence_refs": [
+        "brief.md Required analysis items 1-8 and source/calculation discipline requirements",
+        "config.json report.sections and review_policy",
+        "integrated/microsoft-fy2026-v1/report.md lines 12-232",
+        "attempts/attempt-0003-business-analyst/artifact.json analysis, claims, gaps G-BA-01 and G-BA-02, and material_risk_assessment BA-R-01 through BA-R-08",
+        "attempts/attempt-0007-financial-analyst/artifact.json analysis.overall_judgment, profitability, cash_flow_and_financial_quality, liquidity_leverage_and_returns, financial_and_execution_risks, gaps, and limitations"
+      ],
+      "required_sections_present": [
+        "Executive conclusion and evidence scope",
+        "Business model, segments, competition, and growth drivers",
+        "Historical financial performance, profitability, liquidity, leverage, and returns",
+        "Cash flow, capital expenditure, free cash flow, and capital allocation",
+        "Azure, AI commercialization, and AI infrastructure returns",
+        "Growth prospects and material risks",
+        "Valuation, assumptions, and limitations",
+        "Robustness checks, unresolved issues, and evidence appendix"
+      ],
+      "material_negative_evidence_reviewed": [
+        "Annual FCF declined from USD 74,071 million to USD 71,611 million and USD 66,987 million; Q1 FY2027 FCF declined year over year.",
+        "Gross-margin ratios compressed, current ratios moderated, and cash capex and noncash finance-lease additions increased capital intensity.",
+        "Xbox and Windows/devices weakness, Devices and Consumer revenue decline, and annual More Personal Computing revenue decline are disclosed.",
+        "GAAP net-income comparisons include OpenAI investment effects and are not treated as pure operating improvement.",
+        "AI return, independent competitive evidence, annual Azure dollars, forward guidance, consensus, and valuation inputs remain unavailable."
+      ],
+      "integrated_conclusion_supported": true,
+      "workflow_status_kept_separate": true
+    }
+  ],
+  "calculations": [],
+  "findings": [],
+  "finding_tasks": {},
+  "finding_verifications": [],
+  "material_concerns": [],
+  "specialist_requests": [],
+  "specialist_request_rationale": "No material source, calculation, valuation, or analytical concern requires targeted specialist review. The lead directly completed source and consistency checks, independent runtime recalculations, valuation-inapplicability review, and full analytical review. No specialist was requested for optional polish.",
+  "unresolved_evidence_issues_not_review_findings": [
+    {"id": "C-001", "status": "preserved", "issue": "Treasury manifest metadata describes 2026-12-03 as latest, while the verified CSV contains observations through 2026-12-11; both dates and yields remain separately identified."},
+    {"id": "G-001", "status": "unresolved", "issue": "AI-only revenue, profit, invested capital, cash flow, utilization, and ROI remain unavailable."},
+    {"id": "G-002", "status": "unresolved", "issue": "Annual absolute Azure revenue under a consistent definition remains unavailable."},
+    {"id": "G-003 / G-004 / G-005 / G-006 / VA-G-007", "status": "unresolved", "issue": "Consensus, comparable-peer inputs, forward guidance, exact market-date share count, supported DCF forecasts, terminal assumptions, and complete WACC remain unavailable."},
+    {"id": "FA-G-007", "status": "unresolved", "issue": "FY2024 ROAE lacks opening FY2023 equity; Q1 returns were not annualized; no raw sourced total-debt subtotal was invented."},
+    {"id": "G-BA-01 / G-BA-02", "status": "unresolved", "issue": "Independent competitive/industry evidence and separate Copilot/GitHub product economics remain unavailable."}
+  ],
+  "downstream_gates": [
+    "This clean consolidated review does not itself commit a completed review round or declare verified delivery.",
+    "A second consecutive clean full review of the identical frozen candidate and evidence remains required under the configured normal-delivery policy.",
+    "Final package validation, including the required A4 PDF delivery, and separate explicit human approval remain downstream gates."
+  ],
+  "completion_summary": {
+    "full_scope_completed": true,
+    "candidate_and_evidence_identities_verified": true,
+    "required_brief_sections_complete": true,
+    "source_review_completed": true,
+    "calculation_review_completed": true,
+    "valuation_review_completed": true,
+    "analytical_review_completed": true,
+    "finding_count": 0,
+    "delivery_blocking_finding_count": 0,
+    "material_concern_count": 0,
+    "specialist_request_count": 0,
+    "calculations_list_empty": true,
+    "candidate_repaired": false,
+    "controller_mutations_invoked": false,
+    "worker_report_created": false,
+    "other_files_modified": false
+  },
+  "work_request": {
+    "attempt_id": "attempt-0013-critic-lead-round-1",
+    "dependencies": ["microsoft-fy2026-v1"],
+    "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+    "frozen_candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+    "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+    "output_path": "attempts/attempt-0013-critic-lead-round-1/artifact.json",
+    "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+    "repair_allowance": 0,
+    "request_id": "request-0013-critic-lead-round-1",
+    "role": "critic-lead",
+    "round": 1,
+    "run_id": "msft-fy2026-continuation-20261214-01",
+    "schema_version": "zxy.work-request/v1",
+    "state_revision": 12,
+    "task_id": "critic-lead-round-1"
+  }
+}

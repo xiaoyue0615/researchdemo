@@ -1,0 +1,20 @@
+{
+  "attempt_id": "attempt-0010-valuation-analyst",
+  "dependencies": [
+    "attempt-0003-business-analyst-artifact",
+    "attempt-0007-financial-analyst-artifact"
+  ],
+  "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "frozen_candidate_sha256": null,
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "output_path": "attempts/attempt-0010-valuation-analyst/artifact.json",
+  "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "repair_allowance": 0,
+  "request_id": "request-0010-valuation-analyst",
+  "role": "valuation-analyst",
+  "round": 0,
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "schema_version": "zxy.work-request/v1",
+  "state_revision": 9,
+  "task_id": "valuation-analyst"
+}

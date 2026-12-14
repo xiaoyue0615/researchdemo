@@ -1,0 +1,8 @@
+{
+  "schema_version": "zxy.update-trigger/v1",
+  "trigger_id": "msft-continuation-unlimited-20261214-01",
+  "original_case_id": "microsoft-msft-fy2026-q1fy2027-20261214",
+  "trigger_kind": "continuation",
+  "new_snapshot_path": "manifest.json",
+  "affected_artifact_ids": []
+}

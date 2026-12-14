@@ -1,0 +1,165 @@
+{
+  "schema_version": "zxy.final-manifest/v1",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "config_id": "microsoft-msft-fy2026-q1fy2027-20261214",
+  "package_sha256": "22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "input_sha256": "b451c289b5c42f9454c27900fddb605c3b1aed5cf8d1397ba449fea8c634e908",
+  "config_sha256": "a2df588ac38b36bf12f45aff9add0cb8b6b646637732cd31751614a70503d066",
+  "analytical_artifact_ids": [
+    "attempt-0001-data-researcher-artifact",
+    "attempt-0003-business-analyst-artifact",
+    "attempt-0007-financial-analyst-artifact"
+  ],
+  "calculation_artifact_ids": [
+    "FIN-CALC-001",
+    "FIN-CALC-002",
+    "FIN-CALC-013",
+    "FIN-CALC-004",
+    "FIN-CALC-005",
+    "FIN-CALC-006",
+    "FIN-CALC-014",
+    "FIN-CALC-015",
+    "FIN-CALC-007",
+    "FIN-CALC-008",
+    "FIN-CALC-009",
+    "FIN-CALC-016",
+    "FIN-CALC-017",
+    "FIN-CALC-010",
+    "FIN-CALC-011",
+    "FIN-CALC-012",
+    "FIN-CALC-018",
+    "FIN-CALC-019",
+    "FIN-CALC-020",
+    "FIN-CALC-021",
+    "FIN-CALC-022",
+    "FIN-CALC-023",
+    "FIN-CALC-024",
+    "FIN-CALC-025",
+    "FIN-CALC-026",
+    "FIN-CALC-027",
+    "FIN-CALC-028",
+    "FIN-CALC-029",
+    "FIN-CALC-030",
+    "FIN-CALC-031",
+    "FIN-CALC-032",
+    "FIN-CALC-033",
+    "FIN-CALC-034",
+    "FIN-CALC-035",
+    "FIN-CALC-036",
+    "FIN-CALC-037"
+  ],
+  "valuation_assumptions_artifact_id": "attempt-0010-valuation-analyst-artifact",
+  "valuation_sensitivity_artifact_id": "attempt-0010-valuation-analyst-artifact",
+  "review_rounds": [
+    {
+      "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+      "critic_reports": {
+        "critic-lead": {
+          "artifact_id": "attempt-0013-critic-lead-round-1-artifact",
+          "artifact_sha256": "e4411e88a3ed605331c9754967fa9d4d80896bf17ee619703a97b96b177aee84",
+          "attempt_id": "attempt-0013-critic-lead-round-1",
+          "child_agent_id": "agent-3",
+          "parent_agent_id": "critic-lead-r1-ef3f9c040976-12",
+          "request_id": "request-0013-critic-lead-round-1"
+        }
+      },
+      "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+      "finding_ids": [],
+      "round": 1,
+      "status": "clean"
+    },
+    {
+      "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+      "critic_reports": {
+        "critic-lead": {
+          "artifact_id": "attempt-0016-critic-lead-round-2-artifact",
+          "artifact_sha256": "f247c2a6bd93488828573d8bf6d49771641a2cdf605d9f4221ca8d6237a682e9",
+          "attempt_id": "attempt-0016-critic-lead-round-2",
+          "child_agent_id": "agent-4",
+          "parent_agent_id": "critic-lead-r2-ef3f9c040976-15",
+          "request_id": "request-0016-critic-lead-round-2"
+        }
+      },
+      "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+      "finding_ids": [],
+      "round": 2,
+      "status": "clean"
+    }
+  ],
+  "findings": [],
+  "resolutions": [],
+  "report_sha256s": {
+    "narrative": "7b77f76d00c292c3af28a75e3f1f7e785262e99ac300194cdd1600fc62e71178"
+  },
+  "executed_checks": [
+    {
+      "check_id": "source-locators-and-hashes",
+      "status": "passed",
+      "evidence": [
+        "attempt-0013-critic-lead-round-1-artifact",
+        "attempt-0016-critic-lead-round-2-artifact"
+      ],
+      "source_count": 6,
+      "mismatch_count": 0
+    },
+    {
+      "check_id": "reported-assumption-derived-separation",
+      "status": "passed",
+      "evidence": [
+        "attempt-0013-critic-lead-round-1-artifact",
+        "attempt-0016-critic-lead-round-2-artifact"
+      ]
+    },
+    {
+      "check_id": "three-independent-ratio-recalculations",
+      "status": "passed",
+      "round_1_recalculations": 7,
+      "round_1_distinct_ratio_formulas": 6,
+      "round_2_recalculations": 8,
+      "round_2_distinct_ratio_formulas": 7,
+      "mismatch_count": 0
+    },
+    {
+      "check_id": "period-currency-unit-definition-consistency",
+      "status": "passed",
+      "evidence": [
+        "attempt-0013-critic-lead-round-1-artifact",
+        "attempt-0016-critic-lead-round-2-artifact"
+      ]
+    },
+    {
+      "check_id": "valuation-method-selection-and-assumptions",
+      "status": "passed",
+      "evidence": [
+        "attempt-0010-valuation-analyst-artifact"
+      ],
+      "selected_method": null,
+      "reason": "Comparable-company valuation and DCF inapplicable under committed evidence"
+    },
+    {
+      "check_id": "final-package-validation",
+      "status": "passed",
+      "committed_artifact_hashes_verified": true,
+      "pdf_sha256": "2ea231301c4400841cf2c7a088a9d51d568c628fb70c5d69b51f366cfb6046b3",
+      "markdown_sha256": "a9c23adb0d7bb2c164b1871019644b81162f816d6c27949003d2380719e11a0b",
+      "pdf_pages": 9,
+      "page_size": "A4",
+      "all_pages_rendered_and_visually_inspected": true,
+      "out_of_bounds_text_blocks": 0,
+      "blank_pages": 0,
+      "required_sections_present": true,
+      "integrated_narrative_preserved_as_markdown_prefix": true,
+      "report_validation": "output/report-validation.json"
+    },
+    {
+      "check_id": "human-approval",
+      "status": "pending"
+    }
+  ],
+  "workflow_status": "verified",
+  "financial_conclusion": "positive",
+  "human_approval_identity": null,
+  "human_approved_at": null
+}

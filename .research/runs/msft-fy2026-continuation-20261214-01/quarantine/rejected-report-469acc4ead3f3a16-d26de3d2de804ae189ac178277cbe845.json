@@ -1,0 +1,60 @@
+{
+  "schema_version": "zxy.worker-report/v1",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "task_id": "data-researcher",
+  "request_id": "request-0001-data-researcher",
+  "attempt_id": "attempt-0001-data-researcher",
+  "role": "data-researcher",
+  "round": 0,
+  "state_revision": 0,
+  "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+  "child_agent_id": "agent-1",
+  "status": "completed",
+  "artifact_path": "C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0001-data-researcher/artifact.json",
+  "artifact_sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+  "dependencies": [],
+  "started_at": "2026-12-14T05:34:19.032009+00:00",
+  "completed_at": "2026-12-14T05:38:17.767477+00:00",
+  "payload": {
+    "work_request": {
+      "attempt_id": "attempt-0001-data-researcher",
+      "dependencies": [],
+      "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+      "frozen_candidate_sha256": null,
+      "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+      "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+      "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+      "repair_allowance": 0,
+      "request_id": "request-0001-data-researcher",
+      "role": "data-researcher",
+      "round": 0,
+      "run_id": "msft-fy2026-continuation-20261214-01",
+      "schema_version": "zxy.work-request/v1",
+      "state_revision": 0,
+      "task_id": "data-researcher"
+    },
+    "completed_tasks": [
+      "Resumed only original data-researcher agent-1 and reused all committed normalized figures, claims, source records, cross-checks, conflicts, gaps, limitations, market inputs, and completion evidence.",
+      "Updated all applicable continuation identities and embedded the exact new WorkRequest as work_request; preserved calculations as an empty list.",
+      "Verified the previous artifact identity and all six source hashes and byte lengths without repeating source research. No previous deliverable, raw input, or Controller state was modified."
+    ],
+    "key_findings": [
+      "FY2024/FY2025/FY2026 revenue remains USD 245,122m/281,724m/331,839m; Q1 FY2027 revenue remains USD 92,279m.",
+      "FY2026 Azure and other cloud services growth remains 41%; Q1 FY2027 Azure growth remains 48%.",
+      "The preserved 2026-12-11 MSFT close remains USD 439.91 and the actual latest Treasury 10-year par yield remains 4.88% on 2026-12-11."
+    ],
+    "supporting_evidence": [
+      "Previous committed artifact SHA-256 38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b and byte length 67906 were verified.",
+      "All six frozen sources passed renewed hash/length verification with zero mismatches; the continuation artifact preserves 6 sources, 3 cross-checks, 16 material claims, 1 conflict, 6 gaps, and 10 limitations.",
+      "Independent Lead validation confirmed exact nested WorkRequest equality, all top-level request identities, calculations=[], artifact byte length 87498, and SHA-256 18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf.",
+      "Native host correlation: functions.Agent resume returned agent_id=agent-1, actual_subagent_type=data-researcher, status=completed, and the expected continuation artifact. The parent value is Controller-supplied logical correlation."
+    ],
+    "unresolved_issues": [
+      "C-001 remains: stale Treasury manifest metadata calls 2026-12-03 latest, while the verified CSV contains observations through 2026-12-11.",
+      "AI-specific ROI, annual absolute Azure revenue, analyst consensus, peer valuation inputs, forward guidance, and exact market-date share count remain unavailable.",
+      "Annual/recast segment definitions and annual/Q1 Microsoft Cloud definition changes remain comparability limitations."
+    ]
+  }
+}

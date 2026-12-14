@@ -1,0 +1,616 @@
+{
+  "schema_version": "zxy.worker-artifact/v1",
+  "artifact_id": "attempt-0010-valuation-analyst-artifact",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "task_id": "valuation-analyst",
+  "request_id": "request-0010-valuation-analyst",
+  "attempt_id": "attempt-0010-valuation-analyst",
+  "role": "valuation-analyst",
+  "round": 0,
+  "state_revision": 9,
+  "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "frozen_candidate_sha256": null,
+  "repair_allowance": 0,
+  "dependencies": [
+    "attempt-0003-business-analyst-artifact",
+    "attempt-0007-financial-analyst-artifact"
+  ],
+  "output_path": "attempts/attempt-0010-valuation-analyst/artifact.json",
+  "request_context_schema_version": "zxy.work-request/v1",
+  "dispatch_scope": "full",
+  "effective_deadline": null,
+  "effective_task_seconds": null,
+  "parent_correlation": {
+    "value": "research-lead-msft-fy2026-continuation-20261214-01",
+    "type": "controller-supplied-logical-correlation",
+    "is_native_host_id": false
+  },
+  "native_identity_exposed_by_host": null,
+  "host_exposed_native_identities": [],
+  "is_synthetic": false,
+  "status": "completed",
+  "retrieval_cutoff": "2026-12-14T03:05:08Z",
+  "research_boundary": "Only the exact WorkRequest, frozen brief/config, committed Business and Financial dependencies, and their committed Data dependency were used. No web research, new sources, post-cutoff information, forecasts, peer evidence, consensus, discount rates, or valuation targets were added.",
+  "period_scope": {
+    "annual_periods": [
+      "FY2024 ended 2024-06-30",
+      "FY2025 ended 2025-06-30",
+      "FY2026 ended 2026-06-30"
+    ],
+    "latest_quarter": "Q1 FY2027 ended 2026-09-30; unaudited three-month period",
+    "market_data_date": "2026-12-11",
+    "treasury_latest_actual_observation_date": "2026-12-11",
+    "currency": "USD",
+    "default_scale": "millions except per-share amounts, percentages, ratios, and share counts expressly identified otherwise"
+  },
+  "dependency_provenance": [
+    {
+      "dependency_id": "attempt-0003-business-analyst-artifact",
+      "request_id": "request-0003-business-analyst",
+      "attempt_id": "attempt-0003-business-analyst",
+      "artifact_path": "C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0003-business-analyst/artifact.json",
+      "verified_sha256": "fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1",
+      "byte_length": 79847,
+      "hash_reverified_from_bytes": true,
+      "access": "read-only",
+      "valuation_use": "Qualitative business drivers, forecast limitations, AI-return limitations, competitive and execution risks, and inherited valuation gaps; Business analysis was not repeated."
+    },
+    {
+      "dependency_id": "attempt-0007-financial-analyst-artifact",
+      "request_id": "request-0007-financial-analyst",
+      "attempt_id": "attempt-0007-financial-analyst",
+      "artifact_path": "C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0007-financial-analyst/artifact.json",
+      "verified_sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+      "byte_length": 125248,
+      "hash_reverified_from_bytes": true,
+      "access": "read-only",
+      "valuation_use": "Historical cash-flow context, existing calculation identities, market/Treasury limitations, and inherited valuation gaps; Financial analysis was not repeated."
+    }
+  ],
+  "transitive_dependency_provenance": {
+    "dependency_id": "attempt-0001-data-researcher-artifact",
+    "request_id": "request-0001-data-researcher",
+    "attempt_id": "attempt-0001-data-researcher",
+    "artifact_path": "C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0001-data-researcher/artifact.json",
+    "verified_sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+    "byte_length": 87498,
+    "hash_reverified_from_bytes": true,
+    "access": "read-only",
+    "relationship": "Transitive committed dependency of both direct dependencies; consulted only for exact frozen market, share-count, Treasury, source, conflict, and gap records. It is not added to the WorkRequest dependencies array."
+  },
+  "evidence_sources": [
+    {
+      "source_id": "msft-fy2026-10k-sec-html",
+      "document_id": "0001193125-26-323660-msft-20260630",
+      "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "is_synthetic": false,
+      "valuation_use": "Historical GAAP financial and risk context; no forward guidance or forecast dataset inferred."
+    },
+    {
+      "source_id": "msft-q1-fy2027-10q-sec-html",
+      "document_id": "0001193125-26-436133-msft-20260930",
+      "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "is_synthetic": false,
+      "valuation_use": "Latest-quarter historical and rounded share-count context; unaudited and not annualized."
+    },
+    {
+      "source_id": "msft-q1-fy2027-earnings-release",
+      "document_id": "0001193125-26-436122-ex99-1",
+      "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+      "is_synthetic": false,
+      "valuation_use": "Confirms absence of a preserved earnings-call transcript or forward-guidance source in the snapshot; no guidance inferred."
+    },
+    {
+      "source_id": "msft-sec-companyfacts-20261214",
+      "document_id": "CIK0000789019-companyfacts-20261214",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "is_synthetic": false,
+      "valuation_use": "Latest exact cover-page share count dated 2026-10-22, not the market-price date."
+    },
+    {
+      "source_id": "msft-nasdaq-close-20261211",
+      "document_id": "nasdaq-msft-historical-20261210-20261211",
+      "sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+      "is_synthetic": false,
+      "valuation_use": "Subject-company historical unadjusted close only."
+    },
+    {
+      "source_id": "us-treasury-par-yield-20261203",
+      "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+      "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+      "is_synthetic": false,
+      "valuation_use": "Par-yield context only; not a complete cost of equity or WACC."
+    }
+  ],
+  "method_selection": {
+    "policy_applied": "Comparable-company valuation is the default only when reliable peer, market-price, multiple, and available analyst-consensus evidence supports it. DCF is used only when adequately supported by forecasts and discount-rate inputs.",
+    "selected_method": null,
+    "selection_status": "no_supportable_valuation_method_under_committed_evidence",
+    "primary_valuation_performed": false,
+    "target_price_or_fair_value_produced": false,
+    "decision_sequence": [
+      "Comparable-company valuation was assessed first as the default and rejected because the peer, peer-price, multiple, and consensus evidence required for a reliable relative valuation is absent.",
+      "DCF was then assessed and rejected because explicit supported forecasts, terminal assumptions, and a complete WACC are absent; the Treasury par yield alone cannot fill those gaps.",
+      "No alternative target, market capitalization, enterprise value, multiple, or expected return was substituted for the unsupported methods."
+    ],
+    "analyst_judgment": "The supportable full-scope result is a documented valuation inapplicability, not a numerical valuation. This judgment concerns evidence sufficiency and is separate from workflow verification."
+  },
+  "valuation_inapplicability": {
+    "status": "inapplicable_under_committed_evidence",
+    "valuation_context_date": "2026-12-11",
+    "overall_reason": "The frozen snapshot supplies a MSFT closing price, historical financials, and Treasury par-yield context, but it does not supply the reliable peer/multiple/consensus set required for comparable-company valuation or the supported forecast, terminal-value, and WACC inputs required for DCF. No supportable primary valuation or target can therefore be produced without inventing inputs.",
+    "methods": [
+      {
+        "method": "comparable_company_valuation",
+        "applicable": false,
+        "reason": "Only the subject company's 2026-12-11 close is preserved. No reliable peer universe, peer prices, peer financials, observed trading or transaction multiples, or analyst-consensus forecast dataset is present. A subject-only trailing price/EPS ratio would not satisfy the comparable-company method or establish fair value, so none was calculated.",
+        "available_support": [
+          "MSFT unadjusted close of USD 439.91 per share on 2026-12-11 (VA-R-001).",
+          "Historical Microsoft financial statements and derived historical metrics in the committed Financial artifact."
+        ],
+        "missing_inputs": [
+          "A reliable and comparable peer universe with selection rationale.",
+          "Peer market prices on consistent valuation dates.",
+          "Peer historical and forward financial measures with consistent accounting definitions.",
+          "Observed peer trading multiples and any transaction-multiple evidence.",
+          "Available analyst-consensus revenue, earnings, EPS, EBITDA, cash-flow, or other forward denominators and estimate horizons for Microsoft and relevant peers.",
+          "An exact valuation-date share count and consistently dated net-debt/nonoperating-claim inputs if an equity-value or enterprise-value bridge is required."
+        ],
+        "gap_ids": [
+          "G-003",
+          "G-004",
+          "G-006"
+        ]
+      },
+      {
+        "method": "discounted_cash_flow",
+        "applicable": false,
+        "reason": "Historical free cash flow is not a supported forecast. The snapshot has no preserved guidance or consensus forecast, no analyst forecast was authorized or constructed, and no terminal-growth or complete WACC inputs are supported. The 2026-12-11 10-year Treasury par yield of 4.88% is context, not WACC. Consequently no DCF base case, WACC-versus-terminal-growth test, or numerical sensitivity can be performed.",
+        "available_support": [
+          "Historical analyst-defined FCF of USD 66,987 million for FY2026 under FIN-CALC-022 and USD 18,633 million for Q1 FY2027 under FIN-CALC-024; neither is a forecast or annualized run rate.",
+          "Qualitative growth drivers, commercialization evidence, capital-intensity evidence, and risks in the Business and Financial artifacts.",
+          "Treasury par-yield observations preserved with conflict C-001."
+        ],
+        "missing_inputs": [
+          "A supported explicit forecast horizon and revenue, operating-profit, tax, depreciation/amortization, capital-expenditure, and working-capital forecasts sufficient to derive forecast free cash flow.",
+          "A supported normalized terminal cash-flow forecast and terminal-growth assumption.",
+          "A complete valuation-date WACC, including support for the risk-free-rate selection, equity-risk premium, beta or other systematic-risk measure, cost of debt, tax treatment, and market-value capital-structure weights.",
+          "A consistently dated enterprise-to-equity bridge, including debt, cash/investments, finance leases and other claims as applicable, plus valuation-date diluted shares for per-share value.",
+          "Documented base-case WACC and terminal growth satisfying WACC > terminal growth before any DCF is accepted."
+        ],
+        "gap_ids": [
+          "G-005",
+          "G-006",
+          "VA-G-007"
+        ]
+      }
+    ],
+    "missing_inputs": [
+      {
+        "input_id": "VA-MI-001",
+        "applies_to": "comparable_company_valuation",
+        "description": "Reliable peer universe, peer prices, comparable financial measures, observed multiples, and available analyst-consensus forecasts.",
+        "gap_ids": [
+          "G-003",
+          "G-004"
+        ]
+      },
+      {
+        "input_id": "VA-MI-002",
+        "applies_to": "discounted_cash_flow",
+        "description": "Supported explicit free-cash-flow forecasts, forecast horizon, normalized terminal cash flow, and terminal growth.",
+        "gap_ids": [
+          "G-005",
+          "VA-G-007"
+        ]
+      },
+      {
+        "input_id": "VA-MI-003",
+        "applies_to": "discounted_cash_flow",
+        "description": "Complete WACC and its underlying cost-of-equity, cost-of-debt, tax, and market-value capital-structure inputs; Treasury par yield alone is insufficient.",
+        "gap_ids": [
+          "VA-G-007"
+        ]
+      },
+      {
+        "input_id": "VA-MI-004",
+        "applies_to": "comparable_company_valuation and discounted_cash_flow",
+        "description": "Exact 2026-12-11 share count and consistently dated enterprise-to-equity bridge inputs where required.",
+        "gap_ids": [
+          "G-006"
+        ]
+      }
+    ],
+    "consequence": "No price target, fair-value range, market capitalization, enterprise value, peer multiple, DCF value, expected return, or investment recommendation is asserted."
+  },
+  "assumptions": {
+    "analyst_assumptions": [],
+    "forecast_assumptions": [],
+    "multiple_assumptions": [],
+    "discount_rate_assumptions": [],
+    "terminal_growth_assumption": null,
+    "note": "No assumptions were introduced to replace missing market, peer, consensus, forecast, terminal-value, discount-rate, or valuation-date share-count evidence."
+  },
+  "sourced_inputs": {
+    "market_price_context": {
+      "evidence_type": "reported_market_fact",
+      "symbol": "MSFT",
+      "date": "2026-12-11",
+      "close_unadjusted": "439.91",
+      "unit": "USD per share",
+      "currency": "USD",
+      "is_synthetic": false,
+      "citation": {
+        "source_id": "msft-nasdaq-close-20261211",
+        "document_id": "nasdaq-msft-historical-20261210-20261211",
+        "sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+        "locator": "data.tradesTable.rows[date=12/11/2026], close field; status.rCode=200"
+      },
+      "limitations": "Historical unadjusted closing quote; context only and not a valuation by itself."
+    },
+    "share_count_context": [
+      {
+        "evidence_type": "reported_regulatory_fact",
+        "period_end": "2026-10-22",
+        "value": "7426194552",
+        "unit": "shares",
+        "definition": "Exact cover-page common shares outstanding; latest preserved exact count, not measured on the market-price date.",
+        "is_synthetic": false,
+        "citation": {
+          "source_id": "msft-sec-companyfacts-20261214",
+          "document_id": "CIK0000789019-companyfacts-20261214",
+          "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+          "locator": "facts.dei.EntityCommonStockSharesOutstanding.units.shares[accn=0001193125-26-436133;end=2026-10-22;filed=2026-10-28], val=7426194552"
+        }
+      },
+      {
+        "evidence_type": "reported_issuer_fact",
+        "period_end": "2026-09-30",
+        "value": "7427",
+        "unit": "millions of shares",
+        "definition": "Rounded Q1 balance-sheet common shares outstanding, not an exact market-date count.",
+        "is_synthetic": false,
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Balance Sheets, Common stock and paid-in capital row, shares outstanding at September 30, 2026"
+        }
+      }
+    ],
+    "treasury_context": {
+      "latest_actual_observation": {
+        "evidence_type": "reported_regulatory_fact",
+        "date": "2026-12-11",
+        "ten_year_par_yield": "4.88",
+        "unit": "percent per annum",
+        "curve_type": "Daily Par Yield Curve Rates",
+        "is_synthetic": false,
+        "citation": {
+          "source_id": "us-treasury-par-yield-20261203",
+          "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+          "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+          "locator": "CSV first/latest data row Date=12/11/2026, 10 Yr column; actual latest of 237 observations"
+        }
+      },
+      "manifest_described_observation": {
+        "evidence_type": "reported_regulatory_fact_with_metadata_conflict",
+        "date": "2026-12-03",
+        "ten_year_par_yield": "5.08",
+        "unit": "percent per annum",
+        "is_synthetic": false,
+        "citation": {
+          "source_id": "us-treasury-par-yield-20261203",
+          "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+          "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+          "locator": "CSV row Date=12/03/2026, 10 Yr column; manifest source_ref locator/limitation"
+        }
+      },
+      "limitations": "A par yield is not a complete cost of equity or WACC. C-001 is preserved; neither observation was converted into a discount rate."
+    },
+    "historical_derived_cash_flow_context": {
+      "evidence_type": "derived_in_committed_financial_dependency",
+      "definition": "GAAP net cash from operations plus the cash-flow-statement Additions to property and equipment line, retaining capex as a negative outflow; excludes noncash finance-lease asset additions.",
+      "unit": "USD millions",
+      "values": [
+        {
+          "period": "FY2026 ended 2026-06-30",
+          "value": "66987",
+          "calculation_id": "FIN-CALC-022",
+          "audited": true
+        },
+        {
+          "period": "Q1 FY2027 ended 2026-09-30",
+          "value": "18633",
+          "calculation_id": "FIN-CALC-024",
+          "audited": false
+        }
+      ],
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 8, Cash Flows Statements, FY2026 Net cash from operations and Additions to property and equipment rows; Q1 FY2027 comparative inputs are in 10-Q Part I, Item 1, Cash Flows Statements"
+      },
+      "limitations": "Historical total-company analyst-defined FCF, not forecast FCFF, not AI-only cash flow, and not an annualized Q1 run rate. These existing Financial calculation IDs are referenced, not copied into this artifact's calculations list as new valuation arithmetic."
+    },
+    "business_outlook_context": {
+      "evidence_type": "qualitative_reported_evidence_and_analyst_judgment",
+      "dependency_claim_ids": [
+        "BA-J-16",
+        "BA-J-17",
+        "RISK-01",
+        "RISK-02"
+      ],
+      "use": "Cloud/AI commercialization, RPO, infrastructure investment, capacity constraints, and execution risks inform the forecast-requirement assessment only. They do not quantify forecast cash flows, terminal growth, or discount rates."
+    }
+  },
+  "analysis": {
+    "valuation_conclusion": {
+      "evidence_type": "analyst_judgment",
+      "judgment_id": "VA-J-001",
+      "text": "No numerical valuation is supportable from the committed evidence. The available close and Treasury yield remain useful context, but using them with invented peers, multiples, forecasts, terminal growth, or WACC would create false precision. Full-scope valuation work is therefore completed through method-specific inapplicability findings rather than a target.",
+      "supporting_gap_ids": [
+        "G-003",
+        "G-004",
+        "G-005",
+        "G-006",
+        "VA-G-007"
+      ]
+    },
+    "comparable_company_applicability": {
+      "evidence_type": "analyst_judgment",
+      "judgment_id": "VA-J-002",
+      "conclusion": "Not applicable under the frozen evidence.",
+      "rationale": "The subject close is reliable context, but there is no peer or multiple evidence and no analyst consensus. Historical Microsoft figures cannot substitute for a comparable peer set or forward consensus denominators.",
+      "supporting_gap_ids": [
+        "G-003",
+        "G-004",
+        "G-006"
+      ]
+    },
+    "dcf_applicability": {
+      "evidence_type": "analyst_judgment",
+      "judgment_id": "VA-J-003",
+      "conclusion": "Not applicable under the frozen evidence.",
+      "rationale": "The Financial artifact supplies historical cash-flow calculations, while the Business artifact supplies qualitative drivers and risks. Neither supplies a supported forecast or complete WACC. Q1 was not annualized, historical FCF was not extrapolated, and the Treasury par yield was not treated as WACC.",
+      "supporting_calculation_ids_from_financial_dependency": [
+        "FIN-CALC-022",
+        "FIN-CALC-024"
+      ],
+      "supporting_gap_ids": [
+        "G-005",
+        "G-006",
+        "VA-G-007"
+      ]
+    },
+    "robustness": {
+      "checks_performed": [
+        "Separated sourced market/Treasury facts, existing derived historical FCF, and analyst method judgments.",
+        "Preserved periods, units, accounting definitions, unaudited-quarter status, C-001, and all valuation-relevant gaps.",
+        "Checked both required valuation methods before concluding inapplicability.",
+        "Avoided subject-only trailing multiples, market capitalization based on mismatched share-count dates, annualization of Q1, and use of Treasury yield as WACC."
+      ],
+      "numerical_sensitivity_performed": false,
+      "reason": "There is no supported base valuation to shock."
+    }
+  },
+  "calculations": [],
+  "calculation_note": "No valuation arithmetic was supportable or performed. The calculations list is intentionally empty. Existing Financial calculation IDs FIN-CALC-022 and FIN-CALC-024 are referenced solely as historical context; they are not new valuation calculations and were not re-executed or copied as new results.",
+  "calculation_method": {
+    "request_schema": "zxy.calculation-request/v1",
+    "operation": "calculate",
+    "runtime_cli": "C:/Users/Lenovo/.kimi-code/plugins/managed/zxy/runtime/cli.py",
+    "calculations_executed": false,
+    "reason": "No comparable-company or DCF calculation has the required sourced inputs and explicit assumptions. No calculation was created merely to populate the list."
+  },
+  "sensitivity_evidence": {
+    "status": "not_performed_no_supported_base_valuation",
+    "base_case_supported": false,
+    "shocks": [],
+    "documented_shock_policy": "If a supported DCF were performed, apply plus/minus one-percentage-point shocks to WACC and terminal growth where appropriate, while rejecting any case with WACC <= terminal growth.",
+    "omission_reason": "No forecasts, WACC, terminal growth, or DCF base case are supported, so numerical sensitivity results would be invented.",
+    "wacc_terminal_growth_validation": {
+      "status": "not_evaluable_missing_inputs",
+      "wacc": null,
+      "terminal_growth": null,
+      "wacc_greater_than_terminal_growth": null,
+      "reason": "Neither input exists in the committed evidence; no invalid or unsupported relationship was assumed."
+    }
+  },
+  "claims": [
+    {
+      "schema_version": "zxy.claim/v1",
+      "claim_id": "VA-R-001",
+      "text": "MSFT's historical unadjusted closing price on 2026-12-11 was USD 439.91 per share.",
+      "kind": "reported",
+      "citations": [
+        {
+          "source_id": "msft-nasdaq-close-20261211",
+          "document_id": "nasdaq-msft-historical-20261210-20261211",
+          "sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+          "locator": "data.tradesTable.rows[date=12/11/2026], close field; status.rCode=200"
+        }
+      ],
+      "calculation_id": null,
+      "material": true,
+      "limitations": "Market context only; historical and unadjusted, not a valuation by itself."
+    },
+    {
+      "schema_version": "zxy.claim/v1",
+      "claim_id": "VA-R-002",
+      "text": "The actual latest preserved Treasury CSV row is 2026-12-11 with a 10-year par yield of 4.88%; the manifest-described 2026-12-03 row separately reports 5.08%, preserving C-001.",
+      "kind": "reported",
+      "citations": [
+        {
+          "source_id": "us-treasury-par-yield-20261203",
+          "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+          "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+          "locator": "CSV rows Date=12/11/2026 and Date=12/03/2026, 10 Yr column; manifest source_ref locator/limitation"
+        }
+      ],
+      "calculation_id": null,
+      "material": true,
+      "limitations": "Par-yield context only; neither observation is a complete WACC."
+    },
+    {
+      "schema_version": "zxy.claim/v1",
+      "claim_id": "VA-R-003",
+      "text": "The latest exact preserved common-share count is 7,426,194,552 at 2026-10-22, while the 2026-09-30 balance-sheet count is rounded to 7,427 million; neither is an exact 2026-12-11 market-date count.",
+      "kind": "reported",
+      "citations": [
+        {
+          "source_id": "msft-sec-companyfacts-20261214",
+          "document_id": "CIK0000789019-companyfacts-20261214",
+          "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+          "locator": "facts.dei.EntityCommonStockSharesOutstanding.units.shares[accn=0001193125-26-436133;end=2026-10-22;filed=2026-10-28], val=7426194552"
+        },
+        {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Balance Sheets, Common stock and paid-in capital row, shares outstanding at September 30, 2026"
+        }
+      ],
+      "calculation_id": null,
+      "material": true,
+      "limitations": "No market capitalization or per-share valuation was calculated using mismatched dates."
+    },
+    {
+      "schema_version": "zxy.claim/v1",
+      "claim_id": "VA-J-001",
+      "text": "Judgment: neither comparable-company valuation nor DCF is supportable from the committed evidence, so no numerical target or fair-value conclusion is produced.",
+      "kind": "judgment",
+      "citations": [],
+      "calculation_id": null,
+      "material": true,
+      "limitations": "This is an evidence-sufficiency judgment under the frozen snapshot, not a claim that Microsoft cannot be valued with additional evidence. Supporting gaps are G-003, G-004, G-005, G-006, and VA-G-007."
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "C-001",
+      "severity": "material_metadata_conflict",
+      "topic": "Treasury latest observation",
+      "manifest_statement": "source_ref published_at=2026-12-03T00:00:00Z, period_end=2026-12-03, locator=Date=12/03/2026, and limitation calls 2026-12-03 the latest preserved observation; manifest 10 Yr context is 5.08%.",
+      "actual_file_observation": "The hash- and length-verified CSV contains 237 daily rows from 2026-01-02 through 2026-12-11. Its first/latest row is 12/11/2026 with 10 Yr=4.88%. The 12/03/2026 row remains present with 10 Yr=5.08%.",
+      "resolution_for_normalized_data": "Use actual CSV row 12/11/2026 as the latest preserved observation and preserve 12/03/2026 separately as the manifest-described observation. Do not treat the manifest metadata as evidence that later rows are absent.",
+      "valuation_analyst_disposition": "Preserved unchanged. The 2026-12-11 observation is presented as latest actual context and the 2026-12-03 observation separately; neither is converted to WACC or used in valuation arithmetic.",
+      "source_id": "us-treasury-par-yield-20261203",
+      "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+      "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+      "locator": "manifest.json source_refs[source_id=us-treasury-par-yield-20261203] and files entry; CSV rows Date=12/11/2026 and Date=12/03/2026"
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "G-001",
+      "topic": "AI-specific financial returns",
+      "description": "No source provides AI-only revenue, operating profit, invested capital, cash flow, utilization, or ROI. Total-company capex, cloud growth/margins, leases, RPO, and OpenAI commercial revenue do not measure AI investment return by themselves.",
+      "status": "unresolved",
+      "valuation_relevance": "Precludes a separately supported AI-return or AI-cash-flow valuation; no such valuation was attempted."
+    },
+    {
+      "gap_id": "G-002",
+      "topic": "Annual Azure dollars",
+      "description": "The FY2026 10-K discloses 41% growth for Azure and other cloud services but not annual absolute Azure revenue. Q1 FY2027 Azure dollars use a different definition.",
+      "status": "unresolved",
+      "valuation_relevance": "Prevents a definitionally consistent annual Azure valuation series; no annual Azure revenue was inferred."
+    },
+    {
+      "gap_id": "G-003",
+      "topic": "Analyst consensus",
+      "description": "No analyst consensus revenue, EPS, target-price, or forecast dataset is present in the six-source frozen snapshot; none was inferred.",
+      "status": "unresolved",
+      "valuation_relevance": "Blocks consensus-based forward multiples and removes one potential source of supported forecasts."
+    },
+    {
+      "gap_id": "G-004",
+      "topic": "Comparable valuation inputs",
+      "description": "No peer prices, peer financials, trading multiples, transaction multiples, or forecast datasets are preserved. Comparable-company valuation cannot be sourced from this snapshot alone.",
+      "status": "unresolved",
+      "valuation_relevance": "Directly blocks the default comparable-company method."
+    },
+    {
+      "gap_id": "G-005",
+      "topic": "Forward guidance",
+      "description": "The release points to an earnings call/webcast for forward-looking guidance, but no call transcript or guidance source is preserved. No forecast was inferred.",
+      "status": "unresolved",
+      "valuation_relevance": "Leaves DCF without supported forward cash-flow estimates; historical results were not extrapolated."
+    },
+    {
+      "gap_id": "G-006",
+      "topic": "Market-date share count",
+      "description": "No exact common-share count as of 2026-12-11 is supplied. The latest exact cover-page count is dated 2026-10-22 and the 2026-09-30 balance-sheet count is rounded; no market capitalization was calculated.",
+      "status": "unresolved",
+      "valuation_relevance": "Blocks an exact market-date equity-value bridge and reinforces that the close alone is not a complete valuation."
+    },
+    {
+      "gap_id": "VA-G-007",
+      "topic": "DCF forecast, terminal-value, and discount-rate inputs",
+      "description": "No supported explicit forecast free-cash-flow series, normalized terminal cash flow, terminal growth, equity-risk premium, beta, cost of debt, market-value capital-structure weights, or complete WACC is preserved. Treasury par yield alone does not resolve this gap.",
+      "status": "unresolved",
+      "valuation_relevance": "Directly blocks DCF and all WACC/terminal-growth sensitivities."
+    }
+  ],
+  "limitations": [
+    "The result is limited to the frozen six-source, non-synthetic snapshot retrieved through 2026-12-14T03:05:08Z; no web research or later information was used.",
+    "The MSFT close is historical and unadjusted. It is not a complete valuation, and no exact 2026-12-11 share count is available for market capitalization.",
+    "Treasury rates are par-yield context, not a complete cost of equity or WACC. C-001 remains explicit and unresolved as metadata history even though the actual latest CSV row is identified.",
+    "Q1 FY2027 is unaudited and covers three months; it was not annualized. Annual former-segment and Q1 recast-segment presentations and annual/Q1 cloud definitions were not spliced.",
+    "Historical FCF is an analyst-defined total-company measure of CFO plus cash capex, excludes noncash finance-lease additions, and is not forecast FCFF or AI-only cash flow.",
+    "No peer data, consensus, forecasts, multiples, WACC, terminal growth, target price, fair value, enterprise value, expected return, or investment recommendation was invented.",
+    "No numerical plus/minus one-percentage-point sensitivities or WACC > terminal-growth test were performed because there is no supported DCF base case; this is not a reduced-scope omission of an otherwise supportable valuation.",
+    "No AI-only or Azure-only valuation was produced because G-001 and G-002 remain unresolved.",
+    "Valuation judgment is separate from workflow verification. Artifact completion records completion of the authorized analysis, not package verification, human approval, or a live native-correlation claim.",
+    "No live host/native identity was exposed. The parent correlation is a Controller-supplied logical value only.",
+    "No delegation, new source research, Controller mutation, WorkerReport, raw-input modification, prior-artifact modification, or helper-file creation occurred."
+  ],
+  "completion_summary": {
+    "full_scope_completed": true,
+    "comparable_company_applicability_assessed": true,
+    "dcf_applicability_assessed": true,
+    "selected_method": null,
+    "primary_valuation_performed": false,
+    "valuation_inapplicability_recorded": true,
+    "target_or_fair_value_produced": false,
+    "calculation_count": 0,
+    "calculations_list_empty": true,
+    "sensitivity_analysis_performed": false,
+    "sensitivity_omission_reason_recorded": true,
+    "C_001_preserved": true,
+    "valuation_relevant_gaps_preserved": true,
+    "direct_dependency_count": 2,
+    "direct_dependency_hashes_reverified": true,
+    "new_sources_added": false,
+    "web_research_performed": false,
+    "post_cutoff_information_introduced": false,
+    "delegation_performed": false,
+    "raw_inputs_modified": false,
+    "prior_artifacts_modified": false,
+    "controller_mutations_invoked": false,
+    "worker_report_created": false
+  },
+  "work_request": {
+    "attempt_id": "attempt-0010-valuation-analyst",
+    "dependencies": [
+      "attempt-0003-business-analyst-artifact",
+      "attempt-0007-financial-analyst-artifact"
+    ],
+    "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+    "frozen_candidate_sha256": null,
+    "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+    "output_path": "attempts/attempt-0010-valuation-analyst/artifact.json",
+    "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+    "repair_allowance": 0,
+    "request_id": "request-0010-valuation-analyst",
+    "role": "valuation-analyst",
+    "round": 0,
+    "run_id": "msft-fy2026-continuation-20261214-01",
+    "schema_version": "zxy.work-request/v1",
+    "state_revision": 9,
+    "task_id": "valuation-analyst"
+  }
+}

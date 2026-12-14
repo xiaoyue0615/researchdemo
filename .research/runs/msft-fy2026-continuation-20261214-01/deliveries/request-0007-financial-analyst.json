@@ -1,0 +1,19 @@
+{
+  "attempt_id": "attempt-0007-financial-analyst",
+  "dependencies": [
+    "attempt-0001-data-researcher-artifact"
+  ],
+  "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "frozen_candidate_sha256": null,
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "output_path": "attempts/attempt-0007-financial-analyst/artifact.json",
+  "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+  "repair_allowance": 0,
+  "request_id": "request-0007-financial-analyst",
+  "role": "financial-analyst",
+  "round": 0,
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "schema_version": "zxy.work-request/v1",
+  "state_revision": 6,
+  "task_id": "financial-analyst"
+}

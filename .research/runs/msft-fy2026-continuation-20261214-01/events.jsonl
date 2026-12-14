@@ -1,0 +1,20 @@
+{"checkpoint_sha256": "d1ab09cc50ba43a15c1f267db93df84938eb275d2549fef1069c8f5f85da546c", "payload": {"input_snapshot_id": "msft-public-snapshot-20261214-v1", "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4"}, "revision": 0, "type": "initialized"}
+{"checkpoint_sha256": "33183f2afe52570f536b434c84cb3fb0b93975789ed8bf104e6c48a71f77f247", "payload": {}, "revision": 1, "type": "dispatch"}
+{"checkpoint_sha256": "98cc7e08c88cbb644d02036b03ed44f758b8c56fd10b2542d35f66b7810eed47", "payload": {"attempt_id": "attempt-0001-data-researcher", "request_id": "request-0001-data-researcher"}, "revision": 2, "type": "submit"}
+{"checkpoint_sha256": "e2cd77b55c3f90836d19eb02ad3513c15ce317d2f484232fd2f0ca47c5511dfa", "payload": {}, "revision": 3, "type": "dispatch"}
+{"checkpoint_sha256": "70761b7c52fcba93698d35d6a5b54390501577ee4430df652e1824434f49391f", "payload": {}, "revision": 4, "type": "pause"}
+{"checkpoint_sha256": "d71182d52f82a821775b7440e1ebd70ca17377276b6bdc3115bdb9f31c8db1ae", "payload": {}, "revision": 5, "type": "resume"}
+{"checkpoint_sha256": "bdca50a8acc86cb951981a4adca960bf510e6fbde763b6c43dc40e11a87d1b82", "payload": {"attempt_id": "attempt-0003-business-analyst", "request_id": "request-0003-business-analyst"}, "revision": 6, "type": "submit"}
+{"checkpoint_sha256": "408fb8085b992102903b98275d3f7f833d51777995f69a77eef66d19f2a19af3", "payload": {}, "revision": 7, "type": "dispatch"}
+{"checkpoint_sha256": "3530052fd9880f9f5831e45ad2f64ba9a1a06a052aaaf8ed32fec0e4508cf58b", "payload": {"to_package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356"}, "revision": 8, "type": "release-migration"}
+{"checkpoint_sha256": "0b0ca8cd1f70e8aca85fcbacd2e4f3895ad3e9b10d51f66cae56c3d97006db0e", "payload": {"attempt_id": "attempt-0007-financial-analyst", "request_id": "request-0007-financial-analyst"}, "revision": 9, "type": "submit"}
+{"checkpoint_sha256": "e74e71dc54f1298968650a0a7082d1b45b9cae1da65dd75e6d5f65d8adac20ed", "payload": {}, "revision": 10, "type": "dispatch"}
+{"checkpoint_sha256": "2ed04b97e2b4b3562b51574bd2f44409c7d17bbb08a63ea202f88dcf4ed05085", "payload": {"attempt_id": "attempt-0010-valuation-analyst", "request_id": "request-0010-valuation-analyst"}, "revision": 11, "type": "submit"}
+{"checkpoint_sha256": "257a7fec060b1defb6a66942a286f25b1af02a27a9ad2da59da7acacf8dc2ad0", "payload": {"candidate_id": "microsoft-fy2026-v1"}, "revision": 12, "type": "integrate"}
+{"checkpoint_sha256": "f9f827bcd0434c5872d8effb6f9c464e055d3836d78059cc78846c79ff7ba8d2", "payload": {}, "revision": 13, "type": "dispatch"}
+{"checkpoint_sha256": "3cec8eefc94b72d95c95b86fd5987995780d559798216ee41d407876b206f094", "payload": {"attempt_id": "attempt-0013-critic-lead-round-1", "request_id": "request-0013-critic-lead-round-1"}, "revision": 14, "type": "submit"}
+{"checkpoint_sha256": "9f702ba6678ece9e1906f3a1465fb7c3c91e60850dfe85979510fbfacd24889d", "payload": {}, "revision": 15, "type": "complete-review"}
+{"checkpoint_sha256": "fa19b35e93834dfce288584329538c59dea57e650941616a26f6e2295573053f", "payload": {}, "revision": 16, "type": "dispatch"}
+{"checkpoint_sha256": "e14eac345099fa6029de800600ce3844156f1b47d7d9b0ab024973ff9777d1cd", "payload": {"attempt_id": "attempt-0016-critic-lead-round-2", "request_id": "request-0016-critic-lead-round-2"}, "revision": 17, "type": "submit"}
+{"checkpoint_sha256": "d1fa099c15b2be9156ebfdacd9a9c411997be095893ab9c58b691ce9cbf87087", "payload": {}, "revision": 18, "type": "complete-review"}
+{"checkpoint_sha256": "cca59ca7e51e7e3036094c4e9d8777718af66c9eca82c14e379cf6cbd6aba9c7", "payload": {"approved_at": "2026-12-14T14:15:16.827404+00:00", "identity": "Lenovo"}, "revision": 19, "type": "approve"}

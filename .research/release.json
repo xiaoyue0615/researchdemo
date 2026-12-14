@@ -1,8 +1,8 @@
 {
   "active_release_path": "C:\\Users\\Lenovo\\.kimi-code\\zxy-evolution\\active-release.json",
-  "package_root": "C:\\Users\\Lenovo\\.kimi-code\\zxy-evolution\\releases\\0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+  "package_root": "C:\\Users\\Lenovo\\.kimi-code\\zxy-evolution\\releases\\0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
   "release": {
-    "content_digest": "f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+    "content_digest": "22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
     "files": [
       {
         "byte_length": 1433,
@@ -72,7 +72,7 @@
       {
         "byte_length": 589,
         "path": "kimi.plugin.json",
-        "sha256": "c500cca1dc6f0404dcca1544e15287614a1087943f31254ae8f34c706e73bd18"
+        "sha256": "3ac1c086bade2920ba4aaf3bc3f2924ba14b8f0d03ccce4eb00d93e41a42c5ec"
       },
       {
         "byte_length": 0,
@@ -95,9 +95,9 @@
         "sha256": "16c6b9bd52bdb329998c6af7053329556731d77d10e0cd4619cfc63619a96b31"
       },
       {
-        "byte_length": 74204,
+        "byte_length": 75616,
         "path": "runtime/controller.py",
-        "sha256": "4798ecabeb31079e3fdd75471a698fb6f75598c314126cc0cb65390942d0fa3a"
+        "sha256": "7848ff8db08cd27badbff0e8838fb8c7ecda40ac4fd59af20024feed315a4ad1"
       },
       {
         "byte_length": 18354,
@@ -105,9 +105,9 @@
         "sha256": "71a8b47ecedf68d6ed4e7a90711a036240ee5133987d7bf159b232b85a74b561"
       },
       {
-        "byte_length": 40893,
+        "byte_length": 41482,
         "path": "runtime/evo.py",
-        "sha256": "fe768d5d43b9acf73e0d78249de24947be98b51d289e046bf37286b2efc63fef"
+        "sha256": "ce773fc0da7df503a2340bbc1f346e38e2e49a6b8638748c80d58e1a8f6e8cbe"
       },
       {
         "byte_length": 7228,
@@ -155,14 +155,14 @@
         "sha256": "48bcd63eca50addf27f7d67aa54a0eb8a19a07c99a5df5edf94b96539cab0088"
       },
       {
-        "byte_length": 11245,
+        "byte_length": 11714,
         "path": "skills/start/SKILL.md",
-        "sha256": "1583afbb6ac3e1be5bc5be47a0c9a48dc9b0fd86b3c70d97f59fc3152c96dd51"
+        "sha256": "b002021f0dffc2bae43cf05d09aa63b6bf871e11f128db482be9225c13b8b732"
       }
     ],
-    "package_id": "0.1.2+f0a0f221cc327e42619c2f9cd4ce1b3fef53f81186e997eca63c8b798005eeb9",
+    "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
     "schema_version": "zxy.package-release/v1",
-    "version": "0.1.2"
+    "version": "0.1.6"
   },
   "schema_version": "zxy.bound-release/v1"
 }

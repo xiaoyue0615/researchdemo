@@ -1,0 +1,2222 @@
+{
+  "schema_version": "zxy.worker-artifact/v1",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "task_id": "data-researcher",
+  "request_id": "request-0001-data-researcher",
+  "attempt_id": "attempt-0001-data-researcher",
+  "role": "data-researcher",
+  "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "state_revision": 0,
+  "round": 0,
+  "dependencies": [],
+  "frozen_candidate_sha256": null,
+  "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+  "request_context_schema_version": "zxy.work-request/v1",
+  "dispatch_scope": "full",
+  "effective_deadline": null,
+  "parent_correlation": {
+    "value": "research-lead-msft-fy2026-continuation-20261214-01",
+    "type": "controller-supplied-logical-correlation",
+    "is_native_host_id": false
+  },
+  "native_identity_exposed_by_host": null,
+  "is_synthetic": false,
+  "status": "completed",
+  "retrieval_cutoff": "2026-12-14T03:05:08Z",
+  "research_boundary": "Only the six frozen, non-synthetic public-source files in manifest.json were used; no later information or external sources were added.",
+  "period_scope": {
+    "annual_periods": {
+      "FY2024": {
+        "period_start": "2023-07-01",
+        "period_end": "2024-06-30"
+      },
+      "FY2025": {
+        "period_start": "2024-07-01",
+        "period_end": "2025-06-30"
+      },
+      "FY2026": {
+        "period_start": "2025-07-01",
+        "period_end": "2026-06-30"
+      }
+    },
+    "latest_quarter": {
+      "label": "Q1 FY2027",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "audited": false
+    },
+    "latest_quarter_comparative": {
+      "label": "Q1 FY2026",
+      "period_start": "2025-07-01",
+      "period_end": "2025-09-30",
+      "audited": false
+    },
+    "value_order_for_annual_arrays": [
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "five_year_extension": {
+      "used": false,
+      "reason": "The brief requires exactly FY2024-FY2026 plus Q1 FY2027; no extension was necessary."
+    }
+  },
+  "calculations": [],
+  "calculation_note": "No analyst, ratio, free-cash-flow, market-capitalization, or valuation calculations were performed. Values below are issuer-reported, source-native, or unit-normalized only. Cash-flow outflows retain the statements' negative signs; SEC XBRL payment concepts are positive payment magnitudes.",
+  "source_register": [
+    {
+      "schema_version": "zxy.source-ref/v1",
+      "source_id": "msft-fy2026-10k-sec-html",
+      "document_id": "0001193125-26-323660-msft-20260630",
+      "title": "Microsoft Corporation FY2026 Form 10-K",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url_or_path": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "local_path": "sources/microsoft-fy2026-10k.html",
+      "published_at": "2026-07-29T00:00:00Z",
+      "retrieved_at": "2026-12-14T03:05:08Z",
+      "period_start": "2025-07-01",
+      "period_end": "2026-06-30",
+      "unit": "USD",
+      "currency": "USD",
+      "scale": "millions except per-share amounts and where otherwise stated",
+      "locator": "Complete filed HTML; cite item, statement, table, row, column, and comparative year",
+      "manifest_sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "actual_sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "manifest_byte_length": 8585622,
+      "actual_byte_length": 8585622,
+      "verification": "match",
+      "is_synthetic": false,
+      "limitations": "Primary annual filing with comparative FY2024-FY2026 statements. Segment and product presentations must be kept distinct. FY2024-FY2026 use the former three-segment presentation; FY2027 uses a recast two-segment presentation."
+    },
+    {
+      "schema_version": "zxy.source-ref/v1",
+      "source_id": "msft-q1-fy2027-10q-sec-html",
+      "document_id": "0001193125-26-436133-msft-20260930",
+      "title": "Microsoft Corporation Q1 FY2027 Form 10-Q",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url_or_path": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "local_path": "sources/microsoft-q1-fy2027-10q.html",
+      "published_at": "2026-10-28T00:00:00Z",
+      "retrieved_at": "2026-12-14T03:05:08Z",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "unit": "USD",
+      "currency": "USD",
+      "scale": "millions except per-share amounts and where otherwise stated",
+      "locator": "Complete filed HTML; cite item, statement, note, table, row, and period",
+      "manifest_sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "actual_sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "manifest_byte_length": 5482981,
+      "actual_byte_length": 5482981,
+      "verification": "match",
+      "is_synthetic": false,
+      "limitations": "Latest quarterly filing in the snapshot; unaudited and includes recast comparative presentation. Prior-period cash-flow lines were recast without changing net operating, investing, or financing cash flows."
+    },
+    {
+      "schema_version": "zxy.source-ref/v1",
+      "source_id": "msft-q1-fy2027-earnings-release",
+      "document_id": "0001193125-26-436122-ex99-1",
+      "title": "Microsoft Announces First Quarter FY2027 Results",
+      "publisher": "Microsoft Corporation via SEC Form 8-K Exhibit 99.1",
+      "url_or_path": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436122/msft-ex99_1.htm",
+      "local_path": "sources/microsoft-q1-fy2027-earnings-release.html",
+      "published_at": "2026-10-28T00:00:00Z",
+      "retrieved_at": "2026-12-14T03:05:08Z",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "unit": "USD",
+      "currency": "USD",
+      "scale": "millions except per-share amounts and where otherwise stated",
+      "locator": "Complete exhibit; cite headline, highlight, reconciliation, statement, table, row, and period",
+      "manifest_sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+      "actual_sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+      "manifest_byte_length": 597474,
+      "actual_byte_length": 597474,
+      "verification": "match",
+      "is_synthetic": false,
+      "limitations": "Issuer release furnished with Form 8-K. Non-GAAP OpenAI adjustments and constant-currency measures remain distinct from GAAP."
+    },
+    {
+      "schema_version": "zxy.source-ref/v1",
+      "source_id": "msft-sec-companyfacts-20261214",
+      "document_id": "CIK0000789019-companyfacts-20261214",
+      "title": "Microsoft SEC XBRL company facts snapshot",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "url_or_path": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "local_path": "sources/microsoft-sec-companyfacts.json",
+      "published_at": "2026-12-14T03:05:08Z",
+      "retrieved_at": "2026-12-14T03:05:08Z",
+      "period_start": null,
+      "period_end": "2026-09-30",
+      "unit": null,
+      "currency": "USD",
+      "scale": "native XBRL units; inspect each fact",
+      "locator": "JSON taxonomy, concept, units, accession, fiscal period, start/end, and value fields",
+      "manifest_sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "actual_sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "manifest_byte_length": 4938072,
+      "actual_byte_length": 4938072,
+      "verification": "match",
+      "is_synthetic": false,
+      "limitations": "Dynamic SEC dataset preserved at retrieval. Concept meanings, native units, dimensions, signs, and accession filters require inspection. Native USD values are normalized to USD millions only where explicitly identified."
+    },
+    {
+      "schema_version": "zxy.source-ref/v1",
+      "source_id": "msft-nasdaq-close-20261211",
+      "document_id": "nasdaq-msft-historical-20261210-20261211",
+      "title": "NASDAQ MSFT historical trades for December 10-11, 2026",
+      "publisher": "NASDAQ",
+      "url_or_path": "https://api.nasdaq.com/api/quote/MSFT/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-12&limit=10",
+      "local_path": "sources/msft-nasdaq-historical-2026-12-11.json",
+      "published_at": "2026-12-11T21:00:00Z",
+      "retrieved_at": "2026-12-14T03:05:08Z",
+      "period_start": "2026-12-10",
+      "period_end": "2026-12-11",
+      "unit": "USD per share; volume in shares",
+      "currency": "USD",
+      "scale": "units",
+      "locator": "data.tradesTable.rows where date is 12/11/2026",
+      "manifest_sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+      "actual_sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+      "manifest_byte_length": 492,
+      "actual_byte_length": 492,
+      "verification": "match",
+      "is_synthetic": false,
+      "limitations": "Historical unadjusted closing quote as returned by NASDAQ; not a valuation by itself."
+    },
+    {
+      "schema_version": "zxy.source-ref/v1",
+      "source_id": "us-treasury-par-yield-20261203",
+      "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+      "title": "U.S. Treasury Daily Par Yield Curve Rates, preserved 2026 CSV",
+      "publisher": "U.S. Department of the Treasury",
+      "url_or_path": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+      "local_path": "sources/treasury-2026-daily-yield-curve.csv",
+      "published_at": "2026-12-03T00:00:00Z",
+      "retrieved_at": "2026-12-14T03:05:08Z",
+      "period_start": "2026-01-02",
+      "period_end": "2026-12-03",
+      "unit": "percent per annum",
+      "currency": "USD",
+      "scale": "percent",
+      "locator": "Manifest locator: CSV row Date=12/03/2026 and named 10 Yr column; actual file also contains later rows through 12/11/2026",
+      "manifest_sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+      "actual_sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+      "manifest_byte_length": 19307,
+      "actual_byte_length": 19307,
+      "verification": "hash-and-length match; metadata conflict recorded",
+      "is_synthetic": false,
+      "limitations": "Manifest limitation says the latest preserved observation is 2026-12-03, but the actual CSV contains 2026-12-11. A par yield is valuation context, not a complete WACC. See conflict C-001."
+    }
+  ],
+  "source_deduplication": {
+    "source_count": 6,
+    "unique_document_id_count": 6,
+    "unique_sha256_count": 6,
+    "duplicates_removed": 0,
+    "hash_or_byte_length_mismatches": 0
+  },
+  "normalized_figures": {
+    "default_currency": "USD",
+    "default_scale": "millions except per-share amounts, percentages, ratios, share counts identified as native shares, and market/Treasury data",
+    "evidence_label": "reported_issuer_or_regulatory_fact; unit-normalized where stated",
+    "annual_income_statement": {
+      "source_id": "msft-fy2026-10k-sec-html",
+      "document_id": "0001193125-26-323660-msft-20260630",
+      "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "locator": "Part II, Item 8, Income Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; values reordered here as FY2024, FY2025, FY2026",
+      "accounting_basis": "GAAP; audited consolidated statements",
+      "metrics": [
+        {
+          "metric": "Product revenue",
+          "unit": "USD millions",
+          "values": [
+            64773,
+            63946,
+            64696
+          ]
+        },
+        {
+          "metric": "Service and other revenue",
+          "unit": "USD millions",
+          "values": [
+            180349,
+            217778,
+            267143
+          ]
+        },
+        {
+          "metric": "Total revenue",
+          "unit": "USD millions",
+          "values": [
+            245122,
+            281724,
+            331839
+          ]
+        },
+        {
+          "metric": "Total cost of revenue",
+          "unit": "USD millions",
+          "values": [
+            74114,
+            87831,
+            106374
+          ]
+        },
+        {
+          "metric": "Gross margin",
+          "unit": "USD millions",
+          "values": [
+            171008,
+            193893,
+            225465
+          ]
+        },
+        {
+          "metric": "Research and development",
+          "unit": "USD millions",
+          "values": [
+            29510,
+            32488,
+            35562
+          ]
+        },
+        {
+          "metric": "Sales and marketing",
+          "unit": "USD millions",
+          "values": [
+            24456,
+            25654,
+            26710
+          ]
+        },
+        {
+          "metric": "General and administrative",
+          "unit": "USD millions",
+          "values": [
+            7609,
+            7223,
+            7956
+          ]
+        },
+        {
+          "metric": "Operating income",
+          "unit": "USD millions",
+          "values": [
+            109433,
+            128528,
+            155237
+          ]
+        },
+        {
+          "metric": "Other income (expense), net",
+          "unit": "USD millions",
+          "values": [
+            -1646,
+            -4901,
+            10697
+          ]
+        },
+        {
+          "metric": "Income before income taxes",
+          "unit": "USD millions",
+          "values": [
+            107787,
+            123627,
+            165934
+          ]
+        },
+        {
+          "metric": "Provision for income taxes",
+          "unit": "USD millions",
+          "values": [
+            19651,
+            21795,
+            32185
+          ]
+        },
+        {
+          "metric": "Net income",
+          "unit": "USD millions",
+          "values": [
+            88136,
+            101832,
+            133749
+          ]
+        },
+        {
+          "metric": "Basic EPS",
+          "unit": "USD per share",
+          "values": [
+            11.86,
+            13.7,
+            18.0
+          ]
+        },
+        {
+          "metric": "Diluted EPS",
+          "unit": "USD per share",
+          "values": [
+            11.8,
+            13.64,
+            17.95
+          ]
+        },
+        {
+          "metric": "Weighted average basic shares",
+          "unit": "millions of shares",
+          "values": [
+            7431,
+            7433,
+            7429
+          ]
+        },
+        {
+          "metric": "Weighted average diluted shares",
+          "unit": "millions of shares",
+          "values": [
+            7469,
+            7465,
+            7453
+          ]
+        }
+      ]
+    },
+    "annual_cash_flow_and_capital_allocation": {
+      "source_id": "msft-fy2026-10k-sec-html",
+      "document_id": "0001193125-26-323660-msft-20260630",
+      "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "locator": "Part II, Item 8, Cash Flows Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; named rows; values reordered FY2024, FY2025, FY2026",
+      "accounting_basis": "GAAP consolidated cash-flow presentation; parentheses normalized as negative values",
+      "metrics": [
+        {
+          "metric": "Net cash from operations",
+          "unit": "USD millions",
+          "values": [
+            118548,
+            136162,
+            182935
+          ]
+        },
+        {
+          "metric": "Depreciation, amortization, and other",
+          "unit": "USD millions",
+          "values": [
+            20958,
+            29433,
+            38534
+          ]
+        },
+        {
+          "metric": "Stock-based compensation expense",
+          "unit": "USD millions",
+          "values": [
+            10734,
+            11974,
+            12405
+          ]
+        },
+        {
+          "metric": "Additions to property and equipment",
+          "unit": "USD millions",
+          "values": [
+            -44477,
+            -64551,
+            -115948
+          ],
+          "definition": "Cash-flow-statement capex line; total-company cash additions, not AI-only capex"
+        },
+        {
+          "metric": "Acquisition of companies, net of cash acquired and divestitures, and purchases of intangible and other assets",
+          "unit": "USD millions",
+          "values": [
+            -69132,
+            -5978,
+            -1743
+          ]
+        },
+        {
+          "metric": "Common stock repurchased",
+          "unit": "USD millions",
+          "values": [
+            -17254,
+            -18420,
+            -22271
+          ],
+          "definition": "Total cash-flow-statement repurchases, including amounts beyond the repurchase-program-only disclosure"
+        },
+        {
+          "metric": "Common stock cash dividends paid",
+          "unit": "USD millions",
+          "values": [
+            -21771,
+            -24082,
+            -26445
+          ]
+        },
+        {
+          "metric": "Net cash used in financing",
+          "unit": "USD millions",
+          "values": [
+            -37757,
+            -51699,
+            -52546
+          ]
+        },
+        {
+          "metric": "Net cash used in investing",
+          "unit": "USD millions",
+          "values": [
+            -96970,
+            -72599,
+            -139500
+          ]
+        },
+        {
+          "metric": "Cash and cash equivalents, end of period",
+          "unit": "USD millions",
+          "values": [
+            18315,
+            30242,
+            20935
+          ]
+        }
+      ]
+    },
+    "annual_balance_sheet_fy2025_fy2026": {
+      "source_id": "msft-fy2026-10k-sec-html",
+      "document_id": "0001193125-26-323660-msft-20260630",
+      "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "locator": "Part II, Item 8, Balance Sheets, June 30 columns 2026 and 2025; named rows; values reordered here as FY2025, FY2026",
+      "period_order": [
+        "2025-06-30",
+        "2026-06-30"
+      ],
+      "accounting_basis": "GAAP; audited consolidated balance sheets",
+      "metrics": [
+        {
+          "metric": "Cash and cash equivalents",
+          "unit": "USD millions",
+          "values": [
+            30242,
+            20935
+          ]
+        },
+        {
+          "metric": "Short-term investments",
+          "unit": "USD millions",
+          "values": [
+            64323,
+            55908
+          ]
+        },
+        {
+          "metric": "Total cash, cash equivalents, and short-term investments",
+          "unit": "USD millions",
+          "values": [
+            94565,
+            76843
+          ],
+          "definition": "Issuer-reported subtotal, not a researcher calculation"
+        },
+        {
+          "metric": "Accounts receivable, net",
+          "unit": "USD millions",
+          "values": [
+            69905,
+            80876
+          ]
+        },
+        {
+          "metric": "Total current assets",
+          "unit": "USD millions",
+          "values": [
+            191131,
+            207710
+          ]
+        },
+        {
+          "metric": "Property and equipment, net",
+          "unit": "USD millions",
+          "values": [
+            204966,
+            313076
+          ]
+        },
+        {
+          "metric": "Total assets",
+          "unit": "USD millions",
+          "values": [
+            619003,
+            758376
+          ]
+        },
+        {
+          "metric": "Accounts payable",
+          "unit": "USD millions",
+          "values": [
+            27724,
+            42416
+          ]
+        },
+        {
+          "metric": "Current portion of long-term debt",
+          "unit": "USD millions",
+          "values": [
+            2999,
+            9227
+          ]
+        },
+        {
+          "metric": "Total current liabilities",
+          "unit": "USD millions",
+          "values": [
+            141218,
+            168825
+          ]
+        },
+        {
+          "metric": "Long-term debt",
+          "unit": "USD millions",
+          "values": [
+            40152,
+            31067
+          ]
+        },
+        {
+          "metric": "Total liabilities",
+          "unit": "USD millions",
+          "values": [
+            275524,
+            315989
+          ]
+        },
+        {
+          "metric": "Total stockholders' equity",
+          "unit": "USD millions",
+          "values": [
+            343479,
+            442387
+          ]
+        },
+        {
+          "metric": "Common shares outstanding",
+          "unit": "millions of shares",
+          "values": [
+            7434,
+            7427
+          ],
+          "definition": "Rounded balance-sheet count, not diluted weighted-average shares"
+        }
+      ]
+    },
+    "fy2024_balance_sheet_companyfacts": {
+      "source_id": "msft-sec-companyfacts-20261214",
+      "document_id": "CIK0000789019-companyfacts-20261214",
+      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+      "period_end": "2024-06-30",
+      "accession_used": "0000950170-25-100235",
+      "filed": "2025-07-30",
+      "form": "10-K",
+      "fp": "FY",
+      "fy": 2025,
+      "normalization": "Native USD values divided by 1,000,000 solely for scale presentation; native values are preserved in native_values.",
+      "native_values": {
+        "facts.us-gaap.CashAndCashEquivalentsAtCarryingValue.units.USD": 18315000000,
+        "facts.us-gaap.ShortTermInvestments.units.USD": 57228000000,
+        "facts.us-gaap.AssetsCurrent.units.USD": 159734000000,
+        "facts.us-gaap.Assets.units.USD": 512163000000,
+        "facts.us-gaap.LiabilitiesCurrent.units.USD": 125286000000,
+        "facts.us-gaap.LongTermDebtCurrent.units.USD": 2249000000,
+        "facts.us-gaap.LongTermDebtNoncurrent.units.USD": 42688000000,
+        "facts.us-gaap.Liabilities.units.USD": 243686000000,
+        "facts.us-gaap.StockholdersEquity.units.USD": 268477000000,
+        "facts.us-gaap.CommonStockSharesOutstanding.units.shares": 7434000000
+      },
+      "metrics": [
+        {
+          "metric": "Cash and cash equivalents",
+          "unit": "USD millions",
+          "value": 18315,
+          "locator": "facts.us-gaap.CashAndCashEquivalentsAtCarryingValue.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Short-term investments",
+          "unit": "USD millions",
+          "value": 57228,
+          "locator": "facts.us-gaap.ShortTermInvestments.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Total current assets",
+          "unit": "USD millions",
+          "value": 159734,
+          "locator": "facts.us-gaap.AssetsCurrent.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Total assets",
+          "unit": "USD millions",
+          "value": 512163,
+          "locator": "facts.us-gaap.Assets.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Total current liabilities",
+          "unit": "USD millions",
+          "value": 125286,
+          "locator": "facts.us-gaap.LiabilitiesCurrent.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Current portion of long-term debt",
+          "unit": "USD millions",
+          "value": 2249,
+          "locator": "facts.us-gaap.LongTermDebtCurrent.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Long-term debt",
+          "unit": "USD millions",
+          "value": 42688,
+          "locator": "facts.us-gaap.LongTermDebtNoncurrent.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Total liabilities",
+          "unit": "USD millions",
+          "value": 243686,
+          "locator": "facts.us-gaap.Liabilities.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Total stockholders' equity",
+          "unit": "USD millions",
+          "value": 268477,
+          "locator": "facts.us-gaap.StockholdersEquity.units.USD[accn=0000950170-25-100235;end=2024-06-30]"
+        },
+        {
+          "metric": "Common shares outstanding",
+          "unit": "millions of shares",
+          "value": 7434,
+          "locator": "facts.us-gaap.CommonStockSharesOutstanding.units.shares[accn=0000950170-25-100235;end=2024-06-30]"
+        }
+      ],
+      "limitation": "The FY2026 10-K balance sheet presents only FY2026 and FY2025. FY2024 balance-sheet values therefore come from the preserved Companyfacts snapshot and a prior-filed accession, not from a separately preserved FY2024 HTML filing."
+    },
+    "q1_income_statement": {
+      "source_id": "msft-q1-fy2027-10q-sec-html",
+      "document_id": "0001193125-26-436133-msft-20260930",
+      "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "locator": "Part I, Item 1, Income Statements, Three Months Ended September 30, columns 2026 and 2025; named rows",
+      "periods": [
+        "Q1 FY2027 ended 2026-09-30",
+        "Q1 FY2026 ended 2025-09-30"
+      ],
+      "accounting_basis": "GAAP; unaudited consolidated statements",
+      "metrics": [
+        {
+          "metric": "Product revenue",
+          "unit": "USD millions",
+          "values": [
+            14631,
+            15922
+          ]
+        },
+        {
+          "metric": "Service and other revenue",
+          "unit": "USD millions",
+          "values": [
+            77648,
+            61751
+          ]
+        },
+        {
+          "metric": "Total revenue",
+          "unit": "USD millions",
+          "values": [
+            92279,
+            77673
+          ]
+        },
+        {
+          "metric": "Total cost of revenue",
+          "unit": "USD millions",
+          "values": [
+            29720,
+            24043
+          ]
+        },
+        {
+          "metric": "Gross margin",
+          "unit": "USD millions",
+          "values": [
+            62559,
+            53630
+          ]
+        },
+        {
+          "metric": "Research and development",
+          "unit": "USD millions",
+          "values": [
+            9047,
+            8146
+          ]
+        },
+        {
+          "metric": "Sales and marketing",
+          "unit": "USD millions",
+          "values": [
+            5716,
+            5717
+          ]
+        },
+        {
+          "metric": "General and administrative",
+          "unit": "USD millions",
+          "values": [
+            1881,
+            1806
+          ]
+        },
+        {
+          "metric": "Operating income",
+          "unit": "USD millions",
+          "values": [
+            45915,
+            37961
+          ]
+        },
+        {
+          "metric": "Other income (expense), net",
+          "unit": "USD millions",
+          "values": [
+            38,
+            -3660
+          ]
+        },
+        {
+          "metric": "Income before income taxes",
+          "unit": "USD millions",
+          "values": [
+            45953,
+            34301
+          ]
+        },
+        {
+          "metric": "Provision for income taxes",
+          "unit": "USD millions",
+          "values": [
+            9324,
+            6554
+          ]
+        },
+        {
+          "metric": "Net income",
+          "unit": "USD millions",
+          "values": [
+            36629,
+            27747
+          ]
+        },
+        {
+          "metric": "Basic EPS",
+          "unit": "USD per share",
+          "values": [
+            4.93,
+            3.73
+          ]
+        },
+        {
+          "metric": "Diluted EPS",
+          "unit": "USD per share",
+          "values": [
+            4.92,
+            3.72
+          ]
+        },
+        {
+          "metric": "Weighted average basic shares",
+          "unit": "millions of shares",
+          "values": [
+            7426,
+            7433
+          ]
+        },
+        {
+          "metric": "Weighted average diluted shares",
+          "unit": "millions of shares",
+          "values": [
+            7446,
+            7466
+          ]
+        }
+      ]
+    },
+    "q1_cash_flow_and_capital_allocation": {
+      "source_id": "msft-q1-fy2027-10q-sec-html",
+      "document_id": "0001193125-26-436133-msft-20260930",
+      "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "locator": "Part I, Item 1, Cash Flows Statements, Three Months Ended September 30, columns 2026 and 2025; named rows",
+      "periods": [
+        "2026-07-01 to 2026-09-30",
+        "2025-07-01 to 2025-09-30"
+      ],
+      "accounting_basis": "GAAP; unaudited; prior-period lines recast to current presentation without changing net cash-flow subtotals",
+      "metrics": [
+        {
+          "metric": "Net cash from operations",
+          "unit": "USD millions",
+          "values": [
+            58000,
+            45057
+          ]
+        },
+        {
+          "metric": "Depreciation, amortization, and other",
+          "unit": "USD millions",
+          "values": [
+            11744,
+            8147
+          ]
+        },
+        {
+          "metric": "Stock-based compensation expense",
+          "unit": "USD millions",
+          "values": [
+            3134,
+            2983
+          ]
+        },
+        {
+          "metric": "Additions to property and equipment",
+          "unit": "USD millions",
+          "values": [
+            -39367,
+            -19394
+          ]
+        },
+        {
+          "metric": "Common stock repurchased",
+          "unit": "USD millions",
+          "values": [
+            -4379,
+            -5650
+          ]
+        },
+        {
+          "metric": "Common stock cash dividends paid",
+          "unit": "USD millions",
+          "values": [
+            -6757,
+            -6169
+          ]
+        },
+        {
+          "metric": "Repayments of debt",
+          "unit": "USD millions",
+          "values": [
+            -4850,
+            0
+          ]
+        },
+        {
+          "metric": "Net cash used in financing",
+          "unit": "USD millions",
+          "values": [
+            -16640,
+            -11799
+          ]
+        },
+        {
+          "metric": "Net cash used in investing",
+          "unit": "USD millions",
+          "values": [
+            -41965,
+            -34559
+          ]
+        },
+        {
+          "metric": "Cash and cash equivalents, end of period",
+          "unit": "USD millions",
+          "values": [
+            20281,
+            28849
+          ]
+        }
+      ]
+    },
+    "q1_balance_sheet": {
+      "source_id": "msft-q1-fy2027-10q-sec-html",
+      "document_id": "0001193125-26-436133-msft-20260930",
+      "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "locator": "Part I, Item 1, Balance Sheets, September 30, 2026 and June 30, 2026 columns; named rows",
+      "period_order": [
+        "2026-09-30",
+        "2026-06-30"
+      ],
+      "accounting_basis": "GAAP; unaudited consolidated balance sheets",
+      "metrics": [
+        {
+          "metric": "Cash and cash equivalents",
+          "unit": "USD millions",
+          "values": [
+            20281,
+            20935
+          ]
+        },
+        {
+          "metric": "Short-term investments",
+          "unit": "USD millions",
+          "values": [
+            44228,
+            55908
+          ]
+        },
+        {
+          "metric": "Total cash, cash equivalents, and short-term investments",
+          "unit": "USD millions",
+          "values": [
+            64509,
+            76843
+          ],
+          "definition": "Issuer-reported subtotal"
+        },
+        {
+          "metric": "Accounts receivable, net",
+          "unit": "USD millions",
+          "values": [
+            62084,
+            80876
+          ]
+        },
+        {
+          "metric": "Total current assets",
+          "unit": "USD millions",
+          "values": [
+            186137,
+            207710
+          ]
+        },
+        {
+          "metric": "Property and equipment, net",
+          "unit": "USD millions",
+          "values": [
+            346844,
+            313076
+          ]
+        },
+        {
+          "metric": "Total assets",
+          "unit": "USD millions",
+          "values": [
+            779403,
+            758376
+          ]
+        },
+        {
+          "metric": "Accounts payable",
+          "unit": "USD millions",
+          "values": [
+            42625,
+            42416
+          ]
+        },
+        {
+          "metric": "Current portion of long-term debt",
+          "unit": "USD millions",
+          "values": [
+            4391,
+            9227
+          ]
+        },
+        {
+          "metric": "Total current liabilities",
+          "unit": "USD millions",
+          "values": [
+            151968,
+            168825
+          ]
+        },
+        {
+          "metric": "Long-term debt",
+          "unit": "USD millions",
+          "values": [
+            31090,
+            31067
+          ]
+        },
+        {
+          "metric": "Total liabilities",
+          "unit": "USD millions",
+          "values": [
+            308894,
+            315989
+          ]
+        },
+        {
+          "metric": "Total stockholders' equity",
+          "unit": "USD millions",
+          "values": [
+            470509,
+            442387
+          ]
+        },
+        {
+          "metric": "Common shares outstanding",
+          "unit": "millions of shares",
+          "values": [
+            7427,
+            7427
+          ],
+          "definition": "Rounded balance-sheet count"
+        }
+      ]
+    },
+    "annual_segments_former_three_segment_presentation": {
+      "source_id": "msft-fy2026-10k-sec-html",
+      "document_id": "0001193125-26-323660-msft-20260630",
+      "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "locator": "Part II, Item 8, Note 18—Segment Information and Geographic Data, segment revenue/cost/operating-expense/operating-income table, Year Ended June 30, columns 2026, 2025, 2024",
+      "period_order": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "unit": "USD millions",
+      "accounting_basis": "GAAP segment presentation; operating income is the CODM profitability measure; allocations are issuer-defined",
+      "segments": {
+        "Productivity and Business Processes": {
+          "Revenue": [
+            106820,
+            120810,
+            139996
+          ],
+          "Cost of revenue": [
+            19611,
+            22422,
+            25017
+          ],
+          "Operating expenses": [
+            27548,
+            28615,
+            31100
+          ],
+          "Operating income": [
+            59661,
+            69773,
+            83879
+          ]
+        },
+        "Intelligent Cloud": {
+          "Revenue": [
+            87464,
+            106265,
+            137791
+          ],
+          "Cost of revenue": [
+            29611,
+            40171,
+            57876
+          ],
+          "Operating expenses": [
+            20040,
+            21505,
+            22943
+          ],
+          "Operating income": [
+            37813,
+            44589,
+            56972
+          ]
+        },
+        "More Personal Computing": {
+          "Revenue": [
+            50838,
+            54649,
+            54052
+          ],
+          "Cost of revenue": [
+            24892,
+            25238,
+            23481
+          ],
+          "Operating expenses": [
+            13987,
+            15245,
+            16185
+          ],
+          "Operating income": [
+            11959,
+            14166,
+            14386
+          ]
+        }
+      }
+    },
+    "q1_segments_recast_two_segment_presentation": {
+      "source_id": "msft-q1-fy2027-10q-sec-html",
+      "document_id": "0001193125-26-436133-msft-20260930",
+      "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "locator": "Part I, Item 1, Note 16—Segment Information and Geographic Data, segment table, Three Months Ended September 30, columns 2026 and 2025",
+      "period_order": [
+        "Q1 FY2027",
+        "Q1 FY2026 recast comparative"
+      ],
+      "unit": "USD millions",
+      "segments": {
+        "Agents and Infra": {
+          "Revenue": [
+            76795,
+            61672
+          ],
+          "Cost of revenue": [
+            23887,
+            17701
+          ],
+          "Operating expenses": [
+            12350,
+            11253
+          ],
+          "Operating income": [
+            40558,
+            32718
+          ]
+        },
+        "Devices and Consumer": {
+          "Revenue": [
+            15484,
+            16001
+          ],
+          "Cost of revenue": [
+            5833,
+            6342
+          ],
+          "Operating expenses": [
+            4294,
+            4416
+          ],
+          "Operating income": [
+            5357,
+            5243
+          ]
+        }
+      },
+      "recast_citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 1, Note 1—Accounting Policies, 'Recast of Certain Prior Period Information'; Note 16 opening paragraphs"
+      }
+    },
+    "annual_revenue_by_product_and_service": {
+      "source_id": "msft-fy2026-10k-sec-html",
+      "document_id": "0001193125-26-323660-msft-20260630",
+      "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+      "locator": "Part II, Item 8, Note 18—Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Year Ended June 30, columns 2026, 2025, 2024",
+      "period_order": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "unit": "USD millions",
+      "values": {
+        "Server products and cloud services": [
+          79828,
+          98435,
+          129425
+        ],
+        "Microsoft 365 Commercial products and cloud services": [
+          76969,
+          87767,
+          101997
+        ],
+        "XBOX": [
+          21503,
+          23455,
+          21790
+        ],
+        "LinkedIn": [
+          16372,
+          17812,
+          19817
+        ],
+        "Windows and Devices": [
+          17026,
+          17314,
+          17084
+        ],
+        "Search advertising": [
+          12306,
+          13878,
+          15176
+        ],
+        "Microsoft 365 Consumer products and cloud services": [
+          6648,
+          7404,
+          9175
+        ],
+        "Dynamics products and cloud services": [
+          6831,
+          7827,
+          9006
+        ],
+        "Enterprise and partner services": [
+          7594,
+          7760,
+          8260
+        ],
+        "Other": [
+          45,
+          72,
+          109
+        ],
+        "Total": [
+          245122,
+          281724,
+          331839
+        ]
+      }
+    },
+    "q1_revenue_by_product_and_service": {
+      "source_id": "msft-q1-fy2027-10q-sec-html",
+      "document_id": "0001193125-26-436133-msft-20260930",
+      "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+      "locator": "Part I, Item 1, Note 16—Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Three Months Ended September 30, columns 2026 and 2025",
+      "period_order": [
+        "Q1 FY2027",
+        "Q1 FY2026"
+      ],
+      "unit": "USD millions",
+      "values": {
+        "Azure": [
+          33165,
+          22384
+        ],
+        "Microsoft 365 cloud": [
+          27778,
+          23694
+        ],
+        "Productivity and server licensing": [
+          8407,
+          8678
+        ],
+        "Search and advertising": [
+          6554,
+          5942
+        ],
+        "XBOX": [
+          5379,
+          5508
+        ],
+        "Industry solutions": [
+          5337,
+          4894
+        ],
+        "Windows OEM and devices": [
+          3551,
+          4551
+        ],
+        "Frontier and support services": [
+          2108,
+          2022
+        ],
+        "Total": [
+          92279,
+          77673
+        ]
+      }
+    },
+    "non_gaap_reconciliations": [
+      {
+        "period_order": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 7, Non-GAAP Financial Measures reconciliation, columns 2026, 2025, 2024; OpenAI and adjusted net income/EPS rows",
+        "values": {
+          "Net (gains) losses from investments in OpenAI, USD millions": [
+            1482,
+            4763,
+            -6530
+          ],
+          "Net OpenAI adjustment after tax, USD millions": [
+            1126,
+            3620,
+            -4963
+          ],
+          "Adjusted net income (non-GAAP), USD millions": [
+            89262,
+            105452,
+            128786
+          ],
+          "Adjusted diluted EPS (non-GAAP), USD per share": [
+            11.95,
+            14.13,
+            17.28
+          ]
+        },
+        "definition": "Issuer non-GAAP measures exclude net gains/losses from investments in OpenAI; not substitutes for or superior to GAAP."
+      },
+      {
+        "period_order": [
+          "Q1 FY2027",
+          "Q1 FY2026"
+        ],
+        "source_id": "msft-q1-fy2027-earnings-release",
+        "document_id": "0001193125-26-436122-ex99-1",
+        "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+        "locator": "Opening GAAP-to-non-GAAP reconciliation table, Three Months Ended September 30, 2026 and 2025; net income and diluted EPS rows; Non-GAAP Definition—Impact from investments in OpenAI",
+        "values": {
+          "GAAP net income, USD millions": [
+            36629,
+            27747
+          ],
+          "OpenAI net-income impact, USD millions": [
+            207,
+            -3086
+          ],
+          "Adjusted net income (non-GAAP), USD millions": [
+            36422,
+            30833
+          ],
+          "GAAP diluted EPS, USD per share": [
+            4.92,
+            3.72
+          ],
+          "OpenAI EPS impact, USD per share": [
+            0.03,
+            -0.41
+          ],
+          "Adjusted diluted EPS (non-GAAP), USD per share": [
+            4.89,
+            4.13
+          ],
+          "GAAP net-income growth, percent": [
+            32,
+            null
+          ],
+          "Non-GAAP net-income growth, percent": [
+            18,
+            null
+          ],
+          "Non-GAAP constant-currency net-income growth, percent": [
+            19,
+            null
+          ]
+        },
+        "sign_note": "The impact fields are signed here by effect on reported net income/EPS: Q1 FY2027 gains increased them; Q1 FY2026 losses decreased them. The release's reconciliation subtracts the current gain and adds back the prior loss."
+      }
+    ],
+    "cloud_ai_and_commercial_metrics": [
+      {
+        "metric": "Microsoft Cloud revenue",
+        "period_order": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "values": [
+          137700,
+          168900,
+          214400
+        ],
+        "unit": "USD millions",
+        "precision": "Issuer disclosed $137.7bn, $168.9bn, and $214.4bn; normalized to millions without adding precision",
+        "definition": "FY2026 10-K definition: Microsoft 365 Commercial cloud, Azure and other cloud services, commercial portion of LinkedIn, and Dynamics 365",
+        "citation": {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 8, Note 18, paragraph immediately following revenue-by-product table, 'Our Microsoft Cloud revenue ...'; Item 7 Overview for FY2026 growth of 27%"
+        }
+      },
+      {
+        "metric": "Microsoft Cloud revenue",
+        "period_order": [
+          "Q1 FY2027",
+          "Q1 FY2026"
+        ],
+        "values": [
+          63900,
+          49100
+        ],
+        "unit": "USD millions",
+        "precision": "Issuer disclosed $63.9bn and $49.1bn; normalized to millions without adding precision",
+        "definition": "Q1 FY2027 definition changed to Azure, Microsoft 365 commercial cloud, and Industry solutions cloud; not directly comparable to the FY2026 definition",
+        "issuer_reported_growth_percent": 30,
+        "constant_currency_growth_percent": 31,
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 16, paragraph after product revenue table; Item 2 Overview and Key Metrics definition; constant-currency growth corroborated by earnings-release Business Highlights"
+        }
+      },
+      {
+        "metric": "Azure and other cloud services revenue growth",
+        "period": "FY2026 versus FY2025",
+        "value": 41,
+        "unit": "percent",
+        "definition": "Annual metric includes cloud and AI consumption-based services, GitHub cloud services, Health and Life Sciences cloud services, virtual desktop offerings, and other cloud services; no annual Azure dollar revenue disclosed",
+        "citation": {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 7, Overview bullet 'Azure and other cloud services revenue increased 41%'; Reportable Segments—Intelligent Cloud, first revenue bullet; Key Metrics definition"
+        }
+      },
+      {
+        "metric": "Azure revenue growth",
+        "period": "Q1 FY2027 versus Q1 FY2026",
+        "value": 48,
+        "constant_currency_value": 48,
+        "unit": "percent",
+        "definition": "Q1 metric is Azure only: consumption-based non-GPU workloads and GPU workloads including GPU IaaS and Foundry; product table supplies absolute revenue separately",
+        "citation": {
+          "source_id": "msft-q1-fy2027-earnings-release",
+          "document_id": "0001193125-26-436122-ex99-1",
+          "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+          "locator": "Business Highlights—Agents and Infra, Azure bullet; Financial Performance Constant Currency Reconciliation, Azure revenue row; 10-Q Note 16 product table supplies $33,165m and $22,384m"
+        }
+      },
+      {
+        "metric": "Commercial remaining performance obligation",
+        "period_order": [
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "values": [
+          678000,
+          677000
+        ],
+        "unit": "USD millions",
+        "issuer_reported_year_over_year_growth_percent": [
+          84,
+          73
+        ],
+        "definition": "Commercial revenue allocated to remaining performance obligations, including unearned revenue and amounts to be invoiced/recognized later; definitions differ in listed components between annual and Q1 filings",
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 2—Unearned Revenue, RPO paragraph as of September 30, 2026; Item 2 Overview 73% bullet; FY2026 comparator from 10-K Note 2 RPO paragraph and Item 7 Overview 84% bullet"
+        }
+      },
+      {
+        "metric": "Microsoft Cloud gross margin percentage",
+        "period_order": [
+          "FY2026",
+          "Q1 FY2027"
+        ],
+        "values": [
+          66,
+          66
+        ],
+        "unit": "percent",
+        "definition": "Issuer-reported Microsoft Cloud gross-margin percentage; cloud definitions changed in Q1 FY2027",
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 2, consolidated gross-margin bullet, 'Microsoft Cloud gross margin percentage decreased to 66%'; FY2026 comparator from 10-K Item 7 consolidated gross-margin bullet"
+        }
+      },
+      {
+        "metric": "OpenAI commercial-arrangement revenue, inclusive of revenue-sharing payments",
+        "period_order": [
+          "FY2026",
+          "Q1 FY2027"
+        ],
+        "values": [
+          24100,
+          10000
+        ],
+        "unit": "USD millions",
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 1—Accounting Policies, Related Parties, OpenAI paragraph; FY2026 comparator from 10-K Note 1 Related Parties OpenAI paragraph"
+        }
+      },
+      {
+        "metric": "OpenAI accounts receivable / funded amount / total funding commitment",
+        "period_order": [
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "accounts_receivable_usd_millions": [
+          6000,
+          7200
+        ],
+        "funded_usd_millions": [
+          11900,
+          12000
+        ],
+        "total_funding_commitment_usd_millions": [
+          13000,
+          13000
+        ],
+        "approximate_as_converted_equity_method_interest_percent": [
+          25,
+          24
+        ],
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 1—Accounting Policies, Related Parties, OpenAI paragraph; FY2026 comparator from 10-K Note 1 Related Parties OpenAI paragraph"
+        }
+      },
+      {
+        "metric": "Finance lease right-of-use assets obtained in exchange for lease obligations",
+        "period_order": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "values": [
+          11633,
+          20511,
+          24608
+        ],
+        "unit": "USD millions",
+        "definition": "Noncash lease-obligation additions; not included in the cash-flow-statement additions-to-property-and-equipment line",
+        "citation": {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 8, Note 11—Leases, supplemental cash-flow table, 'Finance leases' row under right-of-use assets obtained in exchange for lease obligations"
+        }
+      },
+      {
+        "metric": "Total finance lease liabilities",
+        "period_order": [
+          "2025-06-30",
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "values": [
+          46172,
+          66594,
+          70973
+        ],
+        "unit": "USD millions",
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 10—Leases, lease balance table, Finance Leases—Total finance lease liabilities, September 30 and June 30, 2026; FY2025 comparator from 10-K Note 11 corresponding row"
+        }
+      },
+      {
+        "metric": "Future construction and purchase commitments",
+        "period": "as of 2026-06-30",
+        "construction_commitments_usd_millions": 34566,
+        "purchase_commitments_usd_millions": 194060,
+        "operating_and_finance_leases_including_imputed_interest_usd_millions": 443506,
+        "citation": {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 7, Liquidity and Capital Resources, future commitments table, Construction commitments, Purchase commitments, and Operating and finance leases rows"
+        }
+      }
+    ],
+    "issuer_reported_growth_highlights": [
+      {
+        "period": "FY2026 versus FY2025",
+        "values_percent": {
+          "Microsoft Cloud revenue": 27,
+          "Microsoft 365 Commercial cloud revenue": 17,
+          "Microsoft 365 Consumer cloud revenue": 28,
+          "LinkedIn revenue": 11,
+          "Dynamics 365 revenue": 18,
+          "Azure and other cloud services revenue": 41,
+          "XBOX content and services revenue": -5,
+          "Search advertising revenue excluding TAC": 12
+        },
+        "qualitative": "Windows OEM and Devices revenue decreased slightly",
+        "citation": {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 7, Overview, fiscal-year-2026 highlights bullets"
+        }
+      },
+      {
+        "period": "Q1 FY2027 versus Q1 FY2026",
+        "values_percent": {
+          "Revenue": 19,
+          "Operating income": 21,
+          "GAAP net income": 32,
+          "GAAP diluted EPS": 32,
+          "Agents and Infra revenue": 25,
+          "Devices and Consumer revenue": -3,
+          "Microsoft Cloud revenue": 30,
+          "Azure revenue": 48,
+          "Microsoft 365 commercial cloud revenue reported": 17,
+          "Microsoft 365 commercial cloud revenue adjusted for prior-year in-period recognition": 18,
+          "Microsoft 365 consumer cloud revenue": 17,
+          "Industry solutions cloud revenue": 10,
+          "Search and advertising revenue excluding TAC": 12,
+          "XBOX content and services revenue": -2,
+          "Windows OEM and devices revenue": -22
+        },
+        "citation": {
+          "source_id": "msft-q1-fy2027-earnings-release",
+          "document_id": "0001193125-26-436122-ex99-1",
+          "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+          "locator": "Opening results bullets; Business Highlights—Agents and Infra and Devices and Consumer; segment and constant-currency reconciliation tables"
+        }
+      }
+    ]
+  },
+  "material_claims": [
+    {
+      "claim_id": "BM-01",
+      "category": "business_model",
+      "evidence_type": "issuer_statement",
+      "claim": "Microsoft generates revenue from cloud-based solutions, content and other services; software licensing and support; online advertising; and devices. Major expenses include employee compensation, cloud/datacenter operations, product design/manufacturing/marketing/sales, and income taxes.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 7, Overview, paragraphs beginning 'Microsoft is a technology company' and 'We generate revenue'"
+      }
+    },
+    {
+      "claim_id": "BM-02",
+      "category": "segments",
+      "evidence_type": "issuer_statement",
+      "claim": "FY2026 reports three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. Beginning FY2027, Microsoft changed to Agents and Infra and Devices and Consumer, recasting prior-period segment information. The two presentations must not be mixed.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Note 1—Accounting Policies, Recast of Certain Prior Period Information; Note 16 opening and segment descriptions; FY2026 10-K Note 18 opening"
+      }
+    },
+    {
+      "claim_id": "COMP-01",
+      "category": "competitive_position",
+      "evidence_type": "issuer_statement",
+      "claim": "Microsoft identifies hybrid-cloud deployment, global scale, and a broad identity/security portfolio as Azure competitive advantages. It acknowledges competition from cloud providers, hyperscalers, emerging AI competitors, open-source offerings, and current or potential partners.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1, Operating Segments—Intelligent Cloud, Azure and Competition paragraphs"
+      }
+    },
+    {
+      "claim_id": "GROW-01",
+      "category": "growth_driver",
+      "evidence_type": "issuer_statement",
+      "claim": "FY2026 revenue growth was driven by Microsoft Cloud; Intelligent Cloud growth was driven by Azure, Productivity and Business Processes by Microsoft 365 Commercial cloud, while More Personal Computing declined due to XBOX, partly offset by Search advertising.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 7, Fiscal Year 2026 Compared with Fiscal Year 2025, consolidated revenue paragraph and Reportable Segments discussion"
+      }
+    },
+    {
+      "claim_id": "AI-01",
+      "category": "ai_commercialization",
+      "evidence_type": "issuer_statement",
+      "claim": "Q1 FY2027 Microsoft 365 commercial-cloud growth reflected higher revenue per user from premium-seat upsell including Microsoft 365 Copilot, E5 and E7, and usage-based services primarily GitHub Copilot; commercial seats grew 5%. Consumer cloud growth reflected revenue per user and 7% subscriber growth.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 2, Reportable Segments—Agents and Infra, Microsoft 365 cloud bullet"
+      }
+    },
+    {
+      "claim_id": "AI-02",
+      "category": "ai_infrastructure_and_returns",
+      "evidence_type": "issuer_statement",
+      "claim": "AI infrastructure investment is affecting costs and mix: FY2026 Microsoft Cloud gross margin fell to 66% due to AI infrastructure investment and AI product usage, partly offset by efficiency gains. Q1 FY2027 Microsoft Cloud gross margin was also 66%, with Azure mix offsetting product-level margin improvements. These facts do not establish an AI-specific ROI.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 7, consolidated gross-margin bullets and Intelligent Cloud gross-margin bullet; Q1 FY2027 corroboration in 10-Q Item 2 consolidated gross-margin bullet"
+      }
+    },
+    {
+      "claim_id": "AI-03",
+      "category": "ai_partnership",
+      "evidence_type": "issuer_statement",
+      "claim": "Microsoft has a long-term OpenAI partnership, rights to OpenAI intellectual property for product integration, and continuing revenue-sharing payments. Its equity-method interest was approximately 25% at June 30, 2026 and 24% at September 30, 2026; related commercial revenue and funding are separately quantified in normalized_figures.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 1, Note 1—Related Parties OpenAI paragraph; Item 2 Industry Trends and Opportunities OpenAI paragraph; FY2026 10-K corresponding Note 1 paragraph"
+      }
+    },
+    {
+      "claim_id": "CAP-01",
+      "category": "capital_allocation",
+      "evidence_type": "issuer_statement",
+      "claim": "The release states Microsoft returned $10.2 billion through dividends and share repurchases in Q1 FY2027. This issuer aggregate should be distinguished from the cash-flow statement's $6,757 million dividends paid and $4,379 million total stock repurchases, whose timing and definitions differ.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-earnings-release",
+        "document_id": "0001193125-26-436122-ex99-1",
+        "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+        "locator": "Business Highlights—Devices and Consumer, final paragraph, 'Microsoft returned $10.2 billion'; cash-flow comparison in 10-Q Part I, Item 1, Cash Flows Statements"
+      }
+    },
+    {
+      "claim_id": "RISK-01",
+      "category": "AI_investment_return",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Cloud/AI investments are large, accelerated, and precede fully developed revenue streams. Returns depend on demand, utilization, pricing, monetization, adoption, financing, and customers continuing to run AI workloads on Azure; expected returns may not materialize.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Strategic and Competitive Risks, paragraph beginning 'Our cloud and AI strategy requires substantial investments' and following demand/cost/partner paragraphs"
+      }
+    },
+    {
+      "claim_id": "RISK-02",
+      "category": "capacity_supply_execution",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Capacity overestimation can cause underutilization and impairment; insufficient capacity can limit customer service. Land, permits, affordable power, networking, GPUs, components, skilled labor, and third-party facilities are operational constraints.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, AI demand paragraph beginning 'Demand for cloud-based and AI products'; Operational Risks paragraphs beginning 'We may be unable to develop and expand adequate infrastructure,' 'The availability, reliability, and cost of electrical power,' and 'We may experience supply problems'"
+      }
+    },
+    {
+      "claim_id": "RISK-03",
+      "category": "competition",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Microsoft faces intense competition, low barriers in some businesses, platform-ecosystem competition, rapid technological change, and pressure on volumes, prices, R&D, marketing, and sales costs.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Strategic and Competitive Risks—Competition in the technology sector, Competition among platform-based ecosystems, and Business model competition"
+      }
+    },
+    {
+      "claim_id": "RISK-04",
+      "category": "cybersecurity_privacy",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Cyberattacks, vulnerabilities, personal-data misuse, AI-expanded attack surfaces, third-party weaknesses, and cloud outages can reduce revenue, increase costs, create liability, and harm reputation. Microsoft discloses a prior nation-state intrusion involving email accounts, source-code repositories, and internal systems.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Cybersecurity, Data Privacy, and Platform Abuse Risks—Security of our information technology, including the January 19, 2024 Form 8-K incident discussion; Disclosure and misuse of personal data"
+      }
+    },
+    {
+      "claim_id": "RISK-05",
+      "category": "AI_legal_reputational",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "AI model flaws, biased or insufficient data, harmful outputs, autonomous-agent actions, misuse, intellectual-property claims, privacy concerns, and divergent regulation can cause liability, regulatory action, reputational harm, or weak adoption.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, 'Issues in the development, deployment, and use of AI may result in reputational or competitive harm or liability'; Intellectual Property Risks—Third parties may claim that we infringe"
+      }
+    },
+    {
+      "claim_id": "RISK-06",
+      "category": "regulatory_litigation",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Evolving global privacy, cybersecurity, data, advertising, online-safety, and other regulation can require product/business-model changes and increase costs; noncompliance may bring penalties or orders. Claims and lawsuits can produce damages or injunctions.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Legal, Regulatory, and Litigation Risks, paragraphs beginning 'We are subject to a variety of new, existing, and evolving legal and regulatory requirements' and 'We have claims and lawsuits against us'"
+      }
+    },
+    {
+      "claim_id": "RISK-07",
+      "category": "tax",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "The IRS is seeking an additional $28.9 billion plus penalties and interest in Notices of Proposed Adjustment for 2004-2013, principally transfer pricing. Final resolution may differ from recorded amounts and adversely affect results.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Legal, Regulatory, and Litigation Risks—We may have additional tax liabilities, IRS NOPA paragraph"
+      }
+    },
+    {
+      "claim_id": "RISK-08",
+      "category": "macro_geopolitical_financial",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Macroeconomic weakness, interest rates, FX, trade restrictions, tariffs, sanctions, geopolitical conflict, and investment-portfolio market/credit/liquidity risks may affect customer spending, costs, operations, collections, and impairment.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, General Risks—Adverse economic or market conditions; Catastrophic events or geopolitical conditions; Our global business exposes us to operational and economic risks"
+      }
+    }
+  ],
+  "market_valuation_inputs": {
+    "nasdaq_2026_12_11": {
+      "symbol": "MSFT",
+      "date": "2026-12-11",
+      "currency": "USD",
+      "unit": "USD per share; volume in shares",
+      "close_unadjusted": 439.91,
+      "open": 436.99,
+      "high": 443.25,
+      "low": 435.701,
+      "volume": 26952550,
+      "source_strings_preserved": {
+        "close": "$439.91",
+        "open": "$436.99",
+        "high": "$443.25",
+        "low": "$435.701",
+        "volume": "26,952,550"
+      },
+      "citation": {
+        "source_id": "msft-nasdaq-close-20261211",
+        "document_id": "nasdaq-msft-historical-20261210-20261211",
+        "sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+        "locator": "data.tradesTable.rows[date=12/11/2026], fields close, open, high, low, volume; status.rCode=200"
+      }
+    },
+    "share_count_inputs_not_market_cap": [
+      {
+        "period_end": "2026-09-30",
+        "value": 7427,
+        "unit": "millions of shares",
+        "definition": "Rounded common shares outstanding on Q1 balance sheet",
+        "citation": {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Balance Sheets, Common stock and paid-in capital row, shares outstanding at September 30, 2026"
+        }
+      },
+      {
+        "period_end": "2026-10-22",
+        "value": 7426194552,
+        "unit": "shares",
+        "definition": "Exact cover-page common shares outstanding; latest preserved exact count, but not measured on the NASDAQ price date",
+        "citation": {
+          "source_id": "msft-sec-companyfacts-20261214",
+          "document_id": "CIK0000789019-companyfacts-20261214",
+          "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+          "locator": "facts.dei.EntityCommonStockSharesOutstanding.units.shares[accn=0001193125-26-436133;end=2026-10-22;filed=2026-10-28], val=7426194552"
+        }
+      }
+    ],
+    "treasury_latest_actual_observation": {
+      "date": "2026-12-11",
+      "unit": "percent per annum",
+      "scale": "percent",
+      "curve_type": "Daily Par Yield Curve Rates",
+      "values": {
+        "1 Mo": 4.29,
+        "1.5 Month": 4.32,
+        "2 Mo": 4.38,
+        "3 Mo": 4.37,
+        "4 Mo": 4.47,
+        "6 Mo": 4.55,
+        "1 Yr": 4.69,
+        "2 Yr": 4.74,
+        "3 Yr": 4.72,
+        "5 Yr": 4.73,
+        "7 Yr": 4.8,
+        "10 Yr": 4.88,
+        "20 Yr": 5.3,
+        "30 Yr": 5.26
+      },
+      "citation": {
+        "source_id": "us-treasury-par-yield-20261203",
+        "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+        "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+        "locator": "CSV header plus first data row Date=12/11/2026; all named maturity columns; actual latest of 237 observations"
+      },
+      "limitation": "This is the latest actual row in the frozen CSV and coincides with the market-price date. It supersedes the manifest's stale 'latest' description for extraction purposes, while the manifest statement remains preserved as conflict C-001. Par yield alone is not WACC."
+    },
+    "treasury_manifest_described_observation": {
+      "date": "2026-12-03",
+      "10 Yr_percent_per_annum": 5.08,
+      "citation": {
+        "source_id": "us-treasury-par-yield-20261203",
+        "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+        "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+        "locator": "CSV row Date=12/03/2026, 10 Yr column; manifest source_ref locator/limitation"
+      }
+    },
+    "valuation_status": "Source inputs only. No market capitalization, enterprise value, multiples, discount rate, target price, or other valuation was calculated. No analyst consensus or peer-multiple evidence is present in the frozen snapshot."
+  },
+  "crosscheck_records": [
+    {
+      "check": "FY2024-FY2026 revenue, operating income, net income, diluted EPS, CFO, and cash capex agree between the FY2026 10-K and Companyfacts accession 0001193125-26-323660.",
+      "status": "no numerical conflict found",
+      "primary_citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 8, Income Statements and Cash Flows Statements, FY2024-FY2026 columns"
+      },
+      "corroborating_citation": {
+        "source_id": "msft-sec-companyfacts-20261214",
+        "document_id": "CIK0000789019-companyfacts-20261214",
+        "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+        "locator": "facts.us-gaap concepts RevenueFromContractWithCustomerExcludingAssessedTax, OperatingIncomeLoss, NetIncomeLoss, EarningsPerShareDiluted, NetCashProvidedByUsedInOperatingActivities, PaymentsToAcquirePropertyPlantAndEquipment; units USD or USD/shares; accn=0001193125-26-323660; respective start/end fields"
+      }
+    },
+    {
+      "check": "Q1 FY2027 revenue 92279000000, operating income 45915000000, net income 36629000000, diluted EPS 4.92, CFO 58000000000, and capex payment magnitude 39367000000 agree between the 10-Q and Companyfacts.",
+      "status": "no numerical conflict found",
+      "primary_citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 1, Income Statements and Cash Flows Statements, Three Months Ended September 30, 2026"
+      },
+      "corroborating_citation": {
+        "source_id": "msft-sec-companyfacts-20261214",
+        "document_id": "CIK0000789019-companyfacts-20261214",
+        "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+        "locator": "facts.us-gaap concepts RevenueFromContractWithCustomerExcludingAssessedTax, OperatingIncomeLoss, NetIncomeLoss, EarningsPerShareDiluted, NetCashProvidedByUsedInOperatingActivities, PaymentsToAcquirePropertyPlantAndEquipment; accn=0001193125-26-436133; start=2026-07-01; end=2026-09-30"
+      }
+    },
+    {
+      "check": "Q1 FY2027 earnings release agrees with the 10-Q for GAAP income-statement totals, cash-flow totals, two-segment amounts, and product/service revenue amounts.",
+      "status": "no numerical conflict found",
+      "primary_citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 1, Income Statements, Cash Flows Statements, and Note 16 tables"
+      },
+      "corroborating_citation": {
+        "source_id": "msft-q1-fy2027-earnings-release",
+        "document_id": "0001193125-26-436122-ex99-1",
+        "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+        "locator": "Condensed consolidated statements of income and cash flows; segment information; revenue by significant product and service offering tables"
+      }
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict_id": "C-001",
+      "severity": "material_metadata_conflict",
+      "topic": "Treasury latest observation",
+      "manifest_statement": "source_ref published_at=2026-12-03T00:00:00Z, period_end=2026-12-03, locator=Date=12/03/2026, and limitation calls 2026-12-03 the latest preserved observation; manifest 10 Yr context is 5.08%.",
+      "actual_file_observation": "The hash- and length-verified CSV contains 237 daily rows from 2026-01-02 through 2026-12-11. Its first/latest row is 12/11/2026 with 10 Yr=4.88%. The 12/03/2026 row remains present with 10 Yr=5.08%.",
+      "resolution_for_normalized_data": "Use actual CSV row 12/11/2026 as the latest preserved observation and preserve 12/03/2026 separately as the manifest-described observation. Do not treat the manifest metadata as evidence that later rows are absent.",
+      "source_id": "us-treasury-par-yield-20261203",
+      "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+      "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+      "locator": "manifest.json source_refs[source_id=us-treasury-par-yield-20261203] and files entry; CSV rows Date=12/11/2026 and Date=12/03/2026"
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "G-001",
+      "topic": "AI-specific financial returns",
+      "description": "No source provides AI-only revenue, operating profit, invested capital, cash flow, utilization, or ROI. Total-company capex, cloud growth/margins, leases, RPO, and OpenAI commercial revenue are evidence inputs but do not measure AI investment return by themselves."
+    },
+    {
+      "gap_id": "G-002",
+      "topic": "Annual Azure dollars",
+      "description": "The FY2026 10-K discloses 41% growth for Azure and other cloud services but not annual absolute Azure revenue. Q1 FY2027's new product table does disclose Azure dollars; definitions differ."
+    },
+    {
+      "gap_id": "G-003",
+      "topic": "Analyst consensus",
+      "description": "No analyst consensus revenue, EPS, target-price, or forecast dataset is present in the six-source frozen snapshot; none was inferred."
+    },
+    {
+      "gap_id": "G-004",
+      "topic": "Comparable valuation inputs",
+      "description": "No peer prices, peer financials, trading multiples, transaction multiples, or forecast datasets are preserved. Comparable-company valuation cannot be sourced from this snapshot alone."
+    },
+    {
+      "gap_id": "G-005",
+      "topic": "Forward guidance",
+      "description": "The release points to an earnings call/webcast for forward-looking guidance, but no call transcript or guidance source is preserved. No forecast was inferred."
+    },
+    {
+      "gap_id": "G-006",
+      "topic": "Market-date share count",
+      "description": "No exact common-share count as of 2026-12-11 is supplied. The latest exact cover-page count is dated 2026-10-22; the 2026-09-30 balance-sheet count is rounded. No market capitalization was calculated."
+    }
+  ],
+  "limitations": [
+    "Q1 FY2027 statements are unaudited and represent three months; no annualization was performed. Microsoft states revenue is generally higher in its fiscal fourth quarter (10-Q Item 2, Seasonality).",
+    "The FY2026 three-segment data and Q1 FY2027 two-segment recast data are different reporting structures. Annual segment trends must not be spliced directly to Q1 segment values.",
+    "Microsoft Cloud's annual definition includes Microsoft 365 Commercial cloud, Azure and other cloud services, commercial LinkedIn, and Dynamics 365; Q1 FY2027's definition includes Azure, Microsoft 365 commercial cloud, and Industry solutions cloud. Growth rates and levels require definition-aware treatment.",
+    "Annual product/service categories and reportable segments are distinct presentations. Assets are not allocated to segments, and Microsoft states segment depreciation/amortization cannot be separately identified (10-K and 10-Q segment notes).",
+    "The FY2024 balance sheet is sourced from Companyfacts accession 0000950170-25-100235 because the FY2026 10-K presents only FY2025/FY2026 balance sheets. No separate FY2024 filing HTML is in the snapshot.",
+    "GAAP, issuer non-GAAP OpenAI adjustments, and constant-currency measures are retained separately. Constant currency is a non-GAAP framework using comparative-period average exchange rates and is not a substitute for GAAP.",
+    "Cash-flow capex excludes noncash finance-lease asset additions. The Q1 release's $10.2bn capital-return aggregate and the cash-flow statement's paid/repurchase lines are not silently reconciled.",
+    "The NASDAQ quote is historical and unadjusted. Treasury rates are par-yield context, not a complete cost of equity, WACC, or valuation.",
+    "No live host/native correlation identity was exposed to this worker. The Controller-supplied parent correlation is recorded only as a logical value.",
+    "Optional external corroboration beyond the complete frozen six-source register was not sought because the request restricts research to the frozen boundary."
+  ],
+  "completion_summary": {
+    "core_annual_periods_complete": [
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "latest_quarter_complete": "Q1 FY2027 with Q1 FY2026 comparative",
+    "annual_income_cash_flow_complete": true,
+    "balance_sheet_complete_with_companyfacts_fy2024": true,
+    "segments_products_cloud_ai_risks_collected": true,
+    "market_price_and_latest_actual_treasury_collected": true,
+    "source_count": 6,
+    "verified_hash_and_byte_length_count": 6,
+    "crosscheck_record_count": 3,
+    "material_claim_count": 16,
+    "conflict_count": 1,
+    "gap_count": 6,
+    "limitation_count": 10,
+    "calculation_count": 0,
+    "raw_inputs_modified": false,
+    "manifest_modified": false,
+    "controller_mutations_invoked": false,
+    "previous_committed_artifact_reused": true,
+    "continuation_source_hash_and_byte_length_verified_count": 6,
+    "new_source_research_performed": false,
+    "web_research_performed": false,
+    "roles_dispatched": false,
+    "calculations_executed": false
+  },
+  "work_request": {
+    "attempt_id": "attempt-0001-data-researcher",
+    "dependencies": [],
+    "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+    "frozen_candidate_sha256": null,
+    "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+    "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+    "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+    "repair_allowance": 0,
+    "request_id": "request-0001-data-researcher",
+    "role": "data-researcher",
+    "round": 0,
+    "run_id": "msft-fy2026-continuation-20261214-01",
+    "schema_version": "zxy.work-request/v1",
+    "state_revision": 0,
+    "task_id": "data-researcher"
+  },
+  "repair_allowance": 0,
+  "dispatch_timestamp": "2026-12-14T05:34:19.032009+00:00",
+  "continuation_reuse_provenance": {
+    "mode": "linked_continuation_reuse",
+    "previous_run_id": "msft-fy2026-20261214-01",
+    "previous_request_id": "request-0001-data-researcher",
+    "previous_attempt_id": "attempt-0001-data-researcher",
+    "previous_artifact_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-20261214-01\\attempts\\attempt-0001-data-researcher\\artifact.json",
+    "previous_artifact_sha256": "38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b",
+    "previous_artifact_byte_length": 67906,
+    "previous_artifact_access": "read-only",
+    "reused_sections": [
+      "normalized_figures",
+      "material_claims",
+      "source_register",
+      "crosscheck_records",
+      "conflicts",
+      "gaps",
+      "limitations",
+      "market_valuation_inputs",
+      "completion_summary",
+      "calculations",
+      "calculation_note"
+    ],
+    "new_source_research_performed": false,
+    "web_research_performed": false,
+    "roles_dispatched": false,
+    "calculations_executed": false,
+    "changes_limited_to": "New request/run/package identities and context, parent correlation, dispatch metadata, exact nested work_request, and continuation/reuse verification provenance."
+  },
+  "continuation_verification": {
+    "previous_artifact_sha256_verified": true,
+    "previous_request_identity_match": true,
+    "new_request_identity_match": true,
+    "new_work_request_embedded_exactly": true,
+    "source_verification_count": 6,
+    "source_mismatch_count": 0,
+    "sources": [
+      {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "local_path": "sources/microsoft-fy2026-10k.html",
+        "actual_sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "actual_byte_length": 8585622,
+        "register_sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "register_byte_length": 8585622,
+        "hash_match": true,
+        "byte_length_match": true,
+        "content_re_researched": false
+      },
+      {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "local_path": "sources/microsoft-q1-fy2027-10q.html",
+        "actual_sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "actual_byte_length": 5482981,
+        "register_sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "register_byte_length": 5482981,
+        "hash_match": true,
+        "byte_length_match": true,
+        "content_re_researched": false
+      },
+      {
+        "source_id": "msft-q1-fy2027-earnings-release",
+        "local_path": "sources/microsoft-q1-fy2027-earnings-release.html",
+        "actual_sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+        "actual_byte_length": 597474,
+        "register_sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+        "register_byte_length": 597474,
+        "hash_match": true,
+        "byte_length_match": true,
+        "content_re_researched": false
+      },
+      {
+        "source_id": "msft-sec-companyfacts-20261214",
+        "local_path": "sources/microsoft-sec-companyfacts.json",
+        "actual_sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+        "actual_byte_length": 4938072,
+        "register_sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
+        "register_byte_length": 4938072,
+        "hash_match": true,
+        "byte_length_match": true,
+        "content_re_researched": false
+      },
+      {
+        "source_id": "msft-nasdaq-close-20261211",
+        "local_path": "sources/msft-nasdaq-historical-2026-12-11.json",
+        "actual_sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+        "actual_byte_length": 492,
+        "register_sha256": "481e7994778dc544bb17fbf5f009f4d59404d6204b0ae80996fa2b372ccafd85",
+        "register_byte_length": 492,
+        "hash_match": true,
+        "byte_length_match": true,
+        "content_re_researched": false
+      },
+      {
+        "source_id": "us-treasury-par-yield-20261203",
+        "local_path": "sources/treasury-2026-daily-yield-curve.csv",
+        "actual_sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+        "actual_byte_length": 19307,
+        "register_sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+        "register_byte_length": 19307,
+        "hash_match": true,
+        "byte_length_match": true,
+        "content_re_researched": false
+      }
+    ],
+    "verification_scope": "Hashes and byte lengths only; no source content was re-researched."
+  }
+}

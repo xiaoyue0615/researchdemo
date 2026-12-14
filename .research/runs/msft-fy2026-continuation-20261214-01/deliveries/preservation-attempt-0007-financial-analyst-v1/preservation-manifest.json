@@ -1,0 +1,379 @@
+{
+  "artifact_byte_length": 125248,
+  "artifact_sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+  "attempt_id": "attempt-0007-financial-analyst",
+  "calculation_verification": {
+    "all_exact_record_matches": true,
+    "all_recorded_runtime_evidence_matches": true,
+    "calculation_count": 36,
+    "calculations": [
+      {
+        "calculation_id": "FIN-CALC-001",
+        "exact_record_match": true,
+        "formula_id": "growth",
+        "formula_version": "v1",
+        "result": "0.1493215623240671991906071262",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-002",
+        "exact_record_match": true,
+        "formula_id": "growth",
+        "formula_version": "v1",
+        "result": "0.1778868679984665843165651489",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-013",
+        "exact_record_match": true,
+        "formula_id": "growth",
+        "formula_version": "v1",
+        "result": "0.1880447517155253434269308511",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-004",
+        "exact_record_match": true,
+        "formula_id": "gross_margin",
+        "formula_version": "v1",
+        "result": "0.6976444382797137751813382724",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-005",
+        "exact_record_match": true,
+        "formula_id": "gross_margin",
+        "formula_version": "v1",
+        "result": "0.688237423861651829450100098",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-006",
+        "exact_record_match": true,
+        "formula_id": "gross_margin",
+        "formula_version": "v1",
+        "result": "0.6794409337058031153661866146",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-014",
+        "exact_record_match": true,
+        "formula_id": "gross_margin",
+        "formula_version": "v1",
+        "result": "0.6904587179586213999716761294",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-015",
+        "exact_record_match": true,
+        "formula_id": "gross_margin",
+        "formula_version": "v1",
+        "result": "0.6779332242438691359897701536",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-007",
+        "exact_record_match": true,
+        "formula_id": "operating_margin",
+        "formula_version": "v1",
+        "result": "0.4464429957327371676144940071",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-008",
+        "exact_record_match": true,
+        "formula_id": "operating_margin",
+        "formula_version": "v1",
+        "result": "0.4562195624085984864619272763",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-009",
+        "exact_record_match": true,
+        "formula_id": "operating_margin",
+        "formula_version": "v1",
+        "result": "0.4678081840892722073053498835",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-016",
+        "exact_record_match": true,
+        "formula_id": "operating_margin",
+        "formula_version": "v1",
+        "result": "0.4887283869555701466404027139",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-017",
+        "exact_record_match": true,
+        "formula_id": "operating_margin",
+        "formula_version": "v1",
+        "result": "0.4975671604590426857681596029",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-010",
+        "exact_record_match": true,
+        "formula_id": "net_margin",
+        "formula_version": "v1",
+        "result": "0.359559729440849862517440295",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-011",
+        "exact_record_match": true,
+        "formula_id": "net_margin",
+        "formula_version": "v1",
+        "result": "0.3614601524896707415768624611",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-012",
+        "exact_record_match": true,
+        "formula_id": "net_margin",
+        "formula_version": "v1",
+        "result": "0.403053890591521792194407529",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-018",
+        "exact_record_match": true,
+        "formula_id": "net_margin",
+        "formula_version": "v1",
+        "result": "0.3572283805183268317175852613",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-019",
+        "exact_record_match": true,
+        "formula_id": "net_margin",
+        "formula_version": "v1",
+        "result": "0.3969375480878639777197412196",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-020",
+        "exact_record_match": true,
+        "formula_id": "free_cash_flow",
+        "formula_version": "v1",
+        "result": "74071",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-021",
+        "exact_record_match": true,
+        "formula_id": "free_cash_flow",
+        "formula_version": "v1",
+        "result": "71611",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-022",
+        "exact_record_match": true,
+        "formula_id": "free_cash_flow",
+        "formula_version": "v1",
+        "result": "66987",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-023",
+        "exact_record_match": true,
+        "formula_id": "free_cash_flow",
+        "formula_version": "v1",
+        "result": "25663",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-024",
+        "exact_record_match": true,
+        "formula_id": "free_cash_flow",
+        "formula_version": "v1",
+        "result": "18633",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-025",
+        "exact_record_match": true,
+        "formula_id": "cash_flow_conversion",
+        "formula_version": "v1",
+        "result": "1.345057638195516020695289099",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-026",
+        "exact_record_match": true,
+        "formula_id": "cash_flow_conversion",
+        "formula_version": "v1",
+        "result": "1.337123890329169612695419907",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-027",
+        "exact_record_match": true,
+        "formula_id": "cash_flow_conversion",
+        "formula_version": "v1",
+        "result": "1.367748543914347023155313311",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-028",
+        "exact_record_match": true,
+        "formula_id": "cash_flow_conversion",
+        "formula_version": "v1",
+        "result": "1.623851227159692939777273219",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-029",
+        "exact_record_match": true,
+        "formula_id": "cash_flow_conversion",
+        "formula_version": "v1",
+        "result": "1.583444811488165115072756559",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-030",
+        "exact_record_match": true,
+        "formula_id": "current_ratio",
+        "formula_version": "v1",
+        "result": "1.274954903181520680682598215",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-031",
+        "exact_record_match": true,
+        "formula_id": "current_ratio",
+        "formula_version": "v1",
+        "result": "1.353446444504241668909062584",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-032",
+        "exact_record_match": true,
+        "formula_id": "current_ratio",
+        "formula_version": "v1",
+        "result": "1.230327261957648452539612024",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-033",
+        "exact_record_match": true,
+        "formula_id": "current_ratio",
+        "formula_version": "v1",
+        "result": "1.224843388081701410823331228",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-034",
+        "exact_record_match": true,
+        "formula_id": "return_on_average_capital",
+        "formula_version": "v1",
+        "result": "0.3328082411153743079567812065",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-035",
+        "exact_record_match": true,
+        "formula_id": "return_on_average_capital",
+        "formula_version": "v1",
+        "result": "0.3403862745048137977721392706",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-036",
+        "exact_record_match": true,
+        "formula_id": "growth",
+        "formula_version": "v1",
+        "result": "0.4816386704789135096497498213",
+        "status": "calculated"
+      },
+      {
+        "calculation_id": "FIN-CALC-037",
+        "exact_record_match": true,
+        "formula_id": "growth",
+        "formula_version": "v1",
+        "result": "0.1812668245062108779554373561",
+        "status": "calculated"
+      }
+    ],
+    "distinct_formula_count": 8,
+    "operation": "calculate",
+    "runtime": "C:/Users/Lenovo/.kimi-code/plugins/managed/zxy/runtime/calculations.py",
+    "runtime_sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e",
+    "source_figure_count": 74
+  },
+  "created_at": "2026-12-14T09:23:38.263381+00:00",
+  "dependency_sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+  "evidence_label": "deterministic",
+  "file_count": 9,
+  "files": [
+    {
+      "byte_identical": true,
+      "byte_length": 714,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\request-0007-financial-analyst.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\request-0007-financial-analyst.json",
+      "sha256": "b0031254a27925bcc9a12173e014ee8716ee6de28d10568c8517cf2b23eacb6d"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 6493,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\worker-report-attempt-0007-financial-analyst.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\worker-report-current.json",
+      "sha256": "1d6f77843e0060c75b4b3c0873e58a343c1262e7801e9dcc44ad7fb95de8cda9"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 6748,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\quarantine\\rejected-report-649efc9a3a0b072d-17a177021b8e4930b5857d9e2350aeab.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\worker-report-initial-malformed.json",
+      "sha256": "649efc9a3a0b072dfc15efeb1e5bb8177ae4ce19dd20355da11d2b451e045e3c"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 6493,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\quarantine\\rejected-report-1d6f77843e0060c7-0b98f6896b174761ab0e7b384714af6d.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\worker-report-corrected-rejected-1.json",
+      "sha256": "1d6f77843e0060c75b4b3c0873e58a343c1262e7801e9dcc44ad7fb95de8cda9"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 6493,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\quarantine\\rejected-report-1d6f77843e0060c7-5c95368fa1d64e5282279c406712d0d3.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\worker-report-corrected-rejected-2.json",
+      "sha256": "1d6f77843e0060c75b4b3c0873e58a343c1262e7801e9dcc44ad7fb95de8cda9"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 125248,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\quarantine\\unreferenced-artifact-57f3a30adf36af5c-6de4548bcbeb4b8c886736ec372dea62.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\artifact-unreferenced-original.json",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 125248,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\quarantine\\unreferenced-artifact-57f3a30adf36af5c-2a84fcd99d2a4ee6975312a6780ae231.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\artifact-unreferenced-recovery.json",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 125248,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\quarantine\\rejected-artifact-57f3a30adf36af5c-8803b0af5ab1406b8fe9dc6a22d81cec.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\artifact-rejected.json",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    {
+      "byte_identical": true,
+      "byte_length": 87498,
+      "original_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\attempts\\attempt-0001-data-researcher\\artifact.json",
+      "preserved_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\runs\\msft-fy2026-continuation-20261214-01\\deliveries\\preservation-attempt-0007-financial-analyst-v1\\data-researcher-dependency.json",
+      "sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf"
+    }
+  ],
+  "preservation_mode": "copy-only; original files retained without modification or deletion",
+  "request_id": "request-0007-financial-analyst",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "schema_version": "zxy.preservation-record/v1",
+  "task_id": "financial-analyst"
+}

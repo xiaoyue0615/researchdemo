@@ -1,0 +1,1669 @@
+{
+  "schema_version": "zxy.worker-artifact/v1",
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "task_id": "business-analyst",
+  "request_id": "request-0003-business-analyst",
+  "attempt_id": "attempt-0003-business-analyst",
+  "role": "business-analyst",
+  "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "state_revision": 2,
+  "round": 0,
+  "dependencies": [
+    "attempt-0001-data-researcher-artifact"
+  ],
+  "frozen_candidate_sha256": null,
+  "output_path": "attempts/attempt-0003-business-analyst/artifact.json",
+  "request_context_schema_version": "zxy.work-request/v1",
+  "dispatch_scope": "full",
+  "effective_deadline": null,
+  "dispatch_timestamp": "2026-12-14T05:40:26.480375+00:00",
+  "parent_correlation": {
+    "value": "research-lead-msft-fy2026-continuation-20261214-01",
+    "type": "controller-supplied-logical-correlation",
+    "is_native_host_id": false
+  },
+  "native_identity_exposed_by_host": null,
+  "is_synthetic": false,
+  "status": "completed",
+  "retrieval_cutoff": "2026-12-14T03:05:08Z",
+  "research_boundary": "Only the committed Data dependency was used. No raw-source re-collection, web research, post-cutoff information, external market-share evidence, guidance, or new source material was added.",
+  "dependency_provenance": {
+    "dependency_id": "attempt-0001-data-researcher-artifact",
+    "artifact_path": "C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0001-data-researcher/artifact.json",
+    "sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+    "byte_length": 87498,
+    "sha256_verified": true,
+    "access": "read-only",
+    "new_source_research_performed": false,
+    "web_research_performed": false,
+    "raw_sources_or_manifest_modified": false,
+    "previous_deliverables_modified": false,
+    "controller_mutations_invoked": false
+  },
+  "period_scope": {
+    "annual_periods": {
+      "FY2024": "2023-07-01 to 2024-06-30",
+      "FY2025": "2024-07-01 to 2025-06-30",
+      "FY2026": "2025-07-01 to 2026-06-30"
+    },
+    "latest_quarter": "Q1 FY2027, 2026-07-01 to 2026-09-30, unaudited",
+    "latest_quarter_comparative": "Q1 FY2026, 2025-07-01 to 2025-09-30, unaudited and recast for segment presentation",
+    "annual_value_order": [
+      "FY2024",
+      "FY2025",
+      "FY2026"
+    ],
+    "q1_value_order": [
+      "Q1 FY2027",
+      "Q1 FY2026"
+    ],
+    "annual_segment_basis": "Former three-segment presentation only",
+    "quarter_segment_basis": "Recast two-segment presentation only; no annual/recast splicing"
+  },
+  "calculations": [],
+  "calculation_note": "No calculations were performed. All percentages identified as growth or margin percentages are issuer-reported. Comparisons are qualitative or direct presentations of source values; no ratios, CAGR, AI ROI, annual Azure dollars, forecasts, or valuation measures were derived.",
+  "claims": [
+    {
+      "claim_id": "BM-01",
+      "category": "business_model",
+      "evidence_type": "issuer_statement",
+      "claim": "Microsoft generates revenue from cloud-based solutions, content and other services; software licensing and support; online advertising; and devices. Major expenses include employee compensation, cloud/datacenter operations, product design/manufacturing/marketing/sales, and income taxes.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 7, Overview, paragraphs beginning 'Microsoft is a technology company' and 'We generate revenue'"
+      }
+    },
+    {
+      "claim_id": "BM-02",
+      "category": "segments",
+      "evidence_type": "issuer_statement",
+      "claim": "FY2026 reports three segments: Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. Beginning FY2027, Microsoft changed to Agents and Infra and Devices and Consumer, recasting prior-period segment information. The two presentations must not be mixed.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Note 1—Accounting Policies, Recast of Certain Prior Period Information; Note 16 opening and segment descriptions; FY2026 10-K Note 18 opening"
+      }
+    },
+    {
+      "claim_id": "BA-F-01",
+      "category": "business_model_revenue_and_costs",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Annual revenue mix and consolidated cost/income figures show service and other revenue increasing while product revenue was comparatively flat; cloud/datacenter operations and employee compensation are among the issuer-identified major expense drivers.",
+      "period_order": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "unit": "USD millions",
+      "accounting_basis": "GAAP; audited consolidated statements",
+      "values": {
+        "Product revenue": [
+          64773,
+          63946,
+          64696
+        ],
+        "Service and other revenue": [
+          180349,
+          217778,
+          267143
+        ],
+        "Total revenue": [
+          245122,
+          281724,
+          331839
+        ],
+        "Total cost of revenue": [
+          74114,
+          87831,
+          106374
+        ],
+        "Gross margin": [
+          171008,
+          193893,
+          225465
+        ],
+        "Research and development": [
+          29510,
+          32488,
+          35562
+        ],
+        "Sales and marketing": [
+          24456,
+          25654,
+          26710
+        ],
+        "General and administrative": [
+          7609,
+          7223,
+          7956
+        ],
+        "Operating income": [
+          109433,
+          128528,
+          155237
+        ]
+      },
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 8, Income Statements, 'Year Ended June 30,' columns 2026, 2025, 2024; values reordered here as FY2024, FY2025, FY2026; major expense descriptions in Part II, Item 7, Overview, paragraph beginning 'We generate revenue'"
+      }
+    },
+    {
+      "claim_id": "BA-F-02",
+      "category": "annual_segment_performance",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "FY2024-FY2026 performance under the former three-segment presentation was as follows; these figures are not recast into the FY2027 structure.",
+      "period_order": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "unit": "USD millions",
+      "accounting_basis": "GAAP segment presentation; operating income is the CODM profitability measure; allocations are issuer-defined",
+      "segments": {
+        "Productivity and Business Processes": {
+          "Revenue": [
+            106820,
+            120810,
+            139996
+          ],
+          "Cost of revenue": [
+            19611,
+            22422,
+            25017
+          ],
+          "Operating expenses": [
+            27548,
+            28615,
+            31100
+          ],
+          "Operating income": [
+            59661,
+            69773,
+            83879
+          ]
+        },
+        "Intelligent Cloud": {
+          "Revenue": [
+            87464,
+            106265,
+            137791
+          ],
+          "Cost of revenue": [
+            29611,
+            40171,
+            57876
+          ],
+          "Operating expenses": [
+            20040,
+            21505,
+            22943
+          ],
+          "Operating income": [
+            37813,
+            44589,
+            56972
+          ]
+        },
+        "More Personal Computing": {
+          "Revenue": [
+            50838,
+            54649,
+            54052
+          ],
+          "Cost of revenue": [
+            24892,
+            25238,
+            23481
+          ],
+          "Operating expenses": [
+            13987,
+            15245,
+            16185
+          ],
+          "Operating income": [
+            11959,
+            14166,
+            14386
+          ]
+        }
+      },
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 8, Note 18—Segment Information and Geographic Data, segment revenue/cost/operating-expense/operating-income table, Year Ended June 30, columns 2026, 2025, 2024"
+      }
+    },
+    {
+      "claim_id": "BA-F-03",
+      "category": "q1_recast_segment_performance",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Q1 FY2027 and its recast Q1 FY2026 comparative under the new two-segment presentation were as follows; these are quarterly values and are not a continuation of the annual three-segment series.",
+      "period_order": [
+        "Q1 FY2027",
+        "Q1 FY2026 recast comparative"
+      ],
+      "unit": "USD millions",
+      "accounting_basis": "GAAP segment presentation; unaudited; prior-period segment information recast",
+      "segments": {
+        "Agents and Infra": {
+          "Revenue": [
+            76795,
+            61672
+          ],
+          "Cost of revenue": [
+            23887,
+            17701
+          ],
+          "Operating expenses": [
+            12350,
+            11253
+          ],
+          "Operating income": [
+            40558,
+            32718
+          ],
+          "issuer_reported_revenue_growth_percent": 25
+        },
+        "Devices and Consumer": {
+          "Revenue": [
+            15484,
+            16001
+          ],
+          "Cost of revenue": [
+            5833,
+            6342
+          ],
+          "Operating expenses": [
+            4294,
+            4416
+          ],
+          "Operating income": [
+            5357,
+            5243
+          ],
+          "issuer_reported_revenue_growth_percent": -3
+        }
+      },
+      "citations": [
+        {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 16—Segment Information and Geographic Data, segment table, Three Months Ended September 30, columns 2026 and 2025; Note 1—Accounting Policies, 'Recast of Certain Prior Period Information'"
+        },
+        {
+          "source_id": "msft-q1-fy2027-earnings-release",
+          "document_id": "0001193125-26-436122-ex99-1",
+          "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+          "locator": "Business Highlights—Agents and Infra and Devices and Consumer; segment revenue growth bullets and segment information table"
+        }
+      ]
+    },
+    {
+      "claim_id": "BA-F-04",
+      "category": "annual_product_and_service_evidence",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Annual revenue classified by significant product and service offering is a separate presentation from reportable segments.",
+      "period_order": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "unit": "USD millions",
+      "values": {
+        "Server products and cloud services": [
+          79828,
+          98435,
+          129425
+        ],
+        "Microsoft 365 Commercial products and cloud services": [
+          76969,
+          87767,
+          101997
+        ],
+        "XBOX": [
+          21503,
+          23455,
+          21790
+        ],
+        "LinkedIn": [
+          16372,
+          17812,
+          19817
+        ],
+        "Windows and Devices": [
+          17026,
+          17314,
+          17084
+        ],
+        "Search advertising": [
+          12306,
+          13878,
+          15176
+        ],
+        "Microsoft 365 Consumer products and cloud services": [
+          6648,
+          7404,
+          9175
+        ],
+        "Dynamics products and cloud services": [
+          6831,
+          7827,
+          9006
+        ],
+        "Enterprise and partner services": [
+          7594,
+          7760,
+          8260
+        ],
+        "Other": [
+          45,
+          72,
+          109
+        ],
+        "Total": [
+          245122,
+          281724,
+          331839
+        ]
+      },
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 8, Note 18—Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Year Ended June 30, columns 2026, 2025, 2024"
+      }
+    },
+    {
+      "claim_id": "BA-F-05",
+      "category": "q1_product_and_service_evidence",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Q1 FY2027 product/service classifications include a separate Azure dollar figure, but these recast quarterly categories must not be silently mapped to the annual categories or annual Azure and other cloud services metric.",
+      "period_order": [
+        "Q1 FY2027",
+        "Q1 FY2026"
+      ],
+      "unit": "USD millions",
+      "values": {
+        "Azure": [
+          33165,
+          22384
+        ],
+        "Microsoft 365 cloud": [
+          27778,
+          23694
+        ],
+        "Productivity and server licensing": [
+          8407,
+          8678
+        ],
+        "Search and advertising": [
+          6554,
+          5942
+        ],
+        "XBOX": [
+          5379,
+          5508
+        ],
+        "Industry solutions": [
+          5337,
+          4894
+        ],
+        "Windows OEM and devices": [
+          3551,
+          4551
+        ],
+        "Frontier and support services": [
+          2108,
+          2022
+        ],
+        "Total": [
+          92279,
+          77673
+        ]
+      },
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 1, Note 16—Segment Information and Geographic Data, 'Revenue, classified by significant product and service offerings,' Three Months Ended September 30, columns 2026 and 2025"
+      }
+    },
+    {
+      "claim_id": "BA-F-06",
+      "category": "azure_and_microsoft_cloud_definitions",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Microsoft Cloud and Azure are different measures, and both the Microsoft Cloud definition and the Azure disclosure boundary changed between the annual and Q1 presentations.",
+      "annual_microsoft_cloud": {
+        "period_order": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "revenue_usd_millions": [
+          137700,
+          168900,
+          214400
+        ],
+        "precision": "Issuer disclosed $137.7bn, $168.9bn, and $214.4bn; normalized to millions without adding precision",
+        "definition": "Microsoft 365 Commercial cloud, Azure and other cloud services, commercial portion of LinkedIn, and Dynamics 365",
+        "fy2026_issuer_reported_growth_percent": 27
+      },
+      "q1_microsoft_cloud": {
+        "period_order": [
+          "Q1 FY2027",
+          "Q1 FY2026"
+        ],
+        "revenue_usd_millions": [
+          63900,
+          49100
+        ],
+        "precision": "Issuer disclosed $63.9bn and $49.1bn; normalized to millions without adding precision",
+        "definition": "Azure, Microsoft 365 commercial cloud, and Industry solutions cloud",
+        "issuer_reported_growth_percent": 30,
+        "constant_currency_growth_percent": 31,
+        "comparability": "Not directly comparable to the annual Microsoft Cloud definition"
+      },
+      "annual_azure": {
+        "period": "FY2026 versus FY2025",
+        "metric": "Azure and other cloud services revenue growth",
+        "issuer_reported_growth_percent": 41,
+        "definition": "Cloud and AI consumption-based services, GitHub cloud services, Health and Life Sciences cloud services, virtual desktop offerings, and other cloud services",
+        "annual_absolute_azure_revenue_disclosed": false
+      },
+      "q1_azure": {
+        "period": "Q1 FY2027 versus Q1 FY2026",
+        "metric": "Azure revenue",
+        "revenue_usd_millions": [
+          33165,
+          22384
+        ],
+        "issuer_reported_growth_percent": 48,
+        "constant_currency_growth_percent": 48,
+        "definition": "Azure only: consumption-based non-GPU workloads and GPU workloads including GPU IaaS and Foundry"
+      },
+      "citations": [
+        {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 8, Note 18, paragraph immediately following revenue-by-product table, 'Our Microsoft Cloud revenue ...'; Item 7 Overview for FY2026 Microsoft Cloud growth of 27%, 'Azure and other cloud services revenue increased 41%', Reportable Segments—Intelligent Cloud first revenue bullet, and Key Metrics definition"
+        },
+        {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 16, paragraph after product revenue table and Azure product-table rows; Part I, Item 2 Overview and Key Metrics Microsoft Cloud definition"
+        },
+        {
+          "source_id": "msft-q1-fy2027-earnings-release",
+          "document_id": "0001193125-26-436122-ex99-1",
+          "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+          "locator": "Business Highlights—Agents and Infra, Azure bullet and Microsoft Cloud highlight; Financial Performance Constant Currency Reconciliation, Azure revenue row"
+        }
+      ],
+      "limitations": [
+        "Annual server products and cloud services revenue is not an Azure-only figure.",
+        "No annual absolute Azure revenue is inferred from growth rates or broader categories.",
+        "Constant-currency growth is a non-GAAP framework and remains separate from reported GAAP revenue."
+      ]
+    },
+    {
+      "claim_id": "BA-F-07",
+      "category": "commercial_remaining_performance_obligation",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Commercial remaining performance obligation was $678 billion at June 30, 2026 with issuer-reported 84% year-over-year growth, and $677 billion at September 30, 2026 with issuer-reported 73% year-over-year growth.",
+      "period_order": [
+        "2026-06-30",
+        "2026-09-30"
+      ],
+      "values_usd_millions": [
+        678000,
+        677000
+      ],
+      "issuer_reported_year_over_year_growth_percent": [
+        84,
+        73
+      ],
+      "definition": "Commercial revenue allocated to remaining performance obligations, including unearned revenue and amounts to be invoiced/recognized later; listed components differ between annual and Q1 filings.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 1, Note 2—Unearned Revenue, RPO paragraph as of September 30, 2026; Item 2 Overview 73% bullet; FY2026 comparator from 10-K Note 2 RPO paragraph and Item 7 Overview 84% bullet"
+      },
+      "limitations": [
+        "RPO is not current revenue, cash flow, operating profit, or an AI-only measure.",
+        "Recognition timing and profitability are not established by the RPO balance alone.",
+        "Annual and Q1 definitions differ in listed components."
+      ]
+    },
+    {
+      "claim_id": "BA-F-08",
+      "category": "ai_infrastructure_capacity_and_margin_evidence",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Reported cash capital expenditure, finance leases, commitments, depreciation, property balances, liquidity, and cloud margins demonstrate substantial infrastructure investment and associated obligations, but none is an AI-only investment-return measure.",
+      "annual_period_order": [
+        "FY2024",
+        "FY2025",
+        "FY2026"
+      ],
+      "annual_values_usd_millions": {
+        "Net cash from operations": [
+          118548,
+          136162,
+          182935
+        ],
+        "Depreciation, amortization, and other": [
+          20958,
+          29433,
+          38534
+        ],
+        "Additions to property and equipment; cash outflows retain negative sign": [
+          -44477,
+          -64551,
+          -115948
+        ],
+        "Finance lease right-of-use assets obtained in exchange for lease obligations; noncash and excluded from cash capex": [
+          11633,
+          20511,
+          24608
+        ]
+      },
+      "q1_period_order": [
+        "Q1 FY2027",
+        "Q1 FY2026"
+      ],
+      "q1_values_usd_millions": {
+        "Net cash from operations": [
+          58000,
+          45057
+        ],
+        "Depreciation, amortization, and other": [
+          11744,
+          8147
+        ],
+        "Additions to property and equipment; cash outflows retain negative sign": [
+          -39367,
+          -19394
+        ]
+      },
+      "property_and_equipment_net_usd_millions": {
+        "2025-06-30": 204966,
+        "2026-06-30": 313076,
+        "2026-09-30": 346844
+      },
+      "total_finance_lease_liabilities_usd_millions": {
+        "2025-06-30": 46172,
+        "2026-06-30": 66594,
+        "2026-09-30": 70973
+      },
+      "future_commitments_as_of_2026_06_30_usd_millions": {
+        "Construction commitments": 34566,
+        "Purchase commitments": 194060,
+        "Operating and finance leases including imputed interest": 443506
+      },
+      "cash_cash_equivalents_and_short_term_investments_usd_millions": {
+        "2025-06-30": 94565,
+        "2026-06-30": 76843,
+        "2026-09-30": 64509
+      },
+      "microsoft_cloud_gross_margin_percent": {
+        "FY2026": 66,
+        "Q1 FY2027": 66,
+        "definition_warning": "Microsoft Cloud definitions changed in Q1 FY2027"
+      },
+      "citations": [
+        {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 8, Cash Flows Statements, named rows for FY2024-FY2026; Balance Sheets, June 30, 2026 and 2025; Note 11—Leases, supplemental cash-flow table Finance leases row; Part II, Item 7, Liquidity and Capital Resources future commitments table, Construction commitments, Purchase commitments, and Operating and finance leases rows; consolidated gross-margin bullets"
+        },
+        {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Cash Flows Statements and Balance Sheets, September 30, 2026 and comparative columns; Note 10—Leases, Finance Leases—Total finance lease liabilities; Part I, Item 2 consolidated gross-margin bullet, 'Microsoft Cloud gross margin percentage decreased to 66%'; FY2025 finance-lease comparator from 10-K Note 11 corresponding row"
+        }
+      ],
+      "limitations": [
+        "Cash capex is total-company capex, not AI-only capex.",
+        "Finance-lease asset additions are noncash and are not included in the cash-flow capex line.",
+        "Commitments are not all current-period cash outflows and should not be added to capex as though they were.",
+        "No AI-specific invested capital, utilization, operating profit, cash flow, or ROI is disclosed."
+      ]
+    },
+    {
+      "claim_id": "BA-F-09",
+      "category": "openai_commercial_and_investment_arrangements",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "OpenAI-related commercial revenue, receivables, funding, equity-method interest, and investment gains/losses are distinct measures and must not be combined as AI operating return.",
+      "openai_commercial_revenue_inclusive_of_revenue_sharing_payments_usd_millions": {
+        "FY2026": 24100,
+        "Q1 FY2027": 10000
+      },
+      "openai_balances_and_funding": {
+        "period_order": [
+          "2026-06-30",
+          "2026-09-30"
+        ],
+        "accounts_receivable_usd_millions": [
+          6000,
+          7200
+        ],
+        "funded_usd_millions": [
+          11900,
+          12000
+        ],
+        "total_funding_commitment_usd_millions": [
+          13000,
+          13000
+        ],
+        "approximate_as_converted_equity_method_interest_percent": [
+          25,
+          24
+        ]
+      },
+      "q1_openai_investment_impact": {
+        "period_order": [
+          "Q1 FY2027",
+          "Q1 FY2026"
+        ],
+        "GAAP_net_income_usd_millions": [
+          36629,
+          27747
+        ],
+        "OpenAI_net_income_impact_usd_millions": [
+          207,
+          -3086
+        ],
+        "adjusted_net_income_non_gaap_usd_millions": [
+          36422,
+          30833
+        ],
+        "GAAP_diluted_EPS_usd_per_share": [
+          4.92,
+          3.72
+        ],
+        "OpenAI_EPS_impact_usd_per_share": [
+          0.03,
+          -0.41
+        ],
+        "adjusted_diluted_EPS_non_gaap_usd_per_share": [
+          4.89,
+          4.13
+        ],
+        "sign_note": "Impact fields are signed by effect on reported net income/EPS: Q1 FY2027 gains increased them; Q1 FY2026 losses decreased them. The reconciliation subtracts the current gain and adds back the prior loss."
+      },
+      "annual_openai_non_gaap_context": {
+        "period_order": [
+          "FY2024",
+          "FY2025",
+          "FY2026"
+        ],
+        "net_gains_losses_from_investments_in_OpenAI_usd_millions": [
+          1482,
+          4763,
+          -6530
+        ],
+        "net_OpenAI_adjustment_after_tax_usd_millions": [
+          1126,
+          3620,
+          -4963
+        ],
+        "adjusted_net_income_non_gaap_usd_millions": [
+          89262,
+          105452,
+          128786
+        ],
+        "adjusted_diluted_EPS_non_gaap_usd_per_share": [
+          11.95,
+          14.13,
+          17.28
+        ]
+      },
+      "citations": [
+        {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Note 1—Accounting Policies, Related Parties, OpenAI paragraph; Item 2 Industry Trends and Opportunities OpenAI paragraph; FY2026 comparator from 10-K Note 1 Related Parties OpenAI paragraph"
+        },
+        {
+          "source_id": "msft-q1-fy2027-earnings-release",
+          "document_id": "0001193125-26-436122-ex99-1",
+          "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+          "locator": "Opening GAAP-to-non-GAAP reconciliation table, Three Months Ended September 30, 2026 and 2025; net income and diluted EPS rows; Non-GAAP Definition—Impact from investments in OpenAI"
+        },
+        {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 7, Non-GAAP Financial Measures reconciliation, columns 2026, 2025, 2024; OpenAI and adjusted net income/EPS rows; Note 1 Related Parties OpenAI paragraph"
+        }
+      ],
+      "limitations": [
+        "OpenAI commercial revenue includes revenue-sharing payments and is not total Microsoft AI revenue.",
+        "Investment gains/losses are not commercial revenue or cloud operating income.",
+        "Issuer non-GAAP measures are not substitutes for or superior to GAAP."
+      ]
+    },
+    {
+      "claim_id": "BA-F-10",
+      "category": "issuer_reported_growth_highlights",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Issuer-reported annual and Q1 growth indicators identify cloud, productivity, and advertising drivers alongside Xbox and Windows/devices weakness.",
+      "fy2026_versus_fy2025_percent": {
+        "Microsoft Cloud revenue": 27,
+        "Microsoft 365 Commercial cloud revenue": 17,
+        "Microsoft 365 Consumer cloud revenue": 28,
+        "LinkedIn revenue": 11,
+        "Dynamics 365 revenue": 18,
+        "Azure and other cloud services revenue": 41,
+        "XBOX content and services revenue": -5,
+        "Search advertising revenue excluding TAC": 12
+      },
+      "fy2026_qualitative": "Windows OEM and Devices revenue decreased slightly",
+      "q1_fy2027_versus_q1_fy2026_percent": {
+        "Revenue": 19,
+        "Operating income": 21,
+        "GAAP net income": 32,
+        "GAAP diluted EPS": 32,
+        "Agents and Infra revenue": 25,
+        "Devices and Consumer revenue": -3,
+        "Microsoft Cloud revenue": 30,
+        "Azure revenue": 48,
+        "Microsoft 365 commercial cloud revenue reported": 17,
+        "Microsoft 365 commercial cloud revenue adjusted for prior-year in-period recognition": 18,
+        "Microsoft 365 consumer cloud revenue": 17,
+        "Industry solutions cloud revenue": 10,
+        "Search and advertising revenue excluding TAC": 12,
+        "XBOX content and services revenue": -2,
+        "Windows OEM and devices revenue": -22
+      },
+      "citations": [
+        {
+          "source_id": "msft-fy2026-10k-sec-html",
+          "document_id": "0001193125-26-323660-msft-20260630",
+          "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+          "locator": "Part II, Item 7, Overview, fiscal-year-2026 highlights bullets"
+        },
+        {
+          "source_id": "msft-q1-fy2027-earnings-release",
+          "document_id": "0001193125-26-436122-ex99-1",
+          "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+          "locator": "Opening results bullets; Business Highlights—Agents and Infra and Devices and Consumer; segment and constant-currency reconciliation tables"
+        }
+      ],
+      "limitations": [
+        "Percentages are issuer-reported, not analyst calculations.",
+        "The 18% Microsoft 365 commercial-cloud figure is adjusted for prior-year in-period recognition and is not interchangeable with the 17% reported figure.",
+        "Search advertising growth excluding TAC is not total Search advertising revenue growth."
+      ]
+    },
+    {
+      "claim_id": "BA-F-11",
+      "category": "capital_allocation",
+      "evidence_type": "reported_issuer_fact",
+      "claim": "Microsoft's Q1 FY2027 cash-flow statement reports $6,757 million of common-stock cash dividends paid and $4,379 million of common stock repurchased, while the earnings release separately states that Microsoft returned $10.2 billion through dividends and share repurchases.",
+      "period": "Q1 FY2027",
+      "unit": "USD millions except issuer aggregate stated in billions",
+      "cash_flow_values": {
+        "Common stock cash dividends paid": -6757,
+        "Common stock repurchased": -4379
+      },
+      "issuer_release_aggregate": "Returned $10.2 billion through dividends and share repurchases",
+      "citations": [
+        {
+          "source_id": "msft-q1-fy2027-10q-sec-html",
+          "document_id": "0001193125-26-436133-msft-20260930",
+          "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+          "locator": "Part I, Item 1, Cash Flows Statements, Three Months Ended September 30, 2026, Common stock repurchased and Common stock cash dividends paid rows"
+        },
+        {
+          "source_id": "msft-q1-fy2027-earnings-release",
+          "document_id": "0001193125-26-436122-ex99-1",
+          "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+          "locator": "Business Highlights—Devices and Consumer, final paragraph, 'Microsoft returned $10.2 billion'"
+        }
+      ],
+      "limitations": [
+        "The release aggregate and cash-flow lines have timing and definition differences and are not silently reconciled."
+      ]
+    },
+    {
+      "claim_id": "COMP-01",
+      "category": "competitive_position",
+      "evidence_type": "issuer_statement",
+      "claim": "Microsoft identifies hybrid-cloud deployment, global scale, and a broad identity/security portfolio as Azure competitive advantages. It acknowledges competition from cloud providers, hyperscalers, emerging AI competitors, open-source offerings, and current or potential partners.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1, Operating Segments—Intelligent Cloud, Azure and Competition paragraphs"
+      }
+    },
+    {
+      "claim_id": "GROW-01",
+      "category": "growth_driver",
+      "evidence_type": "issuer_statement",
+      "claim": "FY2026 revenue growth was driven by Microsoft Cloud; Intelligent Cloud growth was driven by Azure, Productivity and Business Processes by Microsoft 365 Commercial cloud, while More Personal Computing declined due to XBOX, partly offset by Search advertising.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 7, Fiscal Year 2026 Compared with Fiscal Year 2025, consolidated revenue paragraph and Reportable Segments discussion"
+      }
+    },
+    {
+      "claim_id": "AI-01",
+      "category": "ai_commercialization",
+      "evidence_type": "issuer_statement",
+      "claim": "Q1 FY2027 Microsoft 365 commercial-cloud growth reflected higher revenue per user from premium-seat upsell including Microsoft 365 Copilot, E5 and E7, and usage-based services primarily GitHub Copilot; commercial seats grew 5%. Consumer cloud growth reflected revenue per user and 7% subscriber growth.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 2, Reportable Segments—Agents and Infra, Microsoft 365 cloud bullet"
+      }
+    },
+    {
+      "claim_id": "AI-02",
+      "category": "ai_infrastructure_and_returns",
+      "evidence_type": "issuer_statement",
+      "claim": "AI infrastructure investment is affecting costs and mix: FY2026 Microsoft Cloud gross margin fell to 66% due to AI infrastructure investment and AI product usage, partly offset by efficiency gains. Q1 FY2027 Microsoft Cloud gross margin was also 66%, with Azure mix offsetting product-level margin improvements. These facts do not establish an AI-specific ROI.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part II, Item 7, consolidated gross-margin bullets and Intelligent Cloud gross-margin bullet; Q1 FY2027 corroboration in 10-Q Item 2 consolidated gross-margin bullet"
+      }
+    },
+    {
+      "claim_id": "AI-03",
+      "category": "ai_partnership",
+      "evidence_type": "issuer_statement",
+      "claim": "Microsoft has a long-term OpenAI partnership, rights to OpenAI intellectual property for product integration, and continuing revenue-sharing payments. Its equity-method interest was approximately 25% at June 30, 2026 and 24% at September 30, 2026; related commercial revenue and funding are separately quantified in normalized_figures.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-10q-sec-html",
+        "document_id": "0001193125-26-436133-msft-20260930",
+        "sha256": "39506c02ac59a302bc93bc018b35fc222ac9b078b2fe92e3201c78f700023179",
+        "locator": "Part I, Item 1, Note 1—Related Parties OpenAI paragraph; Item 2 Industry Trends and Opportunities OpenAI paragraph; FY2026 10-K corresponding Note 1 paragraph"
+      }
+    },
+    {
+      "claim_id": "CAP-01",
+      "category": "capital_allocation",
+      "evidence_type": "issuer_statement",
+      "claim": "The release states Microsoft returned $10.2 billion through dividends and share repurchases in Q1 FY2027. This issuer aggregate should be distinguished from the cash-flow statement's $6,757 million dividends paid and $4,379 million total stock repurchases, whose timing and definitions differ.",
+      "citation": {
+        "source_id": "msft-q1-fy2027-earnings-release",
+        "document_id": "0001193125-26-436122-ex99-1",
+        "sha256": "ab944ccef9c3f4345988a2d7da921bd1bc3d385d03bc7f22352d4e108c7aaeb0",
+        "locator": "Business Highlights—Devices and Consumer, final paragraph, 'Microsoft returned $10.2 billion'; cash-flow comparison in 10-Q Part I, Item 1, Cash Flows Statements"
+      }
+    },
+    {
+      "claim_id": "RISK-01",
+      "category": "AI_investment_return",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Cloud/AI investments are large, accelerated, and precede fully developed revenue streams. Returns depend on demand, utilization, pricing, monetization, adoption, financing, and customers continuing to run AI workloads on Azure; expected returns may not materialize.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Strategic and Competitive Risks, paragraph beginning 'Our cloud and AI strategy requires substantial investments' and following demand/cost/partner paragraphs"
+      }
+    },
+    {
+      "claim_id": "RISK-02",
+      "category": "capacity_supply_execution",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Capacity overestimation can cause underutilization and impairment; insufficient capacity can limit customer service. Land, permits, affordable power, networking, GPUs, components, skilled labor, and third-party facilities are operational constraints.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, AI demand paragraph beginning 'Demand for cloud-based and AI products'; Operational Risks paragraphs beginning 'We may be unable to develop and expand adequate infrastructure,' 'The availability, reliability, and cost of electrical power,' and 'We may experience supply problems'"
+      }
+    },
+    {
+      "claim_id": "RISK-03",
+      "category": "competition",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Microsoft faces intense competition, low barriers in some businesses, platform-ecosystem competition, rapid technological change, and pressure on volumes, prices, R&D, marketing, and sales costs.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Strategic and Competitive Risks—Competition in the technology sector, Competition among platform-based ecosystems, and Business model competition"
+      }
+    },
+    {
+      "claim_id": "RISK-04",
+      "category": "cybersecurity_privacy",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Cyberattacks, vulnerabilities, personal-data misuse, AI-expanded attack surfaces, third-party weaknesses, and cloud outages can reduce revenue, increase costs, create liability, and harm reputation. Microsoft discloses a prior nation-state intrusion involving email accounts, source-code repositories, and internal systems.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Cybersecurity, Data Privacy, and Platform Abuse Risks—Security of our information technology, including the January 19, 2024 Form 8-K incident discussion; Disclosure and misuse of personal data"
+      }
+    },
+    {
+      "claim_id": "RISK-05",
+      "category": "AI_legal_reputational",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "AI model flaws, biased or insufficient data, harmful outputs, autonomous-agent actions, misuse, intellectual-property claims, privacy concerns, and divergent regulation can cause liability, regulatory action, reputational harm, or weak adoption.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, 'Issues in the development, deployment, and use of AI may result in reputational or competitive harm or liability'; Intellectual Property Risks—Third parties may claim that we infringe"
+      }
+    },
+    {
+      "claim_id": "RISK-06",
+      "category": "regulatory_litigation",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Evolving global privacy, cybersecurity, data, advertising, online-safety, and other regulation can require product/business-model changes and increase costs; noncompliance may bring penalties or orders. Claims and lawsuits can produce damages or injunctions.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Legal, Regulatory, and Litigation Risks, paragraphs beginning 'We are subject to a variety of new, existing, and evolving legal and regulatory requirements' and 'We have claims and lawsuits against us'"
+      }
+    },
+    {
+      "claim_id": "RISK-07",
+      "category": "tax",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "The IRS is seeking an additional $28.9 billion plus penalties and interest in Notices of Proposed Adjustment for 2004-2013, principally transfer pricing. Final resolution may differ from recorded amounts and adversely affect results.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, Legal, Regulatory, and Litigation Risks—We may have additional tax liabilities, IRS NOPA paragraph"
+      }
+    },
+    {
+      "claim_id": "RISK-08",
+      "category": "macro_geopolitical_financial",
+      "evidence_type": "issuer_risk_statement",
+      "claim": "Macroeconomic weakness, interest rates, FX, trade restrictions, tariffs, sanctions, geopolitical conflict, and investment-portfolio market/credit/liquidity risks may affect customer spending, costs, operations, collections, and impairment.",
+      "citation": {
+        "source_id": "msft-fy2026-10k-sec-html",
+        "document_id": "0001193125-26-323660-msft-20260630",
+        "sha256": "e92b2a4cba1656421528207b4fcffd9c90e6db2508eed9249b18ea68ebf9b8a9",
+        "locator": "Part I, Item 1A, General Risks—Adverse economic or market conditions; Catastrophic events or geopolitical conditions; Our global business exposes us to operational and economic risks"
+      }
+    }
+  ],
+  "analysis": {
+    "executive_conclusion_and_evidence_scope": {
+      "reported_claim_ids": [
+        "BM-01",
+        "BA-F-01",
+        "BA-F-02",
+        "BA-F-03",
+        "BA-F-06",
+        "COMP-01",
+        "RISK-01"
+      ],
+      "analyst_judgments": [
+        {
+          "judgment_id": "BA-J-01",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Microsoft's center of gravity is cloud and services: annual growth was led by Microsoft Cloud and Intelligent Cloud, and the recast Q1 presentation places most revenue and operating income in Agents and Infra. The portfolio is diversified, but the investment debate is increasingly about whether AI/cloud monetization can absorb infrastructure cost, financing, and execution demands.",
+          "supporting_claim_ids": [
+            "BM-01",
+            "BA-F-01",
+            "BA-F-02",
+            "BA-F-03",
+            "BA-F-06",
+            "GROW-01",
+            "AI-02",
+            "RISK-01"
+          ],
+          "limitations": [
+            "This is a qualitative business judgment, not a forecast or calculated return conclusion.",
+            "Annual former-segment and Q1 recast-segment figures are separate bases and are not spliced."
+          ]
+        },
+        {
+          "judgment_id": "BA-J-02",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Hybrid deployment, global scale, identity/security breadth, product breadth, and OpenAI integration rights provide a plausible differentiation and distribution position. Only the first three are explicitly issuer-claimed Azure advantages; the broader portfolio and partnership inference is analyst judgment, not an independently established moat or market-share finding.",
+          "supporting_claim_ids": [
+            "COMP-01",
+            "BA-F-04",
+            "BA-F-05",
+            "AI-03",
+            "RISK-03"
+          ],
+          "limitations": [
+            "No independent market-share, customer-win, pricing-power, churn, or peer benchmark evidence is present.",
+            "Current or potential partners may also be competitors, and open-source and emerging AI offerings constrain the advantage assessment."
+          ]
+        }
+      ],
+      "evidence_scope": "Committed FY2026 10-K, Q1 FY2027 10-Q and earnings-release evidence as normalized in the Data artifact. Treasury C-001 is preserved, but market/valuation analysis is outside this Business artifact."
+    },
+    "business_model_and_revenue_cost_drivers": {
+      "reported_claim_ids": [
+        "BM-01",
+        "BA-F-01",
+        "BA-F-04",
+        "BA-F-05",
+        "BA-F-08",
+        "BA-F-11"
+      ],
+      "analyst_judgments": [
+        {
+          "judgment_id": "BA-J-03",
+          "evidence_type": "analyst_judgment",
+          "judgment": "The revenue model combines cloud consumption and cloud services, software licensing/support, content and advertising, and devices. The expansion of service and other revenue alongside comparatively flat product revenue supports the conclusion that cloud/services are the principal economic growth engine, while devices and licensed products remain meaningful but less growth-oriented components.",
+          "supporting_claim_ids": [
+            "BM-01",
+            "BA-F-01",
+            "BA-F-04",
+            "BA-F-06",
+            "GROW-01"
+          ],
+          "limitations": [
+            "Service and other revenue is not assumed to be entirely recurring, AI-related, or subscription revenue.",
+            "No revenue-recognition, retention, or unit-economics calculation was performed."
+          ]
+        },
+        {
+          "judgment_id": "BA-J-04",
+          "evidence_type": "analyst_judgment",
+          "judgment": "The main cost drivers are cloud/datacenter capacity and operations, employee compensation and R&D, product design/manufacturing, and sales/marketing. Rising cash capex, finance-lease additions, depreciation, and commitments make capacity utilization and monetization central to future margin performance; shareholder distributions remain an additional capital-allocation use.",
+          "supporting_claim_ids": [
+            "BM-01",
+            "BA-F-01",
+            "BA-F-08",
+            "BA-F-11",
+            "AI-02",
+            "RISK-01",
+            "RISK-02"
+          ],
+          "limitations": [
+            "Total-company capex cannot be attributed wholly to AI.",
+            "No free-cash-flow, margin-rate, return-on-capital, or capital-return reconciliation was calculated."
+          ]
+        }
+      ]
+    },
+    "fy2024_fy2026_former_three_segment_performance": {
+      "presentation_control": "Use only BA-F-02 for annual segment trends. Product/service evidence in BA-F-04 is a separate classification. Do not append Q1 Agents and Infra or Devices and Consumer values to these annual series.",
+      "reported_claim_ids": [
+        "BA-F-02",
+        "BA-F-04",
+        "BA-F-10",
+        "GROW-01",
+        "AI-02"
+      ],
+      "segment_assessments": [
+        {
+          "segment": "Productivity and Business Processes",
+          "judgment_id": "BA-J-05",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Revenue and operating income increased in each annual period, with Microsoft 365 Commercial cloud identified as the principal FY2026 driver. LinkedIn, Dynamics, Microsoft 365 Consumer, and enterprise/partner services add breadth; Copilot/E5/E7 premium-seat and GitHub usage evidence in Q1 supports a monetization mechanism, but is not retroactively assigned to the annual segment series.",
+          "supporting_claim_ids": [
+            "BA-F-02",
+            "BA-F-04",
+            "BA-F-10",
+            "GROW-01",
+            "AI-01"
+          ],
+          "limitations": [
+            "No segment margin was calculated.",
+            "Copilot, GitHub, LinkedIn, and Dynamics profit contributions are not separately disclosed in the committed evidence."
+          ]
+        },
+        {
+          "segment": "Intelligent Cloud",
+          "judgment_id": "BA-J-06",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Intelligent Cloud was the annual cloud growth engine, with revenue and operating income increasing across FY2024-FY2026 and Azure driving FY2026 growth. Cost of revenue also increased substantially, and the issuer's AI-infrastructure margin commentary shows that scale gains coexist with capacity and mix pressure.",
+          "supporting_claim_ids": [
+            "BA-F-02",
+            "BA-F-04",
+            "BA-F-06",
+            "BA-F-08",
+            "GROW-01",
+            "AI-02"
+          ],
+          "limitations": [
+            "Server products and cloud services is broader than Azure.",
+            "No annual absolute Azure revenue, AI-only cost, or segment return on invested capital is available or inferred."
+          ]
+        },
+        {
+          "segment": "More Personal Computing",
+          "judgment_id": "BA-J-07",
+          "evidence_type": "analyst_judgment",
+          "judgment": "This segment was comparatively mature and mixed: FY2026 revenue declined after FY2025 growth as Xbox weakness outweighed part of the Search advertising contribution, while operating income still increased slightly. Windows/devices was roughly flat-to-lower over the annual period, reinforcing the contrast with cloud-led operations.",
+          "supporting_claim_ids": [
+            "BA-F-02",
+            "BA-F-04",
+            "BA-F-10",
+            "GROW-01"
+          ],
+          "limitations": [
+            "Search advertising growth excluding TAC is not the same as total Search advertising growth.",
+            "No direct mapping is made from More Personal Computing to the recast Devices and Consumer segment."
+          ]
+        }
+      ]
+    },
+    "q1_fy2027_recast_two_segment_performance": {
+      "presentation_control": "Q1 FY2027 is unaudited and covers three months. Q1 FY2026 is a recast comparative. Do not annualize, and do not splice either segment to FY2024-FY2026 former segments.",
+      "reported_claim_ids": [
+        "BM-02",
+        "BA-F-03",
+        "BA-F-05",
+        "BA-F-10"
+      ],
+      "segment_assessments": [
+        {
+          "segment": "Agents and Infra",
+          "judgment_id": "BA-J-08",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Agents and Infra supplied the clear majority of Q1 revenue and operating income and issuer-reported 25% revenue growth. Azure, Microsoft 365 cloud, and Industry solutions are the important product/service evidence, while higher cost of revenue accompanies expansion.",
+          "supporting_claim_ids": [
+            "BA-F-03",
+            "BA-F-05",
+            "BA-F-06",
+            "BA-F-10",
+            "AI-01",
+            "AI-02"
+          ],
+          "limitations": [
+            "The phrase 'clear majority' is a qualitative reading of reported amounts, not a calculated share.",
+            "No annual trend is inferred from one quarter."
+          ]
+        },
+        {
+          "segment": "Devices and Consumer",
+          "judgment_id": "BA-J-09",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Devices and Consumer revenue declined 3% as reported, but operating income increased slightly; Windows OEM/devices and Xbox content/services weakness contrasted with Search and advertising growth. This indicates resilient reported profitability in the quarter despite revenue pressure, not necessarily a durable turnaround.",
+          "supporting_claim_ids": [
+            "BA-F-03",
+            "BA-F-05",
+            "BA-F-10"
+          ],
+          "limitations": [
+            "One quarter does not establish a trend or turnaround.",
+            "No segment margin or bridge was calculated."
+          ]
+        }
+      ]
+    },
+    "product_and_service_evidence": {
+      "reported_claim_ids": [
+        "BA-F-04",
+        "BA-F-05",
+        "BA-F-06",
+        "BA-F-10",
+        "AI-01"
+      ],
+      "analyst_judgments": [
+        {
+          "judgment_id": "BA-J-10",
+          "evidence_type": "analyst_judgment",
+          "judgment": "The product evidence supports multiple growth routes: Azure consumption, Microsoft 365 commercial and consumer cloud monetization, LinkedIn, Dynamics/Industry solutions, and Search advertising. Xbox and Windows/devices are offsetting weak areas. Annual and Q1 category changes are preserved rather than forcing a false like-for-like product bridge.",
+          "supporting_claim_ids": [
+            "BA-F-04",
+            "BA-F-05",
+            "BA-F-06",
+            "BA-F-10",
+            "GROW-01"
+          ],
+          "limitations": [
+            "Annual Dynamics products/cloud services and Q1 Industry solutions are not assumed to be identical categories.",
+            "Annual Microsoft 365 Commercial and Consumer categories are not assumed to map exactly to Q1 Microsoft 365 cloud without issuer reconciliation."
+          ]
+        }
+      ]
+    },
+    "competitive_position_advantages_and_limitations": {
+      "issuer_claimed_advantages": {
+        "claim_ids": [
+          "COMP-01",
+          "AI-03"
+        ],
+        "summary": "Microsoft explicitly claims hybrid-cloud deployment, global scale, and a broad identity/security portfolio as Azure advantages. It also reports long-term OpenAI partnership and IP-integration rights. These remain issuer statements, not independent competitive verification."
+      },
+      "analyst_judgments": [
+        {
+          "judgment_id": "BA-J-11",
+          "evidence_type": "analyst_judgment",
+          "judgment": "The combination of Azure, Microsoft 365, security/identity, developer usage through GitHub, business applications, and OpenAI integration rights can support cross-product distribution and customer relevance. However, the evidence does not establish switching costs, pricing power, market leadership by share, or superior economics.",
+          "supporting_claim_ids": [
+            "COMP-01",
+            "BA-F-04",
+            "BA-F-05",
+            "AI-01",
+            "AI-03"
+          ],
+          "limitations": [
+            "No independent customer, churn, share, win/loss, pricing, or peer-profitability evidence is present.",
+            "Cross-product distribution is an analyst inference, not a quantified synergy claim."
+          ]
+        },
+        {
+          "judgment_id": "BA-J-12",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Competitive limitations are material: hyperscalers and other cloud providers, emerging AI competitors, open-source offerings, platform-ecosystem rivalry, and current or potential partners can pressure pricing, volumes, and operating expenses. The OpenAI relationship therefore provides both product opportunity and partner/dependency exposure rather than an unconditional advantage.",
+          "supporting_claim_ids": [
+            "COMP-01",
+            "RISK-01",
+            "RISK-03",
+            "AI-03",
+            "BA-F-09"
+          ],
+          "limitations": [
+            "No unsupported competitor names, market shares, or claims of technological superiority are introduced.",
+            "Partner/dependency exposure is an analyst risk judgment; the evidence does not quantify its probability or loss impact."
+          ]
+        }
+      ]
+    },
+    "azure_microsoft_cloud_and_ai_commercialization": {
+      "reported_claim_ids": [
+        "BA-F-06",
+        "BA-F-07",
+        "BA-F-08",
+        "BA-F-09",
+        "AI-01",
+        "AI-02",
+        "AI-03",
+        "RISK-01"
+      ],
+      "definition_control": {
+        "annual_microsoft_cloud": "Microsoft 365 Commercial cloud + Azure and other cloud services + commercial LinkedIn + Dynamics 365",
+        "q1_microsoft_cloud": "Azure + Microsoft 365 commercial cloud + Industry solutions cloud",
+        "annual_azure_metric": "Azure and other cloud services growth only; broader than Azure and without annual absolute Azure dollars",
+        "q1_azure_metric": "Azure only, including consumption-based non-GPU and GPU workloads, GPU IaaS and Foundry; absolute Q1 dollars disclosed",
+        "prohibited_inferences": [
+          "No annual absolute Azure revenue inferred",
+          "No annual-to-Q1 Microsoft Cloud series treated as definitionally unchanged",
+          "No server-products-and-cloud-services balance treated as Azure",
+          "No AI revenue equated to Microsoft Cloud or OpenAI commercial revenue"
+        ]
+      },
+      "analyst_judgments": [
+        {
+          "judgment_id": "BA-J-13",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Reported Azure and Microsoft Cloud growth, together with substantial commercial RPO, are positive demand and future-revenue-visibility indicators. RPO is not, however, a guarantee of recognition timing, cash collection, utilization, or profit, and the annual/Q1 definition changes limit trend comparability.",
+          "supporting_claim_ids": [
+            "BA-F-06",
+            "BA-F-07",
+            "RISK-01",
+            "RISK-02"
+          ],
+          "limitations": [
+            "No RPO-to-revenue conversion, book-to-bill, or growth calculation was performed.",
+            "RPO is commercial-wide rather than AI-only."
+          ]
+        },
+        {
+          "judgment_id": "BA-J-14",
+          "evidence_type": "analyst_judgment",
+          "judgment": "AI commercialization is observable through Microsoft 365 Copilot/E5/E7 premium-seat upsell, usage-based services primarily GitHub Copilot, Azure GPU/Foundry consumption, and OpenAI commercial arrangements. This is evidence of monetization channels, not separate proof of Copilot/GitHub revenue scale, product profitability, or incremental enterprise-wide return.",
+          "supporting_claim_ids": [
+            "AI-01",
+            "BA-F-06",
+            "BA-F-09",
+            "AI-03",
+            "BA-F-10"
+          ],
+          "limitations": [
+            "Copilot and GitHub Copilot revenue, profit, paid-seat counts, and retention are not separately supplied.",
+            "OpenAI commercial revenue includes revenue-sharing payments and is not a complete AI revenue measure."
+          ]
+        },
+        {
+          "judgment_id": "BA-J-15",
+          "evidence_type": "analyst_judgment",
+          "judgment": "The OpenAI relationship has three distinct financial dimensions: commercial revenue and revenue sharing; receivables/funding and equity-method ownership; and investment gains/losses excluded from issuer non-GAAP results. Combining these dimensions would overstate or obscure operating performance.",
+          "supporting_claim_ids": [
+            "AI-03",
+            "BA-F-09"
+          ],
+          "limitations": [
+            "No valuation of the OpenAI stake, collection-risk estimate, or related-party return was calculated.",
+            "GAAP and issuer non-GAAP measures remain separate."
+          ]
+        }
+      ]
+    },
+    "ai_infrastructure_margin_and_return_evidence": {
+      "reported_claim_ids": [
+        "BA-F-07",
+        "BA-F-08",
+        "BA-F-09",
+        "AI-02",
+        "RISK-01",
+        "RISK-02"
+      ],
+      "analyst_judgments": [
+        {
+          "judgment_id": "BA-J-16",
+          "evidence_type": "analyst_judgment",
+          "judgment": "The evidence establishes investment intensity and demand signals, not AI ROI. Cash capex, noncash finance-lease additions, lease liabilities, depreciation, construction/purchase/lease commitments, and cloud-margin pressure show the cost and obligation side; Azure/cloud growth, Copilot monetization, OpenAI commercial revenue, operating cash flow, and RPO show commercial activity. The committed evidence does not supply the AI-only capital, profit, cash flow, or utilization needed to connect the two sides into a return measure.",
+          "supporting_claim_ids": [
+            "BA-F-06",
+            "BA-F-07",
+            "BA-F-08",
+            "BA-F-09",
+            "AI-01",
+            "AI-02",
+            "RISK-01",
+            "RISK-02"
+          ],
+          "limitations": [
+            "G-001 remains unresolved: no AI-only revenue, operating profit, invested capital, cash flow, utilization, or ROI.",
+            "No negative ROI is inferred; the correct conclusion is that AI-specific return is not established.",
+            "Cloud gross-margin percentages use changed definitions and are not a clean AI-return series."
+          ]
+        }
+      ]
+    },
+    "growth_drivers_and_constraints": {
+      "reported_claim_ids": [
+        "GROW-01",
+        "BA-F-04",
+        "BA-F-05",
+        "BA-F-06",
+        "BA-F-07",
+        "BA-F-10",
+        "AI-01",
+        "AI-03",
+        "RISK-01",
+        "RISK-02"
+      ],
+      "analyst_judgments": [
+        {
+          "judgment_id": "BA-J-17",
+          "evidence_type": "analyst_judgment",
+          "judgment": "Principal evidenced growth drivers are Azure consumption including GPU workloads, Microsoft 365 premium-seat and usage monetization, commercial-seat/subscriber expansion, LinkedIn, Dynamics/Industry solutions, Search advertising, OpenAI product integration, and the future-revenue pipeline represented by RPO. Capacity delivery is an enabler as well as a constraint. Xbox and Windows/devices weakness are offsets, while competition, power/GPU/supply constraints, regulation, and customer spending can limit realization.",
+          "supporting_claim_ids": [
+            "GROW-01",
+            "BA-F-06",
+            "BA-F-07",
+            "BA-F-10",
+            "AI-01",
+            "AI-03",
+            "RISK-01",
+            "RISK-02",
+            "RISK-03",
+            "RISK-06",
+            "RISK-08"
+          ],
+          "limitations": [
+            "This is an evidence-based driver assessment, not a forecast.",
+            "G-005 remains unresolved: no preserved earnings-call transcript or forward guidance source; no guidance or growth forecast is inferred."
+          ]
+        }
+      ]
+    },
+    "material_risk_assessment": [
+      {
+        "risk_id": "BA-R-01",
+        "category": "operational_capacity_supply_and_execution",
+        "reported_claim_ids": [
+          "RISK-02",
+          "BA-F-08"
+        ],
+        "analyst_assessment": "The central operational exposure is matching long-lead capacity to demand while securing land, permits, power, networking, GPUs, components, skilled labor, and third-party facilities. Both under- and over-building can impair customer service or returns.",
+        "evidence_type": "analyst_judgment_based_on_issuer_risk_and_reported_commitments",
+        "limitations": [
+          "No capacity utilization, outage probability, impairment estimate, or supply-shortage forecast is supplied."
+        ]
+      },
+      {
+        "risk_id": "BA-R-02",
+        "category": "competitive",
+        "reported_claim_ids": [
+          "COMP-01",
+          "RISK-03",
+          "AI-03"
+        ],
+        "analyst_assessment": "Cloud, AI, open-source, ecosystem, and partner competition can erode pricing and volumes while requiring continued R&D, marketing, and sales spending. Partner overlap makes exclusivity and durability of advantage uncertain.",
+        "evidence_type": "analyst_judgment_based_on_issuer_statements",
+        "limitations": [
+          "No market-share or competitor economics are available; no ranking is assigned."
+        ]
+      },
+      {
+        "risk_id": "BA-R-03",
+        "category": "financial_capacity_and_ai_return",
+        "reported_claim_ids": [
+          "RISK-01",
+          "BA-F-07",
+          "BA-F-08",
+          "BA-F-09",
+          "AI-02"
+        ],
+        "analyst_assessment": "Large capex, leases, commitments, depreciation, funding, and investment-value volatility increase execution and capital-allocation exposure before revenue streams fully develop. Liquidity and operating cash flow provide resources, but do not remove utilization, pricing, financing, collection, or return risk.",
+        "evidence_type": "analyst_judgment",
+        "limitations": [
+          "No liquidity ratio, leverage ratio, free cash flow, impairment, probability of default, or AI ROI was calculated.",
+          "OpenAI receivables and funding balances do not by themselves establish credit loss or poor returns."
+        ]
+      },
+      {
+        "risk_id": "BA-R-04",
+        "category": "cybersecurity_privacy_and_resilience",
+        "reported_claim_ids": [
+          "RISK-04"
+        ],
+        "analyst_assessment": "Security and privacy failures threaten not only remediation cost and liability but also trust in cloud and AI services; AI expands attack surfaces and third-party dependencies extend exposure.",
+        "evidence_type": "analyst_judgment_based_on_issuer_risk_statement",
+        "limitations": [
+          "No current incident status beyond the committed disclosure, loss estimate, or control-effectiveness score is inferred."
+        ]
+      },
+      {
+        "risk_id": "BA-R-05",
+        "category": "ai_legal_ethical_and_reputational",
+        "reported_claim_ids": [
+          "RISK-05",
+          "AI-03"
+        ],
+        "analyst_assessment": "Model errors, harmful outputs, autonomous-agent behavior, misuse, data issues, IP claims, and divergent AI rules can simultaneously constrain adoption and create liability or reputational damage, including for partner-integrated products.",
+        "evidence_type": "analyst_judgment_based_on_issuer_risk_statement",
+        "limitations": [
+          "No specific unreported lawsuit, infringement finding, model failure, or regulatory outcome is asserted."
+        ]
+      },
+      {
+        "risk_id": "BA-R-06",
+        "category": "regulatory_and_litigation",
+        "reported_claim_ids": [
+          "RISK-06"
+        ],
+        "analyst_assessment": "Global privacy, cybersecurity, data, advertising, and online-safety rules can alter product design and business models, increase compliance costs, and lead to penalties, orders, damages, or injunctions.",
+        "evidence_type": "analyst_judgment_based_on_issuer_risk_statement",
+        "limitations": [
+          "No jurisdiction-by-jurisdiction probability or financial exposure is estimated."
+        ]
+      },
+      {
+        "risk_id": "BA-R-07",
+        "category": "tax",
+        "reported_claim_ids": [
+          "RISK-07"
+        ],
+        "analyst_assessment": "The $28.9 billion IRS NOPA amount plus penalties and interest is a separately material contingent tax exposure, principally involving transfer pricing, with final resolution uncertain.",
+        "evidence_type": "analyst_judgment_based_on_issuer_risk_statement",
+        "limitations": [
+          "No settlement amount, timing, probability, or incremental tax liability is estimated."
+        ]
+      },
+      {
+        "risk_id": "BA-R-08",
+        "category": "macroeconomic_geopolitical_and_financial_market",
+        "reported_claim_ids": [
+          "RISK-08"
+        ],
+        "analyst_assessment": "Customer spending, FX, rates, tariffs, trade restrictions, sanctions, conflict, collections, and investment values can affect even a diversified global portfolio; geographic and product breadth does not eliminate these exposures.",
+        "evidence_type": "analyst_judgment_based_on_issuer_risk_statement",
+        "limitations": [
+          "No macro forecast, FX sensitivity, tariff quantification, or geopolitical scenario is constructed."
+        ]
+      }
+    ]
+  },
+  "conflicts": [
+    {
+      "conflict_id": "C-001",
+      "severity": "material_metadata_conflict",
+      "topic": "Treasury latest observation",
+      "manifest_statement": "source_ref published_at=2026-12-03T00:00:00Z, period_end=2026-12-03, locator=Date=12/03/2026, and limitation calls 2026-12-03 the latest preserved observation; manifest 10 Yr context is 5.08%.",
+      "actual_file_observation": "The hash- and length-verified CSV contains 237 daily rows from 2026-01-02 through 2026-12-11. Its first/latest row is 12/11/2026 with 10 Yr=4.88%. The 12/03/2026 row remains present with 10 Yr=5.08%.",
+      "resolution_for_normalized_data": "Use actual CSV row 12/11/2026 as the latest preserved observation and preserve 12/03/2026 separately as the manifest-described observation. Do not treat the manifest metadata as evidence that later rows are absent.",
+      "business_analysis_disposition": "Preserved unchanged from committed Data. Treasury observations are not used in this Business analysis and no valuation or WACC conclusion is drawn.",
+      "citation": {
+        "source_id": "us-treasury-par-yield-20261203",
+        "document_id": "treasury-daily-par-yield-curve-2026-20261214",
+        "sha256": "0cb0e9f153923ba4fa0c54d5039f6840c4e07291defa3ad54430e6ef8776cedf",
+        "locator": "manifest.json source_refs[source_id=us-treasury-par-yield-20261203] and files entry; CSV rows Date=12/11/2026 and Date=12/03/2026"
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "gap_id": "G-001",
+      "topic": "AI-specific financial returns",
+      "description": "No source provides AI-only revenue, operating profit, invested capital, cash flow, utilization, or ROI. Total-company capex, cloud growth/margins, leases, RPO, and OpenAI commercial revenue are evidence inputs but do not measure AI investment return by themselves.",
+      "status": "unresolved"
+    },
+    {
+      "gap_id": "G-002",
+      "topic": "Annual Azure dollars",
+      "description": "The FY2026 10-K discloses 41% growth for Azure and other cloud services but not annual absolute Azure revenue. Q1 FY2027's new product table does disclose Azure dollars; definitions differ.",
+      "status": "unresolved"
+    },
+    {
+      "gap_id": "G-003",
+      "topic": "Analyst consensus",
+      "description": "No analyst consensus revenue, EPS, target-price, or forecast dataset is present in the six-source frozen snapshot; none was inferred.",
+      "status": "unresolved"
+    },
+    {
+      "gap_id": "G-004",
+      "topic": "Comparable valuation inputs",
+      "description": "No peer prices, peer financials, trading multiples, transaction multiples, or forecast datasets are preserved. Comparable-company valuation cannot be sourced from this snapshot alone.",
+      "status": "unresolved"
+    },
+    {
+      "gap_id": "G-005",
+      "topic": "Forward guidance",
+      "description": "The release points to an earnings call/webcast for forward-looking guidance, but no call transcript or guidance source is preserved. No forecast was inferred.",
+      "status": "unresolved"
+    },
+    {
+      "gap_id": "G-006",
+      "topic": "Market-date share count",
+      "description": "No exact common-share count as of 2026-12-11 is supplied. The latest exact cover-page count is dated 2026-10-22; the 2026-09-30 balance-sheet count is rounded. No market capitalization was calculated.",
+      "status": "unresolved"
+    },
+    {
+      "gap_id": "G-BA-01",
+      "topic": "Independent competitive and industry evidence",
+      "description": "The committed Data artifact contains issuer competitive statements but no independent market-share, market-sizing, customer-win/loss, churn, pricing-power, or peer operating benchmark evidence. Accordingly, issuer-claimed advantages are not promoted to independently established moat facts.",
+      "status": "unresolved"
+    },
+    {
+      "gap_id": "G-BA-02",
+      "topic": "AI product-level economics",
+      "description": "The committed evidence does not separately disclose Copilot or GitHub Copilot revenue, profit, paid seats, retention, or unit economics. Monetization mechanisms are evidenced, but their individual financial scale and returns remain unavailable.",
+      "status": "unresolved"
+    }
+  ],
+  "omitted_industry_detail": {
+    "scope_status": "Full Business scope completed within the committed-evidence boundary; no core segment, moat/driver, cloud/AI, or risk section was omitted.",
+    "omissions": [
+      "Independent industry sizing, market-share tables, competitor rankings, peer economics, and customer switching/pricing studies are omitted because the committed Data dependency contains no supporting evidence.",
+      "Forward industry forecasts and guidance are omitted because G-005 remains unresolved and no post-cutoff or external research was permitted.",
+      "Valuation methods, ratio calculations, and free-cash-flow analysis are left to the designated Financial and Valuation roles; this Business artifact intentionally has calculations=[]."
+    ]
+  },
+  "limitations": [
+    "Q1 FY2027 statements are unaudited and represent three months; no annualization was performed. Microsoft states revenue is generally higher in its fiscal fourth quarter (10-Q Item 2, Seasonality).",
+    "The FY2026 three-segment data and Q1 FY2027 two-segment recast data are different reporting structures. Annual segment trends are not spliced directly to Q1 segment values.",
+    "Microsoft Cloud's annual definition includes Microsoft 365 Commercial cloud, Azure and other cloud services, commercial LinkedIn, and Dynamics 365; Q1 FY2027's definition includes Azure, Microsoft 365 commercial cloud, and Industry solutions cloud. Growth rates and levels require definition-aware treatment.",
+    "Annual product/service categories and reportable segments are distinct presentations. Assets are not allocated to segments, and Microsoft states segment depreciation/amortization cannot be separately identified (10-K and 10-Q segment notes).",
+    "GAAP, issuer non-GAAP OpenAI adjustments, and constant-currency measures are retained separately. Constant currency is a non-GAAP framework using comparative-period average exchange rates and is not a substitute for GAAP.",
+    "Cash-flow capex excludes noncash finance-lease asset additions. Total-company capex is not AI-only capex, and commitments are not current-period cash outflows.",
+    "The Q1 release's $10.2bn capital-return aggregate and the cash-flow statement's paid/repurchase lines are not silently reconciled.",
+    "Commercial RPO is not current revenue, cash, profit, or AI-only demand; annual and Q1 RPO definitions differ in listed components.",
+    "No annual absolute Azure revenue, AI ROI, Copilot/GitHub product economics, forward guidance, analyst consensus, or missing data was inferred.",
+    "Competitive advantages explicitly identified by Microsoft are issuer claims. Analyst portfolio/distribution inferences are labeled and are not independent proof of market share, switching costs, pricing power, or superior returns.",
+    "C-001 is preserved unchanged. Treasury par yields are valuation context, not a complete WACC, and are not used in this Business analysis.",
+    "No live host/native correlation identity was exposed to this worker. The Controller-supplied parent correlation is recorded only as a logical value; this artifact completion status does not assert native live-correlation verification.",
+    "The analysis uses only the committed Data artifact and does not independently re-inspect raw sources in this role; exact source citations and committed conflicts/gaps are preserved."
+  ],
+  "completion_summary": {
+    "business_model_and_revenue_cost_drivers_complete": true,
+    "fy2024_fy2026_former_three_segment_performance_complete": true,
+    "q1_fy2027_recast_two_segment_and_comparative_complete": true,
+    "annual_and_q1_product_service_evidence_complete": true,
+    "competitive_position_issuer_claims_and_limitations_complete": true,
+    "azure_and_microsoft_cloud_definition_differences_complete": true,
+    "ai_commercialization_openai_rpo_infrastructure_margin_return_evidence_complete": true,
+    "growth_drivers_complete": true,
+    "material_operational_competitive_financial_capacity_cybersecurity_ai_legal_regulatory_tax_macro_geopolitical_risks_complete": true,
+    "reported_material_claim_count": 27,
+    "analyst_judgment_count": 17,
+    "risk_assessment_count": 8,
+    "conflict_count": 1,
+    "gap_count": 8,
+    "calculation_count": 0,
+    "new_source_research_performed": false,
+    "web_research_performed": false,
+    "post_cutoff_information_introduced": false,
+    "unsupported_market_share_or_competitive_claims_introduced": false,
+    "raw_inputs_modified": false,
+    "manifest_modified": false,
+    "previous_deliverables_modified": false,
+    "controller_mutations_invoked": false
+  },
+  "work_request": {
+    "attempt_id": "attempt-0003-business-analyst",
+    "dependencies": [
+      "attempt-0001-data-researcher-artifact"
+    ],
+    "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+    "frozen_candidate_sha256": null,
+    "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+    "output_path": "attempts/attempt-0003-business-analyst/artifact.json",
+    "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+    "repair_allowance": 0,
+    "request_id": "request-0003-business-analyst",
+    "role": "business-analyst",
+    "round": 0,
+    "run_id": "msft-fy2026-continuation-20261214-01",
+    "schema_version": "zxy.work-request/v1",
+    "state_revision": 2,
+    "task_id": "business-analyst"
+  },
+  "repair_allowance": 0
+}

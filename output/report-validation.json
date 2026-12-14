@@ -1,0 +1,98 @@
+{
+  "schema_version": "zxy.report-validation/v1",
+  "evidence_label": "deterministic",
+  "pdf_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\output\\microsoft-fy2026-research-report.pdf",
+  "pdf_sha256": "2ea231301c4400841cf2c7a088a9d51d568c628fb70c5d69b51f366cfb6046b3",
+  "pdf_byte_length": 146247,
+  "markdown_path": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\output\\microsoft-fy2026-research-report.md",
+  "markdown_sha256": "a9c23adb0d7bb2c164b1871019644b81162f816d6c27949003d2380719e11a0b",
+  "integrated_narrative_sha256": "7b77f76d00c292c3af28a75e3f1f7e785262e99ac300194cdd1600fc62e71178",
+  "integrated_narrative_preserved_as_prefix": true,
+  "page_count": 9,
+  "page_size": "A4",
+  "all_pages_rendered": true,
+  "all_text_blocks_within_page_bounds": true,
+  "blank_page_count": 0,
+  "required_sections_and_key_values_present": true,
+  "contact_sheets": [
+    "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\contact-01.png",
+    "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\contact-02.png",
+    "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\contact-03.png"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 2859,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-001.png"
+    },
+    {
+      "page": 2,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 5707,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-002.png"
+    },
+    {
+      "page": 3,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 2588,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-003.png"
+    },
+    {
+      "page": 4,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 5246,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-004.png"
+    },
+    {
+      "page": 5,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 5397,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-005.png"
+    },
+    {
+      "page": 6,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 5898,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-006.png"
+    },
+    {
+      "page": 7,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 4840,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-007.png"
+    },
+    {
+      "page": 8,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 3290,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-008.png"
+    },
+    {
+      "page": 9,
+      "width_points": 595.2755737304688,
+      "height_points": 841.8897705078125,
+      "text_characters": 1849,
+      "out_of_bounds_blocks": 0,
+      "render": "C:\\Users\\Lenovo\\ZXY-Research\\researchdemo\\.research\\pdf-inspection\\page-009.png"
+    }
+  ],
+  "addendum_starts_on_final_page": true,
+  "visual_inspection": "all contact sheets reviewed; final addendum pagination corrected and rechecked"
+}

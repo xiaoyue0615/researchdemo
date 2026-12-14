@@ -1,0 +1,1382 @@
+{
+  "active_release_path": "C:\\Users\\Lenovo\\.kimi-code\\zxy-evolution\\active-release.json",
+  "active_request_id": null,
+  "artifact_index": {
+    "FIN-CALC-001": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-002": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-004": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-005": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-006": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-007": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-008": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-009": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-010": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-011": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-012": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-013": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-014": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-015": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-016": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-017": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-018": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-019": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-020": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-021": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-022": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-023": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-024": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-025": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-026": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-027": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-028": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-029": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-030": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-031": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-032": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-033": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-034": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-035": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-036": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "FIN-CALC-037": {
+      "kind": "calculation",
+      "parent_artifact_id": "attempt-0007-financial-analyst-artifact",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a"
+    },
+    "approved-final-manifest": {
+      "kind": "final-manifest",
+      "path": "final/manifest.json",
+      "sha256": "f8d2bf6a2034d37df567c3fff7f0422e8fc80664c2b4d566f77b8252412646d1"
+    },
+    "attempt-0001-data-researcher-artifact": {
+      "attempt_id": "attempt-0001-data-researcher",
+      "kind": "worker",
+      "path": "attempts/attempt-0001-data-researcher/artifact.json",
+      "request_id": "request-0001-data-researcher",
+      "role": "data-researcher",
+      "sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+      "task_id": "data-researcher"
+    },
+    "attempt-0003-business-analyst-artifact": {
+      "attempt_id": "attempt-0003-business-analyst",
+      "kind": "worker",
+      "path": "attempts/attempt-0003-business-analyst/artifact.json",
+      "request_id": "request-0003-business-analyst",
+      "role": "business-analyst",
+      "sha256": "fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1",
+      "task_id": "business-analyst"
+    },
+    "attempt-0007-financial-analyst-artifact": {
+      "attempt_id": "attempt-0007-financial-analyst",
+      "kind": "worker",
+      "path": "attempts/attempt-0007-financial-analyst/artifact.json",
+      "request_id": "request-0007-financial-analyst",
+      "role": "financial-analyst",
+      "sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+      "task_id": "financial-analyst"
+    },
+    "attempt-0010-valuation-analyst-artifact": {
+      "attempt_id": "attempt-0010-valuation-analyst",
+      "kind": "worker",
+      "path": "attempts/attempt-0010-valuation-analyst/artifact.json",
+      "request_id": "request-0010-valuation-analyst",
+      "role": "valuation-analyst",
+      "sha256": "3bbee3ca901d290bf48fb750ad0e744e596984dba1312c113fdfa7eb299fb781",
+      "task_id": "valuation-analyst"
+    },
+    "attempt-0013-critic-lead-round-1-artifact": {
+      "attempt_id": "attempt-0013-critic-lead-round-1",
+      "kind": "critic",
+      "path": "attempts/attempt-0013-critic-lead-round-1/artifact.json",
+      "request_id": "request-0013-critic-lead-round-1",
+      "role": "critic-lead",
+      "sha256": "e4411e88a3ed605331c9754967fa9d4d80896bf17ee619703a97b96b177aee84",
+      "task_id": "critic-lead-round-1"
+    },
+    "attempt-0016-critic-lead-round-2-artifact": {
+      "attempt_id": "attempt-0016-critic-lead-round-2",
+      "kind": "critic",
+      "path": "attempts/attempt-0016-critic-lead-round-2/artifact.json",
+      "request_id": "request-0016-critic-lead-round-2",
+      "role": "critic-lead",
+      "sha256": "f247c2a6bd93488828573d8bf6d49771641a2cdf605d9f4221ca8d6237a682e9",
+      "task_id": "critic-lead-round-2"
+    },
+    "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126": {
+      "kind": "evidence",
+      "path": "integrated/microsoft-fy2026-v1/evidence.json",
+      "sha256": "ff49c49039cb5b9afe59bd1bd36d2c11bed62f7e9c07294acc0099ba429bcf92"
+    },
+    "microsoft-fy2026-v1": {
+      "kind": "candidate",
+      "path": "integrated/microsoft-fy2026-v1/candidate.json",
+      "sha256": "d433941d23486be82ea286db89ff721329edeb5ff948c484f480a4e1b87959d4"
+    },
+    "microsoft-fy2026-v1-report": {
+      "kind": "report",
+      "path": "integrated/microsoft-fy2026-v1/report.md",
+      "sha256": "7b77f76d00c292c3af28a75e3f1f7e785262e99ac300194cdd1600fc62e71178"
+    }
+  },
+  "budgets": {
+    "repair_allowance_per_task": 1,
+    "review_rounds": 3,
+    "task_wait_minutes": null,
+    "total_elapsed_minutes": null
+  },
+  "candidate": {
+    "analyst_artifact_ids": [
+      "attempt-0001-data-researcher-artifact",
+      "attempt-0003-business-analyst-artifact",
+      "attempt-0007-financial-analyst-artifact"
+    ],
+    "artifact_id": "microsoft-fy2026-v1",
+    "calculation_ids": [
+      "FIN-CALC-001",
+      "FIN-CALC-002",
+      "FIN-CALC-013",
+      "FIN-CALC-004",
+      "FIN-CALC-005",
+      "FIN-CALC-006",
+      "FIN-CALC-014",
+      "FIN-CALC-015",
+      "FIN-CALC-007",
+      "FIN-CALC-008",
+      "FIN-CALC-009",
+      "FIN-CALC-016",
+      "FIN-CALC-017",
+      "FIN-CALC-010",
+      "FIN-CALC-011",
+      "FIN-CALC-012",
+      "FIN-CALC-018",
+      "FIN-CALC-019",
+      "FIN-CALC-020",
+      "FIN-CALC-021",
+      "FIN-CALC-022",
+      "FIN-CALC-023",
+      "FIN-CALC-024",
+      "FIN-CALC-025",
+      "FIN-CALC-026",
+      "FIN-CALC-027",
+      "FIN-CALC-028",
+      "FIN-CALC-029",
+      "FIN-CALC-030",
+      "FIN-CALC-031",
+      "FIN-CALC-032",
+      "FIN-CALC-033",
+      "FIN-CALC-034",
+      "FIN-CALC-035",
+      "FIN-CALC-036",
+      "FIN-CALC-037"
+    ],
+    "candidate_id": "microsoft-fy2026-v1",
+    "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+    "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+    "integrated_conclusion": "positive",
+    "open_findings": [],
+    "report_artifact_id": "microsoft-fy2026-v1-report",
+    "report_sha256": "7b77f76d00c292c3af28a75e3f1f7e785262e99ac300194cdd1600fc62e71178",
+    "schema_version": "zxy.candidate/v1",
+    "valuation_artifact_id": "attempt-0010-valuation-analyst-artifact",
+    "valuation_inapplicability_reason": null
+  },
+  "candidate_history": [
+    {
+      "analyst_artifact_ids": [
+        "attempt-0001-data-researcher-artifact",
+        "attempt-0003-business-analyst-artifact",
+        "attempt-0007-financial-analyst-artifact"
+      ],
+      "artifact_id": "microsoft-fy2026-v1",
+      "calculation_ids": [
+        "FIN-CALC-001",
+        "FIN-CALC-002",
+        "FIN-CALC-013",
+        "FIN-CALC-004",
+        "FIN-CALC-005",
+        "FIN-CALC-006",
+        "FIN-CALC-014",
+        "FIN-CALC-015",
+        "FIN-CALC-007",
+        "FIN-CALC-008",
+        "FIN-CALC-009",
+        "FIN-CALC-016",
+        "FIN-CALC-017",
+        "FIN-CALC-010",
+        "FIN-CALC-011",
+        "FIN-CALC-012",
+        "FIN-CALC-018",
+        "FIN-CALC-019",
+        "FIN-CALC-020",
+        "FIN-CALC-021",
+        "FIN-CALC-022",
+        "FIN-CALC-023",
+        "FIN-CALC-024",
+        "FIN-CALC-025",
+        "FIN-CALC-026",
+        "FIN-CALC-027",
+        "FIN-CALC-028",
+        "FIN-CALC-029",
+        "FIN-CALC-030",
+        "FIN-CALC-031",
+        "FIN-CALC-032",
+        "FIN-CALC-033",
+        "FIN-CALC-034",
+        "FIN-CALC-035",
+        "FIN-CALC-036",
+        "FIN-CALC-037"
+      ],
+      "candidate_id": "microsoft-fy2026-v1",
+      "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+      "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+      "integrated_conclusion": "positive",
+      "open_findings": [],
+      "report_artifact_id": "microsoft-fy2026-v1-report",
+      "report_sha256": "7b77f76d00c292c3af28a75e3f1f7e785262e99ac300194cdd1600fc62e71178",
+      "schema_version": "zxy.candidate/v1",
+      "valuation_artifact_id": "attempt-0010-valuation-analyst-artifact",
+      "valuation_inapplicability_reason": null
+    }
+  ],
+  "clean_review_streak": 2,
+  "committed_tasks": {
+    "business-analyst": {
+      "artifact_id": "attempt-0003-business-analyst-artifact",
+      "artifact_sha256": "fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1",
+      "attempt_id": "attempt-0003-business-analyst",
+      "kind": "worker",
+      "request_id": "request-0003-business-analyst",
+      "round": 0
+    },
+    "data-researcher": {
+      "artifact_id": "attempt-0001-data-researcher-artifact",
+      "artifact_sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+      "attempt_id": "attempt-0001-data-researcher",
+      "kind": "worker",
+      "request_id": "request-0001-data-researcher",
+      "round": 0
+    },
+    "financial-analyst": {
+      "artifact_id": "attempt-0007-financial-analyst-artifact",
+      "artifact_sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+      "attempt_id": "attempt-0007-financial-analyst",
+      "kind": "worker",
+      "request_id": "request-0007-financial-analyst",
+      "round": 0
+    },
+    "valuation-analyst": {
+      "artifact_id": "attempt-0010-valuation-analyst-artifact",
+      "artifact_sha256": "3bbee3ca901d290bf48fb750ad0e744e596984dba1312c113fdfa7eb299fb781",
+      "attempt_id": "attempt-0010-valuation-analyst",
+      "kind": "worker",
+      "request_id": "request-0010-valuation-analyst",
+      "round": 0
+    }
+  },
+  "completed_review_rounds": 2,
+  "config_id": "microsoft-msft-fy2026-q1fy2027-20261214",
+  "config_sha256": "a2df588ac38b36bf12f45aff9add0cb8b6b646637732cd31751614a70503d066",
+  "created_at": "2026-12-14T05:34:02.001342+00:00",
+  "current_review_round": 2,
+  "final_manifest": {
+    "path": "final/manifest.json",
+    "sha256": "f8d2bf6a2034d37df567c3fff7f0422e8fc80664c2b4d566f77b8252412646d1"
+  },
+  "finding_critic_roles": {},
+  "finding_tasks": {},
+  "findings": {},
+  "human_approval": {
+    "approved_at": "2026-12-14T14:15:16.827404+00:00",
+    "identity": "Lenovo"
+  },
+  "input_sha256": "b451c289b5c42f9454c27900fddb605c3b1aed5cf8d1397ba449fea8c634e908",
+  "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+  "last_clean_pair": {
+    "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+    "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126"
+  },
+  "mandate_sha256": "4e5b148d3cc1e6abf7205078d9ef676473ae962528380f1a5d11bc74775eab53",
+  "migrations": [
+    {
+      "approved_by": "User explicit request to perform the validated ZXY 0.1.6 migration of the original Microsoft run",
+      "checks": [
+        {
+          "check_id": "active-release-0.1.6-verified",
+          "status": "passed"
+        },
+        {
+          "check_id": "frozen-input-and-config-hashes-verified",
+          "status": "passed"
+        },
+        {
+          "check_id": "committed-data-and-business-artifact-hashes-verified",
+          "status": "passed"
+        },
+        {
+          "check_id": "financial-artifact-and-36-runtime-calculations-preserved",
+          "status": "passed"
+        },
+        {
+          "check_id": "active-financial-request-identity-preserved",
+          "status": "passed"
+        }
+      ],
+      "config_sha256": "a2df588ac38b36bf12f45aff9add0cb8b6b646637732cd31751614a70503d066",
+      "from_package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+      "input_sha256": "b451c289b5c42f9454c27900fddb605c3b1aed5cf8d1397ba449fea8c634e908",
+      "migrated_at": "2026-12-14T10:29:50.658278+00:00",
+      "migration_sha256": "224be1ce64b154f7eac1da122e930f574d4f2b54570851bd577b3f493eca21ea",
+      "run_id": "msft-fy2026-continuation-20261214-01",
+      "schema_version": "zxy.release-migration/v1",
+      "status": "validated",
+      "to_package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356"
+    }
+  ],
+  "native_child_ids": [
+    "agent-1",
+    "agent-27",
+    "agent-1",
+    "agent-2",
+    "agent-3",
+    "agent-4"
+  ],
+  "outcome": {
+    "financial_conclusion": "positive",
+    "status": "COMPLETED",
+    "workflow_status": "verified"
+  },
+  "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "package_release": {
+    "content_digest": "22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+    "files": [
+      {
+        "byte_length": 1433,
+        "path": "agents/analytical-critic.md",
+        "sha256": "765c4b3027f683ff386ac4671d643e16dc4c525fe6ad4cc566c2e091fec42b32"
+      },
+      {
+        "byte_length": 1522,
+        "path": "agents/business-analyst.md",
+        "sha256": "850364d889a59f8e4b59ffd22c38d41bd9d088426bbc4fd73d7def08b11d4f16"
+      },
+      {
+        "byte_length": 1536,
+        "path": "agents/calculation-critic.md",
+        "sha256": "5909d7f9d9e70f2302fc7b21356d447405d3f78f1d4f8dbec02a67546d009734"
+      },
+      {
+        "byte_length": 2494,
+        "path": "agents/critic-lead.md",
+        "sha256": "6aefdd5f4a5e89abe70060d1caf939ea6e84f6493bb8fc75c4981153b5d5592e"
+      },
+      {
+        "byte_length": 2295,
+        "path": "agents/data-researcher.md",
+        "sha256": "598afd23652e862e27c54fa11aa2823aefee46839d4115bad47e1a2a078a79c8"
+      },
+      {
+        "byte_length": 1056,
+        "path": "agents/evo-reviewer.md",
+        "sha256": "ab3e923157a77cc95d44742eec85abde16bbe8bca0aed09635e4ee88790d2d25"
+      },
+      {
+        "byte_length": 1889,
+        "path": "agents/financial-analyst.md",
+        "sha256": "0e939f45eed09eb7f138471c2bf8f389e870976e1979b5f8387ba5eab7275bf9"
+      },
+      {
+        "byte_length": 3130,
+        "path": "agents/research-lead.md",
+        "sha256": "0047a22ebb6ac3b634aade9b5c3a20ab22ac0473f467e4de69963b346d8fb326"
+      },
+      {
+        "byte_length": 1472,
+        "path": "agents/source-critic.md",
+        "sha256": "86b90f333c036b3adc3fced5b33a6ee77e2de7aa24b2a83ecb0c2b8b23fb7d07"
+      },
+      {
+        "byte_length": 1873,
+        "path": "agents/valuation-analyst.md",
+        "sha256": "1bb935f39915374e6a5da2f64a6acb690843b2ae2fc51f626840392b48aa2789"
+      },
+      {
+        "byte_length": 1436,
+        "path": "agents/valuation-critic.md",
+        "sha256": "97b9c0602f35038f65669c2e6425a376577be3712e82c8297252e15ac8371b70"
+      },
+      {
+        "byte_length": 264,
+        "path": "commands/evo.md",
+        "sha256": "4747c24e2f255ca45cd8db36e960bfc1a0b453c2467d04f52f618553c01dd29e"
+      },
+      {
+        "byte_length": 254,
+        "path": "commands/start.md",
+        "sha256": "71b4635f55dbcf99f84b292bc9cbba11f7c773720dac3c3f50bf6d4fcd780db4"
+      },
+      {
+        "byte_length": 589,
+        "path": "kimi.plugin.json",
+        "sha256": "3ac1c086bade2920ba4aaf3bc3f2924ba14b8f0d03ccce4eb00d93e41a42c5ec"
+      },
+      {
+        "byte_length": 0,
+        "path": "runtime/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "byte_length": 17109,
+        "path": "runtime/calculations.py",
+        "sha256": "64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e"
+      },
+      {
+        "byte_length": 17836,
+        "path": "runtime/cli.py",
+        "sha256": "48dffab2e7513fa39615a64ddbaa6b2f0f3a173d2b26a1f09026e40e0895e923"
+      },
+      {
+        "byte_length": 3868,
+        "path": "runtime/contracts.py",
+        "sha256": "16c6b9bd52bdb329998c6af7053329556731d77d10e0cd4619cfc63619a96b31"
+      },
+      {
+        "byte_length": 75616,
+        "path": "runtime/controller.py",
+        "sha256": "7848ff8db08cd27badbff0e8838fb8c7ecda40ac4fd59af20024feed315a4ad1"
+      },
+      {
+        "byte_length": 18354,
+        "path": "runtime/dependencies.py",
+        "sha256": "71a8b47ecedf68d6ed4e7a90711a036240ee5133987d7bf159b232b85a74b561"
+      },
+      {
+        "byte_length": 41482,
+        "path": "runtime/evo.py",
+        "sha256": "ce773fc0da7df503a2340bbc1f346e38e2e49a6b8638748c80d58e1a8f6e8cbe"
+      },
+      {
+        "byte_length": 7228,
+        "path": "runtime/inputs.py",
+        "sha256": "ce58195e834811b5e952098335f4de1b8291b342a25a6fd251478b8eec542a79"
+      },
+      {
+        "byte_length": 4335,
+        "path": "runtime/packaging.py",
+        "sha256": "1fe779411bc00f51413356b9c94cd1f8f5ffaa9a5bcf3585fc301cf67af12255"
+      },
+      {
+        "byte_length": 3947,
+        "path": "runtime/releases.py",
+        "sha256": "5203282cbd29b6f9bb57108396ae384752f6ce927125a3d20259029d9d8d62cc"
+      },
+      {
+        "byte_length": 15022,
+        "path": "runtime/storage.py",
+        "sha256": "4682ee43538bd3396a1c4c26feb1466f2dc0bd23d337b2fe66e395c8e3b58401"
+      },
+      {
+        "byte_length": 18157,
+        "path": "runtime/validation.py",
+        "sha256": "9c1ea8b4dafa96cf54a2f0d96b64405db3e60d3f8eb3809d7107bdb1e88db157"
+      },
+      {
+        "byte_length": 2319,
+        "path": "skills/evidence-rules/SKILL.md",
+        "sha256": "d6f8aafa7edad8fa4c3e34b87bcbd1bb34af751dc390c0058510fac63740c2b9"
+      },
+      {
+        "byte_length": 9002,
+        "path": "skills/evo/SKILL.md",
+        "sha256": "d013e6ee45d2d073ca8cfed7e7039f9326b468c0c4a338d30001dbc14a19b184"
+      },
+      {
+        "byte_length": 3583,
+        "path": "skills/research-methods/SKILL.md",
+        "sha256": "4ec1d99923a7b17a1b1dcf480604d76be053b422fe500b5b37074b03d2a07787"
+      },
+      {
+        "byte_length": 2960,
+        "path": "skills/review-policy/SKILL.md",
+        "sha256": "48bcd63eca50addf27f7d67aa54a0eb8a19a07c99a5df5edf94b96539cab0088"
+      },
+      {
+        "byte_length": 11714,
+        "path": "skills/start/SKILL.md",
+        "sha256": "b002021f0dffc2bae43cf05d09aa63b6bf871e11f128db482be9225c13b8b732"
+      }
+    ],
+    "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+    "schema_version": "zxy.package-release/v1",
+    "version": "0.1.6"
+  },
+  "package_root": "C:\\Users\\Lenovo\\.kimi-code\\zxy-evolution\\releases\\0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "package_sha256": "22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+  "phase": "DELIVERED",
+  "repair_queue": [],
+  "repair_usage": {
+    "business-analyst": 0,
+    "data-researcher": 0,
+    "financial-analyst": 0,
+    "valuation-analyst": 0
+  },
+  "report_contract": {
+    "as_of": "2026-12-14",
+    "currency": "USD",
+    "default_scale": "millions except per-share amounts and ratios",
+    "format": "markdown",
+    "formats": [
+      "markdown",
+      "pdf"
+    ],
+    "latest_quarter": "Q1 FY2027 ended 2026-09-30",
+    "market_data_date": "2026-12-11",
+    "primary_fiscal_period": "FY2026 ended 2026-06-30",
+    "sections": [
+      "Executive conclusion and evidence scope",
+      "Business model, segments, competition, and growth drivers",
+      "Historical financial performance, profitability, liquidity, leverage, and returns",
+      "Cash flow, capital expenditure, free cash flow, and capital allocation",
+      "Azure, AI commercialization, and AI infrastructure returns",
+      "Growth prospects and material risks",
+      "Valuation, assumptions, and limitations",
+      "Robustness checks, unresolved issues, and evidence appendix"
+    ]
+  },
+  "requests": {
+    "request-0001-data-researcher": {
+      "dispatched_at": "2026-12-14T05:34:19.032009+00:00",
+      "effective_deadline_at": null,
+      "kind": "worker",
+      "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+      "request": {
+        "attempt_id": "attempt-0001-data-researcher",
+        "dependencies": [],
+        "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "frozen_candidate_sha256": null,
+        "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+        "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+        "repair_allowance": 0,
+        "request_id": "request-0001-data-researcher",
+        "role": "data-researcher",
+        "round": 0,
+        "run_id": "msft-fy2026-continuation-20261214-01",
+        "schema_version": "zxy.work-request/v1",
+        "state_revision": 0,
+        "task_id": "data-researcher"
+      },
+      "scope": "full",
+      "submissions": [
+        {
+          "artifact_path": "attempts/attempt-0001-data-researcher/artifact.json",
+          "artifact_sha256": "18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf",
+          "attempt_id": "attempt-0001-data-researcher",
+          "child_agent_id": "agent-1",
+          "completed_at": "2026-12-14T05:38:17.767477+00:00",
+          "dependencies": [],
+          "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+          "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+          "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+          "payload": {
+            "completed_tasks": [
+              "Resumed only original data-researcher agent-1 and reused all committed normalized figures, claims, source records, cross-checks, conflicts, gaps, limitations, market inputs, and completion evidence.",
+              "Updated all applicable continuation identities and embedded the exact new WorkRequest as work_request; preserved calculations as an empty list.",
+              "Verified the previous artifact identity and all six source hashes and byte lengths without repeating source research. No previous deliverable, raw input, or Controller state was modified."
+            ],
+            "key_findings": [
+              "FY2024/FY2025/FY2026 revenue remains USD 245,122m/281,724m/331,839m; Q1 FY2027 revenue remains USD 92,279m.",
+              "FY2026 Azure and other cloud services growth remains 41%; Q1 FY2027 Azure growth remains 48%.",
+              "The preserved 2026-12-11 MSFT close remains USD 439.91 and the actual latest Treasury 10-year par yield remains 4.88% on 2026-12-11."
+            ],
+            "supporting_evidence": [
+              "Previous committed artifact SHA-256 38d1dc787349e67ed1fce9b5cd0ebce7d584330fe6f4b3fbfa1803c937cdee1b and byte length 67906 were verified.",
+              "All six frozen sources passed renewed hash/length verification with zero mismatches; the continuation artifact preserves 6 sources, 3 cross-checks, 16 material claims, 1 conflict, 6 gaps, and 10 limitations.",
+              "Independent Lead validation confirmed exact nested WorkRequest equality, all top-level request identities, calculations=[], artifact byte length 87498, and SHA-256 18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf.",
+              "Native host correlation: functions.Agent resume returned agent_id=agent-1, actual_subagent_type=data-researcher, status=completed, and the expected continuation artifact. The parent value is Controller-supplied logical correlation."
+            ],
+            "unresolved_issues": [
+              "C-001 remains: stale Treasury manifest metadata calls 2026-12-03 latest, while the verified CSV contains observations through 2026-12-11.",
+              "AI-specific ROI, annual absolute Azure revenue, analyst consensus, peer valuation inputs, forward guidance, and exact market-date share count remain unavailable.",
+              "Annual/recast segment definitions and annual/Q1 Microsoft Cloud definition changes remain comparability limitations."
+            ],
+            "work_request": {
+              "attempt_id": "attempt-0001-data-researcher",
+              "dependencies": [],
+              "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "frozen_candidate_sha256": null,
+              "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "output_path": "attempts/attempt-0001-data-researcher/artifact.json",
+              "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+              "repair_allowance": 0,
+              "request_id": "request-0001-data-researcher",
+              "role": "data-researcher",
+              "round": 0,
+              "run_id": "msft-fy2026-continuation-20261214-01",
+              "schema_version": "zxy.work-request/v1",
+              "state_revision": 0,
+              "task_id": "data-researcher"
+            }
+          },
+          "request_id": "request-0001-data-researcher",
+          "role": "data-researcher",
+          "round": 0,
+          "run_id": "msft-fy2026-continuation-20261214-01",
+          "schema_version": "zxy.worker-report/v1",
+          "started_at": "2026-12-14T05:34:19.032009+00:00",
+          "state_revision": 0,
+          "status": "completed",
+          "task_id": "data-researcher"
+        }
+      ]
+    },
+    "request-0003-business-analyst": {
+      "dispatched_at": "2026-12-14T05:40:26.480375+00:00",
+      "effective_deadline_at": null,
+      "kind": "worker",
+      "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+      "request": {
+        "attempt_id": "attempt-0003-business-analyst",
+        "dependencies": [
+          "attempt-0001-data-researcher-artifact"
+        ],
+        "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "frozen_candidate_sha256": null,
+        "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "output_path": "attempts/attempt-0003-business-analyst/artifact.json",
+        "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+        "repair_allowance": 0,
+        "request_id": "request-0003-business-analyst",
+        "role": "business-analyst",
+        "round": 0,
+        "run_id": "msft-fy2026-continuation-20261214-01",
+        "schema_version": "zxy.work-request/v1",
+        "state_revision": 2,
+        "task_id": "business-analyst"
+      },
+      "scope": "full",
+      "submissions": [
+        {
+          "artifact_path": "attempts/attempt-0003-business-analyst/artifact.json",
+          "artifact_sha256": "fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1",
+          "attempt_id": "attempt-0003-business-analyst",
+          "child_agent_id": "agent-27",
+          "completed_at": "2026-12-14T05:50:06.895311+00:00",
+          "dependencies": [
+            "attempt-0001-data-researcher-artifact"
+          ],
+          "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+          "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+          "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+          "payload": {
+            "completed_tasks": [
+              "Completed full business analysis using only committed Data dependency attempt-0001-data-researcher-artifact; no source collection, web research, previous-deliverable modification, Controller mutation, or calculation was performed.",
+              "Covered business model, annual former three-segment and Q1 recast two-segment performance without splicing, products/services, competition, Azure/Microsoft Cloud definitions, AI commercialization and infrastructure, growth drivers, and requested material risks.",
+              "Preserved exact source citations, issuer-statement versus analyst-judgment labels, C-001, original gaps, and additional business-evidence gaps; calculations=[]."
+            ],
+            "key_findings": [
+              "Cloud/services are the principal growth engine: FY2026 revenue was USD 331,839m, service and other revenue USD 267,143m, and annual Microsoft Cloud revenue USD 214.4bn.",
+              "FY2026 former-segment revenue/operating income: Productivity and Business Processes USD 139,996m/83,879m; Intelligent Cloud USD 137,791m/56,972m; More Personal Computing USD 54,052m/14,386m.",
+              "Q1 FY2027 recast revenue/operating income: Agents and Infra USD 76,795m/40,558m; Devices and Consumer USD 15,484m/5,357m. Issuer-reported revenue growth was 25% and -3%, respectively.",
+              "Issuer-claimed Azure advantages are hybrid deployment, global scale, and identity/security breadth; these are not independently established moat facts. AI monetization evidence does not establish AI-specific ROI."
+            ],
+            "supporting_evidence": [
+              "Committed Data dependency SHA-256 18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf was independently verified.",
+              "Material reported claims carry exact source_id, document_id, locator, and sha256. IDs include BM-01-BM-02, BA-F-01-BA-F-11, COMP-01, GROW-01, AI-01-AI-03, CAP-01, and RISK-01-RISK-08; analyst judgments are BA-J-01-BA-J-17 and risk assessments BA-R-01-BA-R-08.",
+              "Lead validation confirmed exact nested WorkRequest, every top-level request identity, dependency list, calculations=[], artifact byte length 79847, and exact-byte SHA-256 fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1.",
+              "Native host correlation: functions.Agent returned agent_id=agent-27, actual_subagent_type=business-analyst, status=completed, and the expected artifact path and hash. Parent correlation is Controller-supplied logical identity."
+            ],
+            "unresolved_issues": [
+              "G-001/G-002: no AI-only financial returns or annual absolute Azure revenue; Q1 Azure dollars use a different disclosure boundary.",
+              "G-003-G-006: consensus, comparable valuation inputs, guidance, and exact market-date share count remain unavailable.",
+              "G-BA-01/G-BA-02: no independent market-share/peer evidence or separate Copilot/GitHub product economics.",
+              "C-001 Treasury metadata conflict is preserved but not used in Business analysis; annual/recast segment and annual/Q1 cloud definitions remain incomparable without qualification."
+            ],
+            "work_request": {
+              "attempt_id": "attempt-0003-business-analyst",
+              "dependencies": [
+                "attempt-0001-data-researcher-artifact"
+              ],
+              "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "frozen_candidate_sha256": null,
+              "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "output_path": "attempts/attempt-0003-business-analyst/artifact.json",
+              "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+              "repair_allowance": 0,
+              "request_id": "request-0003-business-analyst",
+              "role": "business-analyst",
+              "round": 0,
+              "run_id": "msft-fy2026-continuation-20261214-01",
+              "schema_version": "zxy.work-request/v1",
+              "state_revision": 2,
+              "task_id": "business-analyst"
+            }
+          },
+          "request_id": "request-0003-business-analyst",
+          "role": "business-analyst",
+          "round": 0,
+          "run_id": "msft-fy2026-continuation-20261214-01",
+          "schema_version": "zxy.worker-report/v1",
+          "started_at": "2026-12-14T05:40:26.480375+00:00",
+          "state_revision": 2,
+          "status": "completed",
+          "task_id": "business-analyst"
+        }
+      ]
+    },
+    "request-0007-financial-analyst": {
+      "dispatched_at": "2026-12-14T05:57:04.093817+00:00",
+      "effective_deadline_at": null,
+      "kind": "worker",
+      "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+      "request": {
+        "attempt_id": "attempt-0007-financial-analyst",
+        "dependencies": [
+          "attempt-0001-data-researcher-artifact"
+        ],
+        "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "frozen_candidate_sha256": null,
+        "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "output_path": "attempts/attempt-0007-financial-analyst/artifact.json",
+        "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+        "repair_allowance": 0,
+        "request_id": "request-0007-financial-analyst",
+        "role": "financial-analyst",
+        "round": 0,
+        "run_id": "msft-fy2026-continuation-20261214-01",
+        "schema_version": "zxy.work-request/v1",
+        "state_revision": 6,
+        "task_id": "financial-analyst"
+      },
+      "scope": "full",
+      "submissions": [
+        {
+          "artifact_path": "attempts/attempt-0007-financial-analyst/artifact.json",
+          "artifact_sha256": "57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a",
+          "attempt_id": "attempt-0007-financial-analyst",
+          "child_agent_id": "agent-1",
+          "completed_at": "2026-12-14T09:11:01.179056+00:00",
+          "dependencies": [
+            "attempt-0001-data-researcher-artifact"
+          ],
+          "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+          "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+          "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+          "payload": {
+            "completed_tasks": [
+              "Completed full-scope Microsoft financial analysis for FY2024-FY2026 and Q1 FY2027 versus Q1 FY2026 using only committed Data dependency attempt-0001-data-researcher-artifact and the frozen brief/config/input boundary.",
+              "Covered growth, profitability, cash flow and free cash flow, capital allocation, liquidity, reported leverage components, returns, Azure and AI commercialization, infrastructure, financial and execution risks, limitations, conflicts, and gaps; no valuation, forecast, or AI ROI was inferred.",
+              "Produced zxy.worker-artifact/v1 at the authorized output path with exact request identities and nested WorkRequest, 36 unique source-bound runtime calculations across eight versioned formulas, and no new sources or modifications to earlier work.",
+              "Lead independently parsed the returned artifact, verified every top-level request identity and dependency, reverified the dependency hash, and independently executed the runtime calculation engine for all 36 calculation specifications; every complete calculation record and result matched with no validation errors."
+            ],
+            "key_findings": [
+              "Derived total-revenue growth ratios were 0.1493215623240671991906071262 for FY2025, 0.1778868679984665843165651489 for FY2026, and 0.1880447517155253434269308511 for Q1 FY2027; annual and three-month comparisons remain distinct.",
+              "Operating margins expanded while gross margins compressed: FY2026 operating margin was 0.4678081840892722073053498835 and Q1 FY2027 was 0.4975671604590426857681596029.",
+              "CFO exceeded net income throughout, but FCF declined from 74071 USD million in FY2024 to 71611 in FY2025 and 66987 in FY2026. Q1 FY2027 FCF was 18633 versus 25663 in Q1 FY2026 as cash capex increased substantially.",
+              "FY2026 return on average equity was 0.3403862745048137977721392706. The current ratio moderated to 1.230327261957648452539612024 at June 30, 2026 and 1.224843388081701410823331228 at September 30, 2026.",
+              "Q1 Azure revenue growth was 0.4816386704789135096497498213 and adjusted non-GAAP net-income growth was 0.1812668245062108779554373561. Commercialization is evident, but the snapshot does not support AI-specific ROI."
+            ],
+            "supporting_evidence": [
+              "Committed Data artifact C:/Users/Lenovo/ZXY-Research/researchdemo/.research/runs/msft-fy2026-continuation-20261214-01/attempts/attempt-0001-data-researcher/artifact.json was independently hashed as 18258ee381cce03a59e9d4d4abc49ea84628af8c3d88c44b6dd7e3ce88d0e9bf.",
+              "All 36 calculations used zxy.calculation-request/v1, runtime calculate, decimal strings, raw SourceFigure provenance, and versioned formulas; lead validation checked 74 source figures against committed source identities and found no mismatches. Calculation IDs are FIN-CALC-001, FIN-CALC-002, FIN-CALC-004 through FIN-CALC-037 inclusive; FIN-CALC-003 is unused.",
+              "Runtime calculations.py SHA-256 is 64fd4ae2e9c7443954707343db57befb21907b8d0f66fb12cf22881470a8056e. Independent runtime execution reproduced all 36 complete calculation records exactly, and calculation_runtime_evidence agrees with the calculation list.",
+              "Material reported claims use exact source_id, document_id, locator, and sha256 citations. Derived claims reference calculation_id values; judgments and limitations are labeled.",
+              "Native host correlation is available: functions.Agent returned agent_id=agent-1, actual_subagent_type=financial-analyst, status=completed, and stop_reason=completed. The parent_agent_id is the exact Controller-supplied logical correlation, not a native host ID.",
+              "The artifact is 125248 bytes; SHA-256 computed independently from its exact returned bytes is 57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a."
+            ],
+            "unresolved_issues": [
+              "C-001 remains preserved: stale Treasury manifest metadata conflicts with the actual 2026-12-11 observation; no Treasury-dependent valuation was performed.",
+              "G-001 through G-006 remain: no AI-specific financial returns, annual absolute Azure revenue, analyst consensus, peer valuation inputs, forward guidance, or exact market-date share count are available.",
+              "FA-G-007 remains: FY2024 ROAE is unavailable without FY2023 opening equity; Q1 returns were not annualized; debt ratios were omitted rather than inventing a raw total-debt subtotal.",
+              "Annual former-segment and Q1 recast-segment presentations, annual and Q1 cloud definitions, GAAP and non-GAAP measures, cash capex and noncash leases, and annual and quarterly periods remain distinct and not directly interchangeable."
+            ],
+            "work_request": {
+              "attempt_id": "attempt-0007-financial-analyst",
+              "dependencies": [
+                "attempt-0001-data-researcher-artifact"
+              ],
+              "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "frozen_candidate_sha256": null,
+              "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "output_path": "attempts/attempt-0007-financial-analyst/artifact.json",
+              "package_id": "0.1.5+bc8c62f79db7d5b00c9ba54b4e2fc13c428e1190e4556ada41860e8af786d3a4",
+              "repair_allowance": 0,
+              "request_id": "request-0007-financial-analyst",
+              "role": "financial-analyst",
+              "round": 0,
+              "run_id": "msft-fy2026-continuation-20261214-01",
+              "schema_version": "zxy.work-request/v1",
+              "state_revision": 6,
+              "task_id": "financial-analyst"
+            }
+          },
+          "request_id": "request-0007-financial-analyst",
+          "role": "financial-analyst",
+          "round": 0,
+          "run_id": "msft-fy2026-continuation-20261214-01",
+          "schema_version": "zxy.worker-report/v1",
+          "started_at": "2026-12-14T08:50:07.977021+00:00",
+          "state_revision": 6,
+          "status": "completed",
+          "task_id": "financial-analyst"
+        }
+      ]
+    },
+    "request-0010-valuation-analyst": {
+      "dispatched_at": "2026-12-14T10:30:24.017239+00:00",
+      "effective_deadline_at": null,
+      "kind": "worker",
+      "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+      "request": {
+        "attempt_id": "attempt-0010-valuation-analyst",
+        "dependencies": [
+          "attempt-0003-business-analyst-artifact",
+          "attempt-0007-financial-analyst-artifact"
+        ],
+        "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "frozen_candidate_sha256": null,
+        "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "output_path": "attempts/attempt-0010-valuation-analyst/artifact.json",
+        "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+        "repair_allowance": 0,
+        "request_id": "request-0010-valuation-analyst",
+        "role": "valuation-analyst",
+        "round": 0,
+        "run_id": "msft-fy2026-continuation-20261214-01",
+        "schema_version": "zxy.work-request/v1",
+        "state_revision": 9,
+        "task_id": "valuation-analyst"
+      },
+      "scope": "full",
+      "submissions": [
+        {
+          "artifact_path": "attempts/attempt-0010-valuation-analyst/artifact.json",
+          "artifact_sha256": "3bbee3ca901d290bf48fb750ad0e744e596984dba1312c113fdfa7eb299fb781",
+          "attempt_id": "attempt-0010-valuation-analyst",
+          "child_agent_id": "agent-2",
+          "completed_at": "2026-12-14T10:36:56.462881+00:00",
+          "dependencies": [
+            "attempt-0003-business-analyst-artifact",
+            "attempt-0007-financial-analyst-artifact"
+          ],
+          "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+          "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+          "parent_agent_id": "research-lead-msft-fy2026-continuation-20261214-01",
+          "payload": {
+            "completed_tasks": [
+              "Completed the authorized full-scope valuation-method assessment using only the frozen brief/config and committed Business and Financial dependencies, without repeating Data, Business, or Financial analysis.",
+              "Assessed comparable-company valuation first and DCF second; documented method-specific valuation_inapplicability and missing_inputs because the committed evidence does not support either numerical method.",
+              "Preserved exact request identities and nested WorkRequest, dependency provenance, source/assumption/derived distinctions, C-001, relevant gaps, and limitations. The top-level calculations list is present and empty because no valuation arithmetic was supportable.",
+              "Lead independently parsed the returned artifact, verified every request identity and dependency, confirmed calculations=[], and computed the SHA-256 from the exact returned artifact bytes."
+            ],
+            "key_findings": [
+              "No numerical valuation is supportable from the frozen evidence: selected_method=null and valuation_inapplicability.status=inapplicable_under_committed_evidence for both comparable-company valuation and DCF.",
+              "Comparable-company valuation lacks a reliable peer universe, peer prices and financials, observed multiples, analyst consensus, and an exact valuation-date share count.",
+              "DCF lacks supported explicit forecasts, terminal-value assumptions, and complete WACC inputs. Historical FCF is not a forecast, and the Treasury par yield is not WACC.",
+              "The 2026-12-11 MSFT close of USD 439.91 per share and 10-year Treasury par yield of 4.88% remain context only. No target, fair value, market capitalization, enterprise value, multiple, expected return, or recommendation was produced."
+            ],
+            "supporting_evidence": [
+              "Committed Business dependency attempt-0003-business-analyst-artifact was independently verified at SHA-256 fd29488e8306d5e2b1e0d05859ee2ebdc76dacea07538e7bd3c3f851dcb3fba1.",
+              "Committed Financial dependency attempt-0007-financial-analyst-artifact was independently verified at SHA-256 57f3a30adf36af5cf1702154f90c5e39f8fa0987b8530ed6063dc11c8ba4e15a.",
+              "The artifact references existing historical Financial calculations FIN-CALC-022 and FIN-CALC-024 only as context; no new valuation calculations or unsupported sensitivity analysis were created.",
+              "Material market, share-count, and Treasury facts carry exact source_id, document_id, locator, and sha256 citations. Method conclusions are labeled analyst judgments and tied to explicit missing inputs and gap IDs.",
+              "Native host correlation: functions.Agent returned agent_id=agent-2, actual_subagent_type=valuation-analyst, status=completed, and stop_reason=completed. The parent_agent_id is the exact logical Controller correlation, not a native host ID.",
+              "The returned artifact is 35100 bytes; its independently computed exact-byte SHA-256 is 3bbee3ca901d290bf48fb750ad0e744e596984dba1312c113fdfa7eb299fb781."
+            ],
+            "unresolved_issues": [
+              "G-003 and G-004: analyst consensus and comparable-company peer, price, financial, and multiple evidence remain unavailable.",
+              "G-005 and VA-G-007: forward guidance, supported DCF forecasts, normalized terminal cash flow, terminal growth, and complete WACC inputs remain unavailable.",
+              "G-006: no exact common-share count as of 2026-12-11 is preserved; consistently dated enterprise-to-equity bridge inputs are also incomplete.",
+              "G-001 and G-002: AI-specific financial returns and definitionally consistent annual Azure dollars remain unavailable.",
+              "C-001 remains preserved. No plus/minus one-percentage-point sensitivity or WACC > terminal-growth test was performed because no supported DCF base case exists."
+            ],
+            "work_request": {
+              "attempt_id": "attempt-0010-valuation-analyst",
+              "dependencies": [
+                "attempt-0003-business-analyst-artifact",
+                "attempt-0007-financial-analyst-artifact"
+              ],
+              "evidence_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "frozen_candidate_sha256": null,
+              "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "output_path": "attempts/attempt-0010-valuation-analyst/artifact.json",
+              "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+              "repair_allowance": 0,
+              "request_id": "request-0010-valuation-analyst",
+              "role": "valuation-analyst",
+              "round": 0,
+              "run_id": "msft-fy2026-continuation-20261214-01",
+              "schema_version": "zxy.work-request/v1",
+              "state_revision": 9,
+              "task_id": "valuation-analyst"
+            }
+          },
+          "request_id": "request-0010-valuation-analyst",
+          "role": "valuation-analyst",
+          "round": 0,
+          "run_id": "msft-fy2026-continuation-20261214-01",
+          "schema_version": "zxy.worker-report/v1",
+          "started_at": "2026-12-14T10:31:17.674439+00:00",
+          "state_revision": 9,
+          "status": "completed",
+          "task_id": "valuation-analyst"
+        }
+      ]
+    },
+    "request-0013-critic-lead-round-1": {
+      "dispatched_at": "2026-12-14T10:43:26.410597+00:00",
+      "effective_deadline_at": null,
+      "kind": "critic",
+      "parent_agent_id": "critic-lead-r1-ef3f9c040976-12",
+      "request": {
+        "attempt_id": "attempt-0013-critic-lead-round-1",
+        "dependencies": [
+          "microsoft-fy2026-v1"
+        ],
+        "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+        "frozen_candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+        "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "output_path": "attempts/attempt-0013-critic-lead-round-1/artifact.json",
+        "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+        "repair_allowance": 0,
+        "request_id": "request-0013-critic-lead-round-1",
+        "role": "critic-lead",
+        "round": 1,
+        "run_id": "msft-fy2026-continuation-20261214-01",
+        "schema_version": "zxy.work-request/v1",
+        "state_revision": 12,
+        "task_id": "critic-lead-round-1"
+      },
+      "scope": "full",
+      "submissions": [
+        {
+          "artifact_path": "attempts/attempt-0013-critic-lead-round-1/artifact.json",
+          "artifact_sha256": "e4411e88a3ed605331c9754967fa9d4d80896bf17ee619703a97b96b177aee84",
+          "attempt_id": "attempt-0013-critic-lead-round-1",
+          "child_agent_id": "agent-3",
+          "completed_at": "2026-12-14T13:48:25.654490+00:00",
+          "dependencies": [
+            "microsoft-fy2026-v1"
+          ],
+          "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+          "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+          "parent_agent_id": "critic-lead-r1-ef3f9c040976-12",
+          "payload": {
+            "completed_tasks": [
+              "Recovered the interrupted native Critic Lead agent-3 and completed the same consolidated Round 1 request without dispatching a replacement critic or repeating analyst work.",
+              "Reviewed source, calculation, valuation, and analytical domains over the identical frozen candidate and evidence snapshot.",
+              "Validated the artifact identity, schema, exact-byte SHA-256, and empty findings, material_concerns, specialist_requests, and finding_verifications lists."
+            ],
+            "key_findings": [
+              "Round 1 is clean with no findings, no material concerns, and no requested specialist critics.",
+              "All 36 committed calculations were checked and seven independent runtime recalculations across six ratio formulas produced zero mismatches.",
+              "Valuation inapplicability and the positive but capital-intensity-qualified financial conclusion were found consistent with the committed evidence."
+            ],
+            "supporting_evidence": [
+              "Artifact SHA-256 e4411e88a3ed605331c9754967fa9d4d80896bf17ee619703a97b96b177aee84; byte length 16718.",
+              "Frozen candidate SHA-256 ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8 and evidence snapshot evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126.",
+              "Native host correlation: Agent resume returned agent_id=agent-3, actual_subagent_type=critic-lead, status=completed, stop_reason=completed. Parent correlation is the exact Controller-supplied logical value."
+            ],
+            "unresolved_issues": [
+              "C-001 and disclosed evidence gaps remain limitations rather than review findings.",
+              "A second consecutive clean review of the identical candidate and evidence, final package verification, and explicit human approval remain required."
+            ],
+            "work_request": {
+              "attempt_id": "attempt-0013-critic-lead-round-1",
+              "dependencies": [
+                "microsoft-fy2026-v1"
+              ],
+              "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+              "frozen_candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+              "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "output_path": "attempts/attempt-0013-critic-lead-round-1/artifact.json",
+              "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+              "repair_allowance": 0,
+              "request_id": "request-0013-critic-lead-round-1",
+              "role": "critic-lead",
+              "round": 1,
+              "run_id": "msft-fy2026-continuation-20261214-01",
+              "schema_version": "zxy.work-request/v1",
+              "state_revision": 12,
+              "task_id": "critic-lead-round-1"
+            }
+          },
+          "request_id": "request-0013-critic-lead-round-1",
+          "role": "critic-lead",
+          "round": 1,
+          "run_id": "msft-fy2026-continuation-20261214-01",
+          "schema_version": "zxy.worker-report/v1",
+          "started_at": "2026-12-14T10:43:26.410597+00:00",
+          "state_revision": 12,
+          "status": "completed",
+          "task_id": "critic-lead-round-1"
+        }
+      ]
+    },
+    "request-0016-critic-lead-round-2": {
+      "dispatched_at": "2026-12-14T13:49:24.505959+00:00",
+      "effective_deadline_at": null,
+      "kind": "critic",
+      "parent_agent_id": "critic-lead-r2-ef3f9c040976-15",
+      "request": {
+        "attempt_id": "attempt-0016-critic-lead-round-2",
+        "dependencies": [
+          "microsoft-fy2026-v1"
+        ],
+        "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+        "frozen_candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+        "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+        "output_path": "attempts/attempt-0016-critic-lead-round-2/artifact.json",
+        "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+        "repair_allowance": 0,
+        "request_id": "request-0016-critic-lead-round-2",
+        "role": "critic-lead",
+        "round": 2,
+        "run_id": "msft-fy2026-continuation-20261214-01",
+        "schema_version": "zxy.work-request/v1",
+        "state_revision": 15,
+        "task_id": "critic-lead-round-2"
+      },
+      "scope": "full",
+      "submissions": [
+        {
+          "artifact_path": "attempts/attempt-0016-critic-lead-round-2/artifact.json",
+          "artifact_sha256": "f247c2a6bd93488828573d8bf6d49771641a2cdf605d9f4221ca8d6237a682e9",
+          "attempt_id": "attempt-0016-critic-lead-round-2",
+          "child_agent_id": "agent-4",
+          "completed_at": "2026-12-14T13:58:40.307333+00:00",
+          "dependencies": [
+            "microsoft-fy2026-v1"
+          ],
+          "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+          "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+          "parent_agent_id": "critic-lead-r2-ef3f9c040976-15",
+          "payload": {
+            "completed_tasks": [
+              "Completed a fresh independent consolidated Round 2 review over the identical frozen candidate and evidence snapshot.",
+              "Reviewed source, calculation, valuation, and analytical domains without resuming the Round 1 critic or repeating analyst work.",
+              "Validated the artifact identity, schema, exact-byte SHA-256, and empty findings, material_concerns, specialist_requests, and finding_verifications lists."
+            ],
+            "key_findings": [
+              "Round 2 is clean with no findings, material concerns, specialist requests, or repair queue.",
+              "All 36 calculations were independently reproduced and eight runtime recalculations across seven distinct ratio formulas returned zero mismatches.",
+              "The candidate and evidence identities match Round 1 exactly."
+            ],
+            "supporting_evidence": [
+              "Artifact SHA-256 f247c2a6bd93488828573d8bf6d49771641a2cdf605d9f4221ca8d6237a682e9; byte length 18676.",
+              "Frozen candidate SHA-256 ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8 and evidence snapshot evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126.",
+              "Native host correlation: Agent returned agent_id=agent-4, actual_subagent_type=critic-lead, status=completed, stop_reason=completed. Parent correlation is the exact Controller-supplied logical value."
+            ],
+            "unresolved_issues": [
+              "Disclosed evidence limitations and C-001 remain explicit and are not review findings.",
+              "Final package verification and separate explicit human approval remain downstream gates."
+            ],
+            "work_request": {
+              "attempt_id": "attempt-0016-critic-lead-round-2",
+              "dependencies": [
+                "microsoft-fy2026-v1"
+              ],
+              "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+              "frozen_candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+              "input_snapshot_id": "msft-public-snapshot-20261214-v1",
+              "output_path": "attempts/attempt-0016-critic-lead-round-2/artifact.json",
+              "package_id": "0.1.6+22c35b3f5a2938740d16264ed956c2d24ae27a6c83cb49d6e2e6589064b85356",
+              "repair_allowance": 0,
+              "request_id": "request-0016-critic-lead-round-2",
+              "role": "critic-lead",
+              "round": 2,
+              "run_id": "msft-fy2026-continuation-20261214-01",
+              "schema_version": "zxy.work-request/v1",
+              "state_revision": 15,
+              "task_id": "critic-lead-round-2"
+            }
+          },
+          "request_id": "request-0016-critic-lead-round-2",
+          "role": "critic-lead",
+          "round": 2,
+          "run_id": "msft-fy2026-continuation-20261214-01",
+          "schema_version": "zxy.worker-report/v1",
+          "started_at": "2026-12-14T13:49:24.505959+00:00",
+          "state_revision": 15,
+          "status": "completed",
+          "task_id": "critic-lead-round-2"
+        }
+      ]
+    }
+  },
+  "required_checks": [
+    "source-locators-and-hashes",
+    "reported-assumption-derived-separation",
+    "three-independent-ratio-recalculations",
+    "period-currency-unit-definition-consistency",
+    "valuation-method-selection-and-assumptions",
+    "final-package-validation",
+    "human-approval"
+  ],
+  "resolutions": [],
+  "review_in_progress": null,
+  "review_parent_agent_id": null,
+  "review_policy": {
+    "blocking_severities": [
+      "critical",
+      "major"
+    ],
+    "consecutive_clean_full_reviews": 2,
+    "minimum_independent_ratio_recalculations": 3,
+    "required_critics": [
+      "critic-lead"
+    ]
+  },
+  "reviews": [
+    {
+      "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+      "critic_reports": {
+        "critic-lead": {
+          "artifact_id": "attempt-0013-critic-lead-round-1-artifact",
+          "artifact_sha256": "e4411e88a3ed605331c9754967fa9d4d80896bf17ee619703a97b96b177aee84",
+          "attempt_id": "attempt-0013-critic-lead-round-1",
+          "child_agent_id": "agent-3",
+          "parent_agent_id": "critic-lead-r1-ef3f9c040976-12",
+          "request_id": "request-0013-critic-lead-round-1"
+        }
+      },
+      "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+      "finding_ids": [],
+      "round": 1,
+      "status": "clean"
+    },
+    {
+      "candidate_sha256": "ef3f9c040976370af09b2c5a103cbd89b4eb4be23cb1a586f3d534172a9652c8",
+      "critic_reports": {
+        "critic-lead": {
+          "artifact_id": "attempt-0016-critic-lead-round-2-artifact",
+          "artifact_sha256": "f247c2a6bd93488828573d8bf6d49771641a2cdf605d9f4221ca8d6237a682e9",
+          "attempt_id": "attempt-0016-critic-lead-round-2",
+          "child_agent_id": "agent-4",
+          "parent_agent_id": "critic-lead-r2-ef3f9c040976-15",
+          "request_id": "request-0016-critic-lead-round-2"
+        }
+      },
+      "evidence_snapshot_id": "evidence-afb13d6239d916565787a48c5f5dafe6775fcfb74c6b5364d8234c5e54419126",
+      "finding_ids": [],
+      "round": 2,
+      "status": "clean"
+    }
+  ],
+  "revision": 19,
+  "run_id": "msft-fy2026-continuation-20261214-01",
+  "schema_version": "zxy.run-checkpoint/v1",
+  "status": "COMPLETED",
+  "target_company": "Microsoft Corporation (NASDAQ: MSFT)",
+  "updated_at": "2026-12-14T14:15:16.918982+00:00"
+}
